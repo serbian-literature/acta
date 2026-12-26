@@ -1325,7 +1325,7 @@
     "section": "acta",
     "title": "Ботаника у XIX веку",
     "author": "* * *",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n307/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n307/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -1339,16 +1339,24 @@
     "publicationDate": "1901-03-16",
     "sourceData": {
       "Штампане странице у садржају": "300",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        300,
+        301,
+        302,
+        303
+      ],
       "Потпис у садржају": "* * *",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "* * *",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "Цео текст упоређен са штампаним странама 300–303; прилог је потписан са три звездице, као и у садржају. Име аутора није утврђено. Очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-04-042.sr.txt",
+    "versionId": "sha256:d774e1fa1c2ff6d9691132889bf48777f001fcf84d4796ac00850fc18f8c7eeb",
+    "sourceTextVersionId": "sha256:d774e1fa1c2ff6d9691132889bf48777f001fcf84d4796ac00850fc18f8c7eeb"
   },
   {
     "recordId": "acta:skg-1901-01-04-043",

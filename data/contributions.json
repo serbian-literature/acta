@@ -1221,10 +1221,31 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n307/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-04-042.sr.txt",
+    "en_path": "texts/skg-1901-01-04-042.en.txt",
+    "printed_signature": "* * *",
+    "title_en": "Botany in the nineteenth century",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "гљивице (бактерије итд.)",
+        "anchor_en": "fungi (bacteria, etc.)",
+        "sr": "Историјска класификација према извору. У савременој биологији бактерије су посебан домен, различит од гљива.",
+        "en": "Historical classification as printed. Modern biology distinguishes bacteria, a separate domain of life, from fungi."
+      }
+    ],
+    "verification": "Цео текст упоређен са штампаним странама 300–303; прилог је потписан са три звездице, као и у садржају. Име аутора није утврђено. Очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      300,
+      301,
+      302,
+      303
+    ],
+    "rights_evidence": "1901 original journal anonymous contribution (printed * * *); Serbian Copyright and Related Rights Act Article 102(2), anonymous work term; no subsequent author identification found."
   },
   {
     "id": "skg-1901-01-04-043",
