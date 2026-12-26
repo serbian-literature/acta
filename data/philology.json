@@ -5963,10 +5963,10 @@
     "recordId": "acta:skg-1901-04-01-191",
     "section": "acta",
     "title": "О платама чиновника са вишом спремом од Др. Пет. Л. Вукићевића",
-    "author": "Петра А. Типе",
-    "status": "external",
-    "sourceURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n84/mode/1up",
-    "facsimileURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n84/mode/1up",
+    "author": "Петар А. Типа",
+    "status": "local",
+    "sourceURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n86/mode/1up",
+    "facsimileURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n86/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
     "collection": "Српски књижевни гласник",
     "volume": "IV",
@@ -5978,16 +5978,25 @@
     "publicationDate": "1901-10-01",
     "sourceData": {
       "Штампане странице у садржају": "73",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
       "Потпис у садржају": "Петра А. Типе",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Петар А. Типа.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "Препис упоређен са целим приказом на штампаним странама 75–79; сачуване обе изворне напомене, исправљене OCR грешке у бројевима и развијени знаци понављања у табелама. Потпис и стварни почетак проверени на снимку. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-04-01-191.sr.txt",
+    "versionId": "sha256:41bb2e0fcf475af8bdb41e382764092d6b57b8483159ca2fe3bcc682ef440c37",
+    "sourceTextVersionId": "sha256:41bb2e0fcf475af8bdb41e382764092d6b57b8483159ca2fe3bcc682ef440c37"
   },
   {
     "recordId": "acta:skg-1901-04-01-192",

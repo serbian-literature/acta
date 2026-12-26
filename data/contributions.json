@@ -5127,20 +5127,48 @@
     "volume": "IV",
     "fascicle": 1,
     "printed_pages": "73",
-    "start_page": 73,
+    "start_page": 75,
     "type": "criticism",
     "title": "О платама чиновника са вишом спремом од Др. Пет. Л. Вукићевића",
     "printed_attribution": "Петра А. Типе",
-    "author": "",
-    "author_id": null,
+    "author": "Петар А. Типа",
+    "author_id": "5b1fb3a0cd32",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n84/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n86/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": "У штампаном садржају наведена је страна 73; прилог заправо почиње на 75. страни.",
+    "sr_path": "texts/skg-1901-04-01-191.sr.txt",
+    "en_path": "texts/skg-1901-04-01-191.en.txt",
+    "printed_signature": "Петар А. Типа.",
+    "title_en": "On the salaries of civil servants with higher education by Dr Petar L. Vukićević",
+    "notes": [
+      {
+        "kind": "source",
+        "anchor": "ванредни професор",
+        "anchor_en": "extraordinary professor",
+        "sr": "У невероватном случају да наш великошколац испуни за то време тешке погодбе, под којима се бирају редовни професори Велике Школе, имао би плату од 4.799·40 динара годишње.",
+        "en": "In the improbable event that our Higher School graduate met within that time the demanding conditions for appointment as a full professor of the Higher School, he would have an annual salary of 4,799.40 dinars."
+      },
+      {
+        "kind": "source",
+        "anchor": "Официр би имао 24 године",
+        "anchor_en": "The officer would have 24 years",
+        "sr": "Рачунајући му ратне године службе само у бугарском рату.",
+        "en": "Counting for him the war years of service only in the Bulgarian War."
+      }
+    ],
+    "verification": "Препис упоређен са целим приказом на штампаним странама 75–79; сачуване обе изворне напомене, исправљене OCR грешке у бројевима и развијени знаци понављања у табелама. Потпис и стварни почетак проверени на снимку. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      75,
+      76,
+      77,
+      78,
+      79
+    ]
   },
   {
     "id": "skg-1901-04-01-192",

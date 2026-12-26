@@ -637,6 +637,19 @@
     "portrait_license_url": null
   },
   {
+    "id": "5b1fb3a0cd32",
+    "name": "Петар А. Типа",
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+    "identity_evidence": "Потпис на стр. 79; подаци о рођењу и смрти: Музеј Крајине, Јунак од сабље, стр. 107–108, нап. 183.",
+    "contributions": [
+      "skg-1901-04-01-191"
+    ],
+    "birth": "1863",
+    "death": "1943",
+    "authority_url": "https://muzejkrajine.org.rs/wp-content/uploads/2024/02/Junak-od-sablje-kao-inspiracija-umetnicima-u-Negotinu.pdf#page=109",
+    "authority_label": "Музеј Крајине"
+  },
+  {
     "id": "32701e51c138",
     "name": "Радоје Домановић",
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
