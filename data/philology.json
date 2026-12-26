@@ -595,7 +595,7 @@
     "section": "acta",
     "title": "Цвијета Зузорићева и Доминко Златарић од Дан. А. Живаљевића",
     "author": "Павле Поповић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n161/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n161/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -609,16 +609,24 @@
     "publicationDate": "1901-02-16",
     "sourceData": {
       "Штампане странице у садржају": "154-157",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        154,
+        155,
+        156,
+        157
+      ],
       "Потпис у садржају": "Павла Поповића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Павле Поповић",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-02-020.sr.txt",
+    "versionId": "sha256:105784fd8c35389a8ea9d82a54b984523be6c9eb0456ae7fddb42104ee8997e7",
+    "sourceTextVersionId": "sha256:105784fd8c35389a8ea9d82a54b984523be6c9eb0456ae7fddb42104ee8997e7"
   },
   {
     "recordId": "acta:skg-1901-01-02-021",
@@ -1390,7 +1398,7 @@
     "section": "acta",
     "title": "Десет прича од Бранислава Ђ. Нушића",
     "author": "Љубомир Јовановић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n318/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n318/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -1404,16 +1412,25 @@
     "publicationDate": "1901-03-16",
     "sourceData": {
       "Штампане странице у садржају": "311-315",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        311,
+        312,
+        313,
+        314,
+        315
+      ],
       "Потпис у садржају": "Љуб. Јовановића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Љ. Јовановић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-04-045.sr.txt",
+    "versionId": "sha256:ec8122c53da36930432e8d8b88f1551f364fa29d4d03c2b8fc5e2abfd4224299",
+    "sourceTextVersionId": "sha256:ec8122c53da36930432e8d8b88f1551f364fa29d4d03c2b8fc5e2abfd4224299"
   },
   {
     "recordId": "acta:skg-1901-01-04-046",
