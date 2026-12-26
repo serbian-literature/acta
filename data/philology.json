@@ -2473,7 +2473,7 @@
     "section": "acta",
     "title": "Аустриска владавина у северној Србији од Драг. М. Павловића",
     "author": "Станоје Станојевић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -2487,16 +2487,25 @@
     "publicationDate": "1901-05-01",
     "sourceData": {
       "Штампане странице у садржају": "229",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        229,
+        230,
+        231,
+        232,
+        233
+      ],
       "Потпис у садржају": "Др. Ст. Станојевића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Ст. Станојевић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-03-079.sr.txt",
+    "versionId": "sha256:f8cd54b3bce1b1a50147316b560fed06b44084441fe30074fd936d068398bffa",
+    "sourceTextVersionId": "sha256:f8cd54b3bce1b1a50147316b560fed06b44084441fe30074fd936d068398bffa"
   },
   {
     "recordId": "acta:skg-1901-02-03-080",
@@ -3263,9 +3272,9 @@
     "section": "acta",
     "title": "Историја политичке економије од Џона К. Ингрема",
     "author": "Момчило Нинчић",
-    "status": "external",
-    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
-    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "status": "local",
+    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
+    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
     "collection": "Српски књижевни гласник",
     "volume": "II",
@@ -3277,16 +3286,22 @@
     "publicationDate": "1901-06-01",
     "sourceData": {
       "Штампане странице у садржају": "387",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        390,
+        391
+      ],
       "Потпис у садржају": "Др. Момчила А. Нинчића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Др. Мом. А. Нинчић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-05-105.sr.txt",
+    "versionId": "sha256:056af9990d156b8cb2ddadf4e018b692e3a6c2bd52f4d5ae711d1c34566db2e6",
+    "sourceTextVersionId": "sha256:056af9990d156b8cb2ddadf4e018b692e3a6c2bd52f4d5ae711d1c34566db2e6"
   },
   {
     "recordId": "acta:skg-1901-02-05-106",

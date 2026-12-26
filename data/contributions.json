@@ -2167,10 +2167,45 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-03-079.sr.txt",
+    "en_path": "texts/skg-1901-02-03-079.en.txt",
+    "printed_signature": "Ст. Станојевић.",
+    "title_en": "Dragoljub M. Pavlović: Austrian Rule in Northern Serbia",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Пожаревачком Миру",
+        "anchor_en": "Treaty of Passarowitz",
+        "sr": "Мир склопљен 1718. године у Пожаревцу између Хабзбуршке монархије и Млетачке републике с једне и Османског царства с друге стране. Северни део данашње Србије био је под хабзбуршком управом до Београдског мира 1739.",
+        "en": "The 1718 treaty signed at Požarevac (Passarowitz) by the Habsburg Monarchy and Venice on one side and the Ottoman Empire on the other. Part of present-day northern Serbia remained under Habsburg administration until the Treaty of Belgrade in 1739."
+      },
+      {
+        "kind": "translator",
+        "anchor": "данашњом окупацијом Босне",
+        "anchor_en": "present occupation of Bosnia",
+        "sr": "Аустроугарска је 1878. окупирала Босну и Херцеговину на основу одлука Берлинског конгреса; формално ју је анектирала 1908. године.",
+        "en": "Austria-Hungary occupied Bosnia and Herzegovina in 1878 pursuant to the Congress of Berlin; formal annexation followed in 1908."
+      },
+      {
+        "kind": "translator",
+        "anchor": "рају",
+        "anchor_en": "rayah",
+        "sr": "Раја: поданици Османског царства, у балканском контексту нарочито немуслиманско становништво које је плаћало порез.",
+        "en": "Rayah: Ottoman subjects, especially the non-Muslim tax-paying population in the Balkan context."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      229,
+      230,
+      231,
+      232,
+      233
+    ]
   },
   {
     "id": "skg-1901-02-03-080",
@@ -2771,7 +2806,7 @@
     "volume": "II",
     "fascicle": 5,
     "printed_pages": "387",
-    "start_page": 387,
+    "start_page": 390,
     "type": "criticism",
     "title": "Историја политичке економије од Џона К. Ингрема",
     "printed_attribution": "Др. Момчила А. Нинчића",
@@ -2779,12 +2814,37 @@
     "author_id": "8363e226d9c3",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n401/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-05-105.sr.txt",
+    "en_path": "texts/skg-1901-02-05-105.en.txt",
+    "printed_signature": "Др. Мом. А. Нинчић.",
+    "title_en": "John K. Ingram: A History of Political Economy",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Велике Школе",
+        "anchor_en": "Higher School",
+        "sr": "Велика школа у Београду је претходница Универзитета у Београду, основаног 1905. године.",
+        "en": "Belgrade’s Higher School was the predecessor of the University of Belgrade, established in 1905."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Ингремово дело",
+        "anchor_en": "Ingram's work",
+        "sr": "Џон Келс Инграм (1823–1907), ирски економиста и историчар економске мисли; A History of Political Economy објавио је 1888.",
+        "en": "John Kells Ingram (1823–1907), Irish economist and historian of economic thought, published A History of Political Economy in 1888."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      390,
+      391
+    ]
   },
   {
     "id": "skg-1901-02-05-106",
