@@ -1,0 +1,420 @@
+[
+  {
+    "id": "skg-1901-01-01",
+    "journal": "skg",
+    "volume": "I",
+    "number": 1,
+    "date": "1901-02-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      1,
+      80
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n8/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n87/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig01beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Електрична штампарија Павловића и Стојановића"
+  },
+  {
+    "id": "skg-1901-01-02",
+    "journal": "skg",
+    "volume": "I",
+    "number": 2,
+    "date": "1901-02-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      81,
+      160
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n88/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n167/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig01beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Електрична штампарија Павловића и Стојановића"
+  },
+  {
+    "id": "skg-1901-01-03",
+    "journal": "skg",
+    "volume": "I",
+    "number": 3,
+    "date": "1901-03-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      161,
+      240
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n168/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n247/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig01beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Електрична штампарија Павловића и Стојановића"
+  },
+  {
+    "id": "skg-1901-01-04",
+    "journal": "skg",
+    "volume": "I",
+    "number": 4,
+    "date": "1901-03-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      241,
+      320
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n248/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n327/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig01beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Електрична штампарија Павловића и Стојановића"
+  },
+  {
+    "id": "skg-1901-02-01",
+    "journal": "skg",
+    "volume": "II",
+    "number": 1,
+    "date": "1901-04-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      1,
+      80
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n12/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n91/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig02beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Д. Димитријевића"
+  },
+  {
+    "id": "skg-1901-02-02",
+    "journal": "skg",
+    "volume": "II",
+    "number": 2,
+    "date": "1901-04-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      81,
+      160
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n92/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n171/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig02beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Д. Димитријевића"
+  },
+  {
+    "id": "skg-1901-02-03",
+    "journal": "skg",
+    "volume": "II",
+    "number": 3,
+    "date": "1901-05-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      161,
+      240
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n172/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n251/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig02beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Д. Димитријевића"
+  },
+  {
+    "id": "skg-1901-02-04",
+    "journal": "skg",
+    "volume": "II",
+    "number": 4,
+    "date": "1901-05-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      241,
+      320
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n252/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n331/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig02beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Д. Димитријевића"
+  },
+  {
+    "id": "skg-1901-02-05",
+    "journal": "skg",
+    "volume": "II",
+    "number": 5,
+    "date": "1901-06-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      321,
+      400
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n332/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n411/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig02beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Д. Димитријевића"
+  },
+  {
+    "id": "skg-1901-02-06",
+    "journal": "skg",
+    "volume": "II",
+    "number": 6,
+    "date": "1901-06-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      401,
+      480
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n412/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n491/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig02beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Д. Димитријевића"
+  },
+  {
+    "id": "skg-1901-03-01",
+    "journal": "skg",
+    "volume": "III",
+    "number": 1,
+    "date": "1901-07-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      1,
+      80
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n12/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n91/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig03beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-03-02",
+    "journal": "skg",
+    "volume": "III",
+    "number": 2,
+    "date": "1901-07-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      81,
+      160
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n92/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n171/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig03beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-03-03",
+    "journal": "skg",
+    "volume": "III",
+    "number": 3,
+    "date": "1901-08-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      161,
+      240
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n172/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n251/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig03beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-03-04",
+    "journal": "skg",
+    "volume": "III",
+    "number": 4,
+    "date": "1901-08-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      241,
+      320
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n252/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n331/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig03beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-03-05",
+    "journal": "skg",
+    "volume": "III",
+    "number": 5,
+    "date": "1901-09-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      321,
+      400
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n332/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n411/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig03beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-03-06",
+    "journal": "skg",
+    "volume": "III",
+    "number": 6,
+    "date": "1901-09-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      401,
+      480
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n412/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n491/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig03beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-04-01",
+    "journal": "skg",
+    "volume": "IV",
+    "number": 1,
+    "date": "1901-10-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      1,
+      80
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n12/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n91/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig04beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-04-02",
+    "journal": "skg",
+    "volume": "IV",
+    "number": 2,
+    "date": "1901-10-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      81,
+      160
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n92/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n171/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig04beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-04-03",
+    "journal": "skg",
+    "volume": "IV",
+    "number": 3,
+    "date": "1901-11-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      161,
+      240
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n172/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n251/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig04beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-04-04",
+    "journal": "skg",
+    "volume": "IV",
+    "number": 4,
+    "date": "1901-11-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      241,
+      320
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n252/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n331/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig04beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-04-05",
+    "journal": "skg",
+    "volume": "IV",
+    "number": 5,
+    "date": "1901-12-01",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      321,
+      400
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n332/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n411/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig04beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "skg-1901-04-06",
+    "journal": "skg",
+    "volume": "IV",
+    "number": 6,
+    "date": "1901-12-16",
+    "date_basis": "printed date; not calendar-converted",
+    "masthead_verified": true,
+    "pages": [
+      401,
+      480
+    ],
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n412/mode/1up",
+    "last_page_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n491/mode/1up",
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig04beoguoft",
+    "publisher": "Светислав С. Симић",
+    "editor": "Богдан Поповић",
+    "printer": "Штампарија Петра Јоцковића"
+  }
+]
