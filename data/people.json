@@ -345,7 +345,11 @@
       "skg-1901-01-02-014",
       "skg-1901-01-03-026",
       "skg-1901-02-06-115"
-    ]
+    ],
+    "birth": 1865,
+    "death": 1931,
+    "authority_url": "https://srpskaenciklopedija.rs/books/slovo-v/page/veljkovic-vojislav",
+    "authority_label": "Српска енциклопедија, том II (2013), Ратко Марковић и Мира Радојевић; includes exact attribution of the 1901 peace conference serial"
   },
   {
     "id": "5335ccf524d9",

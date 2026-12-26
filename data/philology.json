@@ -3586,7 +3586,7 @@
     "section": "acta",
     "title": "Додатак Поменику од 1888 од М. Ђ. Милићевића",
     "author": "Станоје Станојевић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -3600,25 +3600,37 @@
     "publicationDate": "1901-06-16",
     "sourceData": {
       "Штампане странице у садржају": "454",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461
+      ],
       "Потпис у садржају": "Др. Ст. Станојевића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Ст. Станојевић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n9/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-06-114.sr.txt",
+    "versionId": "sha256:3f27592c5abb12336e152de8e4b70c383f2f2bf3f7a93260530ae367e57cf259",
+    "sourceTextVersionId": "sha256:3f27592c5abb12336e152de8e4b70c383f2f2bf3f7a93260530ae367e57cf259"
   },
   {
     "recordId": "acta:skg-1901-02-06-115",
     "section": "acta",
     "title": "Рефлексије једног монархисте од Евгена Дифеја",
     "author": "Војислав С. Вељковић",
-    "status": "external",
-    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
-    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+    "status": "local",
+    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
+    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
     "collection": "Српски књижевни гласник",
     "volume": "II",
@@ -3630,16 +3642,27 @@
     "publicationDate": "1901-06-16",
     "sourceData": {
       "Штампане странице у садржају": "454",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467
+      ],
       "Потпис у садржају": "Др. В. С. Вељковића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Др. В. С. Вељковић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n9/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-06-115.sr.txt",
+    "versionId": "sha256:916c356d743a7bc2c65e749e13775e62bfc09545b8f34352a4109a54cd793c61",
+    "sourceTextVersionId": "sha256:916c356d743a7bc2c65e749e13775e62bfc09545b8f34352a4109a54cd793c61"
   },
   {
     "recordId": "acta:skg-1901-02-06-116",

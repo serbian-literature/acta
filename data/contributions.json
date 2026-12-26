@@ -3160,10 +3160,48 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n9/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-06-114.sr.txt",
+    "en_path": "texts/skg-1901-02-06-114.en.txt",
+    "printed_signature": "Ст. Станојевић.",
+    "title_en": "Milan Đ. Milićević: Supplement to the Memorial Book of 1888",
+    "notes": [
+      {
+        "kind": "source",
+        "anchor": "име Јована Ђорђевића и Војислава Илића",
+        "anchor_en": "the name of Jovan Đorđević and Vojislav Ilić",
+        "sr": "Код Недељковића се Милићевић толико одушевио, да је чак и стихове правио; његову биографију овако завршује:\nЕ, па толико — а што ће му више!\nИме му се хвалом помињало.\nДокле буде на земљици Срби!",
+        "en": "Regarding Nedeljković, Milićević became so enthusiastic that he even composed verse; he concludes his biography as follows:\nWell, that is enough — what more does he need!\nMay his name be mentioned with praise.\nAs long as Serbs remain upon the earth!"
+      },
+      {
+        "kind": "translator",
+        "anchor": "каиме",
+        "anchor_en": "kaime",
+        "sr": "Каиме: османске папирне новчанице; ажија је разлика између вредности новца у различитим облицима, овде златног и папирног.",
+        "en": "Kaime: Ottoman paper notes; the premium (agio) is the difference in value between forms of currency, here gold and paper money."
+      },
+      {
+        "kind": "translator",
+        "anchor": "где је слава, ту је Србин",
+        "anchor_en": "where there is slava, there is a Serb",
+        "sr": "Слава је породично обележавање светитеља заштитника у српској православној традицији.",
+        "en": "Slava is the Serbian Orthodox tradition of a family’s annual celebration of its patron saint."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461
+    ]
   },
   {
     "id": "skg-1901-02-06-115",
@@ -3172,7 +3210,7 @@
     "volume": "II",
     "fascicle": 6,
     "printed_pages": "454",
-    "start_page": 454,
+    "start_page": 461,
     "type": "criticism",
     "title": "Рефлексије једног монархисте од Евгена Дифеја",
     "printed_attribution": "Др. В. С. Вељковића",
@@ -3180,12 +3218,42 @@
     "author_id": "1ae5b16b2837",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n465/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n472/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n9/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-06-115.sr.txt",
+    "en_path": "texts/skg-1901-02-06-115.en.txt",
+    "printed_signature": "Др. В. С. Вељковић.",
+    "title_en": "Eugène Dufeuille: Reflections of a Monarchist",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "грофа париског",
+        "anchor_en": "Count of Paris",
+        "sr": "Луј-Филип Албер Орлеански (1838–1894), орлеански претендент на француски престо; његов син Филип (1869–1926) наследио је претензију.",
+        "en": "Louis-Philippe Albert d’Orléans (1838–1894), Orléanist claimant to the French throne; his son Philippe (1869–1926) succeeded him in that claim."
+      },
+      {
+        "kind": "translator",
+        "anchor": "грофа од Шамбора",
+        "anchor_en": "Count of Chambord",
+        "sr": "Анри од Артоа (1820–1883), легитимистички претендент на француски престо; одбио је да прихвати тробојку 1873. године.",
+        "en": "Henri d’Artois (1820–1883), legitimist claimant to the French throne, refused to accept the tricolour in 1873."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467
+    ]
   },
   {
     "id": "skg-1901-02-06-116",
