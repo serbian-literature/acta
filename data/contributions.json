@@ -2832,10 +2832,46 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n390/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-05-102.sr.txt",
+    "en_path": "texts/skg-1901-02-05-102.en.txt",
+    "printed_signature": "Драгомир М. Јанковић.",
+    "title_en": "Vojislav’s Evening",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Војислављеве лепе стихове",
+        "anchor_en": "Vojislav's beautiful verses",
+        "sr": "Реч је о Војиславу Илићу (1860–1894), српском песнику.",
+        "en": "Vojislav Ilić (1860–1894), a Serbian poet."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Камоенсу",
+        "anchor_en": "Camões",
+        "sr": "Луис де Камоенс, португалски песник (око 1524–1580).",
+        "en": "Luís de Camões (c. 1524–1580), the Portuguese poet."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Адријана Лекуврер",
+        "anchor_en": "Adrienne Lecouvreur",
+        "sr": "Адријена Лекуврер (1692–1730), француска трагична глумица.",
+        "en": "Adrienne Lecouvreur (1692–1730), celebrated French tragic actress."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      379,
+      380,
+      381,
+      382,
+      383,
+      384
+    ]
   },
   {
     "id": "skg-1901-02-05-103",
