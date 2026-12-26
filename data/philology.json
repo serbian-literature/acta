@@ -6930,7 +6930,7 @@
     "section": "acta",
     "title": "Једно изгубљено дело Његошево",
     "author": "Павле Поповић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n328/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n328/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -6944,16 +6944,24 @@
     "publicationDate": "1901-11-16",
     "sourceData": {
       "Штампане странице у садржају": "317",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        317,
+        318,
+        319,
+        320
+      ],
       "Потпис у садржају": "Павла Поповића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Павле Поповић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n8/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "Препис упоређен са целим прилогом на штампаним странама 317–320; очуван изворни правопис, укључујући цитирано писмо. Десет изворних напомена је сачувано, са означеним оштећеним отиском једне речи. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-04-04-223.sr.txt",
+    "versionId": "sha256:6ea66738b0a1d9605501ee7919f661cba8f465eb50caf6971ae947bf8a4af1e1",
+    "sourceTextVersionId": "sha256:6ea66738b0a1d9605501ee7919f661cba8f465eb50caf6971ae947bf8a4af1e1"
   },
   {
     "recordId": "acta:skg-1901-04-05-224",

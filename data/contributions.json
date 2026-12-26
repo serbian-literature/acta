@@ -5872,10 +5872,93 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n328/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n8/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-04-04-223.sr.txt",
+    "en_path": "texts/skg-1901-04-04-223.en.txt",
+    "printed_signature": "Павле Поповић.",
+    "title_en": "A lost work by Njegoš",
+    "notes": [
+      {
+        "kind": "source",
+        "anchor": "причањем",
+        "anchor_en": "account",
+        "sr": "У издању „Цел. дела Љ. Ненадовића“ 1894, стоји, јамачно погрешно: „писањем“ м. „причањем.“",
+        "en": "In the 1894 edition of the Collected Works of Lj. Nenadović, “writing” appears instead of “account”, surely in error."
+      },
+      {
+        "kind": "source",
+        "anchor": "Његуш.",
+        "anchor_en": "Njeguš.",
+        "sr": "Потписани је у свом писму стално писао „Његуш“.",
+        "en": "I had consistently written “Njeguš” in my letter."
+      },
+      {
+        "kind": "source",
+        "anchor": "Вуловића.",
+        "anchor_en": "Vulović.",
+        "sr": "Потписани је у реченом писму саопштио да се обраћао С. Вуловићу и Г. М. Милићевићу за обавештење о делу о којем је реч.",
+        "en": "In the said letter I explained that I had approached S. Vulović and G. M. Milićević for information about the work in question."
+      },
+      {
+        "kind": "source",
+        "anchor": "Лоренца,",
+        "anchor_en": "Lorenz,",
+        "sr": "Lorenz, Catalogue général de la librairie française, 1840–65, 1866–75, 1876–85, 1886–90.",
+        "en": "Lorenz, Catalogue général de la librairie française, 1840–65, 1866–75, 1876–85, 1886–90."
+      },
+      {
+        "kind": "source",
+        "anchor": "Хајнзијуса,",
+        "anchor_en": "Heinsius,",
+        "sr": "Heinsius, Allgemeiner Bücher-Lexicon, 1847–51, 1852–56 и даље.",
+        "en": "Heinsius, Allgemeiner Bücher-Lexicon, 1847–51, 1852–56 and onwards."
+      },
+      {
+        "kind": "source",
+        "anchor": "Греса,",
+        "anchor_en": "Graesse,",
+        "sr": "Graesse, Trésor des livres rares, 1859.",
+        "en": "Graesse, Trésor des livres rares, 1859."
+      },
+      {
+        "kind": "source",
+        "anchor": "Бринеа,",
+        "anchor_en": "Brunet,",
+        "sr": "Brunet, Manuel du libraire.",
+        "en": "Brunet, Manuel du libraire."
+      },
+      {
+        "kind": "source",
+        "anchor": "Керара",
+        "anchor_en": "Quérard",
+        "sr": "Quérard, Supercheries littéraires dévoilées, 1869.",
+        "en": "Quérard, Supercheries littéraires dévoilées, 1869."
+      },
+      {
+        "kind": "source",
+        "anchor": "Етингера",
+        "anchor_en": "Oettinger,",
+        "sr": "Oettinger, Bibliographie biographique universelle.",
+        "en": "Oettinger, Bibliographie biographique universelle."
+      },
+      {
+        "kind": "source",
+        "anchor": "има начина.",
+        "anchor_en": "ways of doing so.",
+        "sr": "Наћи н. пр. годину и датум смрти пишчеве, па тражити белешке о писцу у дневним новинама поводом његове смрти. Или се, уопште, обавест[ити] преко оних листова француских који служе као посредници за такве послове. [Оштећен отисак речи.]",
+        "en": "Find, for example, the year and date of the writer’s death, and seek notices of the writer in daily newspapers on the occasion of his death. Or, in general, obtain information through those French newspapers that act as intermediaries in such matters. [Word partially illegible in the scan.]"
+      }
+    ],
+    "verification": "Препис упоређен са целим прилогом на штампаним странама 317–320; очуван изворни правопис, укључујући цитирано писмо. Десет изворних напомена је сачувано, са означеним оштећеним отиском једне речи. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      317,
+      318,
+      319,
+      320
+    ]
   },
   {
     "id": "skg-1901-04-05-224",
