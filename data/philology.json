@@ -432,7 +432,7 @@
     "section": "acta",
     "title": "Њ. В. Краљ Милан I",
     "author": "Драгољуб М. Павловић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n140/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n140/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -446,16 +446,23 @@
     "publicationDate": "1901-02-16",
     "sourceData": {
       "Штампане странице у садржају": "133",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        133,
+        134,
+        135
+      ],
       "Потпис у садржају": "Др. Драг. М. Павловића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Др. Драг. Павловић",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-02-015.sr.txt",
+    "versionId": "sha256:a82d980464de03b6e28c82340fd0cd31be86d2615a2946f8b7ec5497bcb5d8e0",
+    "sourceTextVersionId": "sha256:a82d980464de03b6e28c82340fd0cd31be86d2615a2946f8b7ec5497bcb5d8e0"
   },
   {
     "recordId": "acta:skg-1901-01-02-016",
@@ -1344,7 +1351,7 @@
     "section": "acta",
     "title": "Отварање галерије слика у Народном музеју. — Пад Сталаћа, слика Ђ. Крстића",
     "author": "Богдан Поповић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n314/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n314/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -1358,16 +1365,25 @@
     "publicationDate": "1901-03-16",
     "sourceData": {
       "Штампане странице у садржају": "307",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        307,
+        308,
+        309,
+        310,
+        311
+      ],
       "Потпис у садржају": "Богдана Поповића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Богдан Поповић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-04-044.sr.txt",
+    "versionId": "sha256:c5a5cff225c9ff17660737cacfe1d4800c0c6ec6b3d6d6c4b0dcdd6cebeaf543",
+    "sourceTextVersionId": "sha256:c5a5cff225c9ff17660737cacfe1d4800c0c6ec6b3d6d6c4b0dcdd6cebeaf543"
   },
   {
     "recordId": "acta:skg-1901-01-04-045",

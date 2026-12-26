@@ -361,10 +361,36 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n140/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-02-015.sr.txt",
+    "en_path": "texts/skg-1901-01-02-015.en.txt",
+    "printed_signature": "Др. Драг. Павловић",
+    "title_en": "His Majesty King Milan I",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "(1872—1889)",
+        "anchor_en": "(1872–1889)",
+        "sr": "Године означавају владавину Милана Обреновића, најпре као кнеза (пунолетство 1872), а потом краља (1882–1889). Наведен датум смрти је по јулијанском календару: 29. јануар / 11. фебруар 1901.",
+        "en": "The dates indicate the reign of Milan Obrenović, first as prince (his majority in 1872), and then as king (1882–1889). The death date is given in the Julian calendar: 29 January / 11 February 1901."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Велику је Школу",
+        "anchor_en": "Great School",
+        "sr": "Велика школа, претеча Универзитета у Београду, основана 1863, постала је 1905. универзитет.",
+        "en": "The Great School (Velika škola), the precursor of the University of Belgrade, was established in 1863 and became a university in 1905."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      133,
+      134,
+      135
+    ]
   },
   {
     "id": "skg-1901-01-02-016",
@@ -1129,10 +1155,38 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n314/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-04-044.sr.txt",
+    "en_path": "texts/skg-1901-01-04-044.en.txt",
+    "printed_signature": "Богдан Поповић.",
+    "title_en": "Opening of the National Museum Picture Gallery — The Fall of Stalać, by Đorđe Krstić",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Грађанске Касине",
+        "anchor_en": "Citizens’ Club",
+        "sr": "Грађанска касина била је београдско друштво и место јавних окупљања и изложби.",
+        "en": "The Građanska Kasina (Citizens’ Club) in Belgrade was a social institution and venue for public events and exhibitions."
+      },
+      {
+        "kind": "translator",
+        "anchor": "In magnis",
+        "anchor_en": "In magnis",
+        "sr": "Почетак латинске изреке In magnis et voluisse sat est: у великим подухватима и сама воља је довољна. Аутор је оставља недовршеном.",
+        "en": "Opening of the Latin saying In magnis et voluisse sat est, “In great undertakings even to have wished is enough.” The author leaves it unfinished."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      307,
+      308,
+      309,
+      310,
+      311
+    ]
   },
   {
     "id": "skg-1901-01-04-045",
