@@ -564,6 +564,19 @@
     "authority_label": "Documented biographical or periodical source"
   },
   {
+    "id": "18625c133d95",
+    "name": "Недељко Кошанин",
+    "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n91/mode/1up",
+    "identity_evidence": "Потпис на стр. 80; потврђени биографски подаци САНУ (ботаничар, 1874–1934).",
+    "contributions": [
+      "skg-1901-04-01-192"
+    ],
+    "birth": "1874",
+    "death": "1934",
+    "authority_url": "https://www.sanu.ac.rs/clan/kosanin-nedeljko/",
+    "authority_label": "САНУ"
+  },
+  {
     "id": "caa372c4d373",
     "name": "Никола Вулић",
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n6/mode/1up",

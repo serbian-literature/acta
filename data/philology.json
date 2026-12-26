@@ -6002,10 +6002,10 @@
     "recordId": "acta:skg-1901-04-01-192",
     "section": "acta",
     "title": "Порекло човека од Ернеста Хекела",
-    "author": "М. Кошанина",
-    "status": "external",
-    "sourceURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n84/mode/1up",
-    "facsimileURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n84/mode/1up",
+    "author": "Недељко Кошанин",
+    "status": "local",
+    "sourceURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
+    "facsimileURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n90/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
     "collection": "Српски књижевни гласник",
     "volume": "IV",
@@ -6017,16 +6017,22 @@
     "publicationDate": "1901-10-01",
     "sourceData": {
       "Штампане странице у садржају": "73",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        79,
+        80
+      ],
       "Потпис у садржају": "М. Кошанина",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Н. Кошанин.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "Цео приказ преписан и упоређен са штампаним странама 79–80; очуван изворни правопис. Потпис и стварни почетак проверени на снимку; идентитет писца потврђен извором САНУ. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-04-01-192.sr.txt",
+    "versionId": "sha256:65b8dfacd1c7b974a306ef2cf0b03b5c64c8c99f23dd4dc702f82cec8e7ae8ff",
+    "sourceTextVersionId": "sha256:65b8dfacd1c7b974a306ef2cf0b03b5c64c8c99f23dd4dc702f82cec8e7ae8ff"
   },
   {
     "recordId": "acta:skg-1901-04-01-193",
