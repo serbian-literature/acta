@@ -1209,7 +1209,7 @@
     "section": "acta",
     "title": "Бугарске финансије",
     "author": "Момчило Нинчић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n294/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n294/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -1223,16 +1223,24 @@
     "publicationDate": "1901-03-16",
     "sourceData": {
       "Штампане странице у садржају": "287",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        287,
+        288,
+        289,
+        290
+      ],
       "Потпис у садржају": "Др. Момчила А. Нинчића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Др. Момчило А. Нинчић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-04-039.sr.txt",
+    "versionId": "sha256:04778c2cf9871eef27336f50c67c214247a35c31dc877ac38fbfe6e014a25224",
+    "sourceTextVersionId": "sha256:04778c2cf9871eef27336f50c67c214247a35c31dc877ac38fbfe6e014a25224"
   },
   {
     "recordId": "acta:skg-1901-01-04-040",
@@ -1329,7 +1337,7 @@
     "section": "acta",
     "title": "А. И. С. Јужин. — Словенски гости",
     "author": "Драгомир М. Јанковић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n310/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n310/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -1343,16 +1351,25 @@
     "publicationDate": "1901-03-16",
     "sourceData": {
       "Штампане странице у садржају": "303",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        303,
+        304,
+        305,
+        306,
+        307
+      ],
       "Потпис у садржају": "Драг. М. Јанковића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Драгомир М. Јанковић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-04-043.sr.txt",
+    "versionId": "sha256:ca2c538f03e72f03960471f038ab34a80f931f8e8ab79c5b5ec7685fbe5651c4",
+    "sourceTextVersionId": "sha256:ca2c538f03e72f03960471f038ab34a80f931f8e8ab79c5b5ec7685fbe5651c4"
   },
   {
     "recordId": "acta:skg-1901-01-04-044",

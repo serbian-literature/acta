@@ -1072,10 +1072,37 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n294/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-04-039.sr.txt",
+    "en_path": "texts/skg-1901-01-04-039.en.txt",
+    "printed_signature": "Др. Момчило А. Нинчић.",
+    "title_en": "Bulgarian Finances",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Стамбулова",
+        "anchor_en": "Stambolov",
+        "sr": "Стефан Стамболов (1854–1895), председник владе Кнежевине Бугарске 1887–1894.",
+        "en": "Stefan Stambolov (1854–1895), prime minister of the Principality of Bulgaria from 1887 to 1894."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Ратови у Китају и Јужној Африци",
+        "anchor_en": "The wars in China and South Africa",
+        "sr": "Боксерски устанак и међународна интервенција у Кини 1899–1901, и Други англо-бурски рат 1899–1902.",
+        "en": "The Boxer Uprising and international intervention in China (1899–1901), and the Second Anglo-Boer War (1899–1902)."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      287,
+      288,
+      289,
+      290
+    ]
   },
   {
     "id": "skg-1901-01-04-040",
@@ -1160,10 +1187,45 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n310/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-04-043.sr.txt",
+    "en_path": "texts/skg-1901-01-04-043.en.txt",
+    "printed_signature": "Драгомир М. Јанковић.",
+    "title_en": "A. I. S. Yuzhin. Slavic Guests",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "А. И. С. Јужин",
+        "anchor_en": "A. I. S. Yuzhin",
+        "sr": "Александар Иванович Сумбатов-Јужин (1857–1927), руски глумац и драмски писац.",
+        "en": "Alexander Ivanovich Sumbatov-Yuzhin (1857–1927), Russian actor and dramatist."
+      },
+      {
+        "kind": "translator",
+        "anchor": "малоруска",
+        "anchor_en": "Ukrainian",
+        "sr": "„Малоруски” је историјски назив за украјински, карактеристичан за тадашњу терминологију Руског царства.",
+        "en": "The original uses the historical imperial Russian term malorusska (“Little Russian”) for Ukrainian."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Кина",
+        "anchor_en": "Kean",
+        "sr": "Улога Едмунда Кина у драми Александра Диме о славном енглеском глумцу.",
+        "en": "The role of Edmund Kean in Alexandre Dumas’s play about the celebrated English actor."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      303,
+      304,
+      305,
+      306,
+      307
+    ]
   },
   {
     "id": "skg-1901-01-04-044",
