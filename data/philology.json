@@ -192,7 +192,7 @@
     "section": "acta",
     "title": "Егзактне природне науке у XIX веку",
     "author": "Светолик Радовановић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -206,16 +206,25 @@
     "publicationDate": "1901-02-01",
     "sourceData": {
       "Штампане странице у садржају": "57",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
       "Потпис у садржају": "Др. Св. Радовановића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Dr. Св. Радовановић,",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-01-007.sr.txt",
+    "versionId": "sha256:0359b8ed17ad0f67323606b93c05d8f888ab697e9c6f151ce6998320045462bf",
+    "sourceTextVersionId": "sha256:0359b8ed17ad0f67323606b93c05d8f888ab697e9c6f151ce6998320045462bf"
   },
   {
     "recordId": "acta:skg-1901-01-01-008",
@@ -565,7 +574,7 @@
     "section": "acta",
     "title": "Егзактне природне науке у XIX веку",
     "author": "Светолик Радовановић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n157/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n157/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -579,16 +588,25 @@
     "publicationDate": "1901-02-16",
     "sourceData": {
       "Штампане странице у садржају": "150",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
       "Потпис у садржају": "Др. Св. Радовановића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Dr. Свет. Радовановић",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-02-019.sr.txt",
+    "versionId": "sha256:3e3df1f31861c6dca7d7273b0b24649aa52780588429774c2f274e2473e587b4",
+    "sourceTextVersionId": "sha256:3e3df1f31861c6dca7d7273b0b24649aa52780588429774c2f274e2473e587b4"
   },
   {
     "recordId": "acta:skg-1901-01-02-020",

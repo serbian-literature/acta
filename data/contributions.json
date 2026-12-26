@@ -185,10 +185,38 @@
     "serial_part": "I",
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n64/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-01-007.sr.txt",
+    "en_path": "texts/skg-1901-01-01-007.en.txt",
+    "printed_signature": "Dr. Св. Радовановић,",
+    "title_en": "The Exact Natural Sciences in the Nineteenth Century, I",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "тзв. етра",
+        "anchor_en": "so-called ether",
+        "sr": "Историјски преглед из 1901. описује етар као претпостављену средину простирања светлости. Специјална теорија релативности (1905) учинила је такав светлоносни етар непотребним.",
+        "en": "This historical survey of 1901 describes ether as the hypothesised medium of light propagation. Special relativity (1905) removed the need for such a luminiferous ether."
+      },
+      {
+        "kind": "translator",
+        "anchor": "400 билиона",
+        "anchor_en": "400 trillion",
+        "sr": "Билион је у тадашњој српској дугој скали 10¹²; број од 400 билиона у секунди одговара приближно 400 THz.",
+        "en": "Bilion here uses the long scale, 10¹²; 400 trillion per second is approximately 400 THz."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      57,
+      58,
+      59,
+      60,
+      61
+    ]
   },
   {
     "id": "skg-1901-01-01-008",
@@ -493,10 +521,38 @@
     "serial_part": "II",
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n157/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-02-019.sr.txt",
+    "en_path": "texts/skg-1901-01-02-019.en.txt",
+    "printed_signature": "Dr. Свет. Радовановић",
+    "title_en": "The Exact Natural Sciences in the Nineteenth Century, II",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "закон периода",
+        "anchor_en": "periodic law",
+        "sr": "Опис из 1901. полази од атомских тежина; савремено периодно уређење елемената заснива се на атомском броју.",
+        "en": "The 1901 account uses atomic weights; modern periodic ordering of the elements is based on atomic number."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Ле-Бон",
+        "anchor_en": "Le Bel",
+        "sr": "У извору је одштампано „Ле-Бон”; према контексту реч је о Жозефу Ашилу Ле Белу (Joseph Achille Le Bel, 1847–1930), који је 1874. независно од Ван т Хофа предложио просторну структуру молекула.",
+        "en": "The source prints “Le-Bon”; in context this is Joseph Achille Le Bel (1847–1930), who independently of Van ’t Hoff proposed a spatial molecular structure in 1874."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      150,
+      151,
+      152,
+      153,
+      154
+    ]
   },
   {
     "id": "skg-1901-01-02-020",
