@@ -2542,9 +2542,9 @@
     "section": "acta",
     "title": "Планина од Е. Реклиа",
     "author": "Јован Жујовић",
-    "status": "external",
-    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
-    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
+    "status": "local",
+    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
+    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
     "collection": "Српски књижевни гласник",
     "volume": "II",
@@ -2556,16 +2556,23 @@
     "publicationDate": "1901-05-01",
     "sourceData": {
       "Штампане странице у садржају": "229",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        236,
+        237,
+        238
+      ],
       "Потпис у садржају": "Ј. М. Жујовића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Ј. М. Жујовић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-03-081.sr.txt",
+    "versionId": "sha256:01e40caac774010c34f8f28b13bd59f8d4e7cc6a6a84959cdbb884412e3082a8",
+    "sourceTextVersionId": "sha256:01e40caac774010c34f8f28b13bd59f8d4e7cc6a6a84959cdbb884412e3082a8"
   },
   {
     "recordId": "acta:skg-1901-02-03-082",
@@ -4039,7 +4046,7 @@
     "section": "acta",
     "title": "Моћ љубави од Душана Николића",
     "author": "Павле Поповић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -4053,16 +4060,22 @@
     "publicationDate": "1901-07-01",
     "sourceData": {
       "Штампане странице у садржају": "72",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        72,
+        73
+      ],
       "Потпис у садржају": "П. Поповића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "П. П.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-03-01-130.sr.txt",
+    "versionId": "sha256:a9a16bf14d1ddf33f8f1c1cf582a914681b2f30d727b520c4191b880c30922ef",
+    "sourceTextVersionId": "sha256:a9a16bf14d1ddf33f8f1c1cf582a914681b2f30d727b520c4191b880c30922ef"
   },
   {
     "recordId": "acta:skg-1901-03-01-131",

@@ -2236,7 +2236,7 @@
     "volume": "II",
     "fascicle": 3,
     "printed_pages": "229",
-    "start_page": 229,
+    "start_page": 236,
     "type": "criticism",
     "title": "Планина од Е. Реклиа",
     "printed_attribution": "Ј. М. Жујовића",
@@ -2244,12 +2244,38 @@
     "author_id": "ef7038c11ef5",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n240/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n247/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-03-081.sr.txt",
+    "en_path": "texts/skg-1901-02-03-081.en.txt",
+    "printed_signature": "Ј. М. Жујовић.",
+    "title_en": "Élisée Reclus: The Mountain",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Е. Рекли",
+        "anchor_en": "É. Reclus",
+        "sr": "Елизе Рекли (1830–1905), француски географ и анархистички мислилац; његова Histoire d’une montagne објављена је 1880.",
+        "en": "Élisée Reclus (1830–1905), French geographer and anarchist thinker; Histoire d’une montagne was published in 1880."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Хецелову",
+        "anchor_en": "Hetzel's",
+        "sr": "Пјер-Жил Ецел (Pierre-Jules Hetzel, 1814–1886), француски издавач познат по образовним издањима за младе.",
+        "en": "Pierre-Jules Hetzel (1814–1886), French publisher known for educational books for younger readers."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      236,
+      237,
+      238
+    ]
   },
   {
     "id": "skg-1901-02-03-082",
@@ -3430,10 +3456,35 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n83/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-03-01-130.sr.txt",
+    "en_path": "texts/skg-1901-03-01-130.en.txt",
+    "printed_signature": "П. П.",
+    "title_en": "Dušan Nikolić: The Power of Love",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "слику",
+        "anchor_en": "rhyme",
+        "sr": "„Слик” је овде старији књижевнотеоријски назив за риму, а „слику” датив којим писац означава жртвовање смисла рими.",
+        "en": "The Serbian noun slik is an older literary term for rhyme. The review criticises artificial Serbian rhymes, so the actual forms are retained in the English discussion; the quoted verses are translated for meaning rather than assigned invented English rhymes."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Дични Змају",
+        "anchor_en": "Worthy Zmaj",
+        "sr": "Јован Јовановић Змај (1833–1904), српски песник кога рецензирани писац у стиху помиње.",
+        "en": "Jovan Jovanović Zmaj (1833–1904), the Serbian poet mentioned in Nikolić’s quoted verse."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      72,
+      73
+    ]
   },
   {
     "id": "skg-1901-03-01-131",
