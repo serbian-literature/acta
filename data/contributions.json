@@ -114,10 +114,37 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n56/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-01-005.sr.txt",
+    "en_path": "texts/skg-1901-01-01-005.en.txt",
+    "printed_signature": "Драг. М. Павловић.",
+    "title_en": "Queen Victoria",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "(8 јануара)",
+        "anchor_en": "(8 January)",
+        "sr": "Тако у извору. Краљица Викторија умрла је 22. јануара 1901. по грегоријанском календару (9. јануара по јулијанском), а владала је од 20. јуна 1837.",
+        "en": "Date as printed. Queen Victoria died on 22 January 1901 in the Gregorian calendar (9 January Julian), and had reigned since 20 June 1837."
+      },
+      {
+        "kind": "translator",
+        "anchor": "енглеско-трансвалског",
+        "anchor_en": "Anglo-Transvaal War",
+        "sr": "Други англо-бурски рат, 1899–1902, између Британског царства и бурских република Трансвал и Слободна Држава Орање.",
+        "en": "The Second Anglo-Boer War (1899–1902), between the British Empire and the Boer republics of the Transvaal and Orange Free State."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      49,
+      50,
+      51,
+      52
+    ]
   },
   {
     "id": "skg-1901-01-01-006",
@@ -1393,10 +1420,36 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-01-056.sr.txt",
+    "en_path": "texts/skg-1901-02-01-056.en.txt",
+    "printed_signature": "Љуб. Стојановић.",
+    "title_en": "Review of E. Sprostranov’s Catalogue of Manuscripts",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "реценсија",
+        "anchor_en": "recension",
+        "sr": "Овде: језичка редакција црквенословенских текстова (српска, бугарска или руска), а не етничко порекло писара.",
+        "en": "Here recension denotes the linguistic form of Church Slavonic texts (Serbian, Bulgarian or Russian), not necessarily the scribe’s ethnicity."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Нежита",
+        "anchor_en": "Nežit",
+        "sr": "Нежит је назив за болест, често зубобољу или бол у глави, у средњовековним словенским молитвеним текстовима.",
+        "en": "Nežit is a term for an illness, often toothache or pain in the head, in medieval Slavonic prayer texts."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      69,
+      70,
+      71
+    ]
   },
   {
     "id": "skg-1901-02-01-057",
@@ -1445,7 +1498,7 @@
     "volume": "II",
     "fascicle": 1,
     "printed_pages": "69",
-    "start_page": 69,
+    "start_page": 72,
     "type": "criticism",
     "title": "Словенски век",
     "printed_attribution": "Љуб. Стојановића",
@@ -1453,12 +1506,22 @@
     "author_id": "1f4597416349",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n83/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-01-058.sr.txt",
+    "en_path": "texts/skg-1901-02-01-058.en.txt",
+    "printed_signature": "—о.",
+    "title_en": "The Slavic Age",
+    "notes": [],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      72,
+      73
+    ]
   },
   {
     "id": "skg-1901-02-01-059",

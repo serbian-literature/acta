@@ -124,7 +124,7 @@
     "section": "acta",
     "title": "Краљица Викторија",
     "author": "Драгољуб М. Павловић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n56/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n56/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -138,16 +138,24 @@
     "publicationDate": "1901-02-01",
     "sourceData": {
       "Штампане странице у садржају": "49",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        49,
+        50,
+        51,
+        52
+      ],
       "Потпис у садржају": "Др. Драг. Павловића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Драг. М. Павловић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-01-01-005.sr.txt",
+    "versionId": "sha256:ce7c19ba415e2e36ed7bb6aa4e670ca321e097976f3fdd93244334656432df5b",
+    "sourceTextVersionId": "sha256:ce7c19ba415e2e36ed7bb6aa4e670ca321e097976f3fdd93244334656432df5b"
   },
   {
     "recordId": "acta:skg-1901-01-01-006",
@@ -1701,7 +1709,7 @@
     "section": "acta",
     "title": "Опис рукописа у библиотеци Св. Синода у Софији",
     "author": "Љубомир Стојановић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -1715,16 +1723,23 @@
     "publicationDate": "1901-04-01",
     "sourceData": {
       "Штампане странице у садржају": "69",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        69,
+        70,
+        71
+      ],
       "Потпис у садржају": "Љуб. Стојановића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Љуб. Стојановић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-01-056.sr.txt",
+    "versionId": "sha256:21044d9c5b6d7b4e4d8932ed660ec0108ceda103d5188610b7c68fe9f6e63657",
+    "sourceTextVersionId": "sha256:21044d9c5b6d7b4e4d8932ed660ec0108ceda103d5188610b7c68fe9f6e63657"
   },
   {
     "recordId": "acta:skg-1901-02-01-057",
@@ -1767,9 +1782,9 @@
     "section": "acta",
     "title": "Словенски век",
     "author": "Љубомир Стојановић",
-    "status": "external",
-    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
-    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
+    "status": "local",
+    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n83/mode/1up",
+    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n83/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
     "collection": "Српски књижевни гласник",
     "volume": "II",
@@ -1781,16 +1796,22 @@
     "publicationDate": "1901-04-01",
     "sourceData": {
       "Штампане странице у садржају": "69",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        72,
+        73
+      ],
       "Потпис у садржају": "Љуб. Стојановића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "—о.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n6/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-01-058.sr.txt",
+    "versionId": "sha256:0aedce65f3bfcaac571d52559ef0411a9beceefef14752a2f47c452208c094e4",
+    "sourceTextVersionId": "sha256:0aedce65f3bfcaac571d52559ef0411a9beceefef14752a2f47c452208c094e4"
   },
   {
     "recordId": "acta:skg-1901-02-01-059",
