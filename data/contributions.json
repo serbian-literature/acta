@@ -5565,10 +5565,67 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n241/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-04-03-210.sr.txt",
+    "en_path": "texts/skg-1901-04-03-210.en.txt",
+    "printed_signature": "Милан Грол.",
+    "title_en": "Public opinion in France by Dr Jovan Skerlić",
+    "notes": [
+      {
+        "kind": "source",
+        "anchor": "стр. 237).",
+        "anchor_en": "237 pages.)",
+        "sr": "L’opinion publique en France d’après la poésie politique et sociale de 1830 à 1848. — Lausanne, 1901.",
+        "en": "L’opinion publique en France d’après la poésie politique et sociale de 1830 à 1848. — Lausanne, 1901."
+      },
+      {
+        "kind": "source",
+        "anchor": "Романтизам, вели Иго",
+        "anchor_en": "“Romanticism,” says Hugo",
+        "sr": "Предговор Ернанију, 1830.",
+        "en": "Preface to Hernani, 1830."
+      },
+      {
+        "kind": "source",
+        "anchor": "религију и отаџбину.",
+        "anchor_en": "a religion and a fatherland.",
+        "sr": "В. И. Предг. Од. и Баладама.",
+        "en": "Victor Hugo, preface to Odes and Ballads."
+      },
+      {
+        "kind": "source",
+        "anchor": "веку што је протекао.",
+        "anchor_en": "the century that has passed.",
+        "sr": "Ј. Ск. стр. 224.",
+        "en": "Jovan Skerlić, p. 224."
+      },
+      {
+        "kind": "source",
+        "anchor": "њиховим идејама.",
+        "anchor_en": "their ideas.",
+        "sr": "Ламартин. Ј. Ск. стр. 231.",
+        "en": "Lamartine, cited in Jovan Skerlić, p. 231."
+      },
+      {
+        "kind": "source",
+        "anchor": "неспокојну епоху.",
+        "anchor_en": "restless epoch.",
+        "sr": "Ј. Ск. стр. 235.",
+        "en": "Jovan Skerlić, p. 235."
+      }
+    ],
+    "verification": "Препис упоређен са целим приказом на штампаним странама 230–235; сачувано свих шест изворних напомена и изворни правопис. Једно слово у оштећеном отиску допуњено у угластој загради. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      230,
+      231,
+      232,
+      233,
+      234,
+      235
+    ]
   },
   {
     "id": "skg-1901-04-03-211",

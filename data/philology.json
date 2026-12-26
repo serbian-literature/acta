@@ -6534,7 +6534,7 @@
     "section": "acta",
     "title": "Јавно мишљење у Француској од Др. Јована Скерлића",
     "author": "Милан Грол",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n241/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n241/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -6548,16 +6548,26 @@
     "publicationDate": "1901-11-01",
     "sourceData": {
       "Штампане странице у садржају": "230",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        230,
+        231,
+        232,
+        233,
+        234,
+        235
+      ],
       "Потпис у садржају": "Милана Грола",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Милан Грол.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig04beoguoft/page/n7/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "Препис упоређен са целим приказом на штампаним странама 230–235; сачувано свих шест изворних напомена и изворни правопис. Једно слово у оштећеном отиску допуњено у угластој загради. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-04-03-210.sr.txt",
+    "versionId": "sha256:4f9f9fc398ffb21caeb16851068892a7a6a60e8e9098fc7e3b62b89fb4bc291e",
+    "sourceTextVersionId": "sha256:4f9f9fc398ffb21caeb16851068892a7a6a60e8e9098fc7e3b62b89fb4bc291e"
   },
   {
     "recordId": "acta:skg-1901-04-03-211",
