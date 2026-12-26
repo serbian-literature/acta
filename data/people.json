@@ -138,7 +138,16 @@
     "birth": 1865,
     "death": 1928,
     "authority_url": "https://www.sanu.ac.rs/clan/jovanovic-ljubomir/",
-    "authority_label": "Documented biographical or periodical source"
+    "authority_label": "Documented biographical or periodical source",
+    "portrait_url": "https://serbian-literature.github.io/theoria/art/authors/ljubomir-jovanovic.jpg",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Prvi_profesori_Beogradskog_univerziteta,_1905.jpg",
+    "portrait_credit_sr": "САНУ, први професори Београдског универзитета (1905).",
+    "portrait_credit_en": "SASA, first professors of the University of Belgrade (1905).",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "portrait_changes_sr": "Исечак групне фотографије.",
+    "portrait_changes_en": "Crop of group photograph.",
+    "portrait_rights_verified": "CC BY-SA 4.0"
   },
   {
     "id": "1f4597416349",
@@ -400,7 +409,16 @@
     "birth": 1866,
     "death": 1920,
     "authority_url": "https://pseudonimi.unilib.rs/pregled/p-064",
-    "authority_label": "Documented biographical or periodical source"
+    "authority_label": "Documented biographical or periodical source",
+    "portrait_url": "https://serbian-literature.github.io/theoria/art/authors/dragoljub-pavlovic.jpg",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Dragoljub_Pavlovi%C4%87.jpg",
+    "portrait_credit_sr": "САНУ — исечак групне фотографије, 1905.",
+    "portrait_credit_en": "SASA — crop of a group photograph, 1905.",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "portrait_changes_sr": "Изворни исечак, без нових измена.",
+    "portrait_changes_en": "Original crop, no new changes.",
+    "portrait_rights_verified": "CC BY-SA 4.0"
   },
   {
     "id": "199bd771d49e",
@@ -561,7 +579,16 @@
     "birth": 1876,
     "death": 1949,
     "authority_url": "https://www.sanu.ac.rs/clan/nincic-momcilo/",
-    "authority_label": "Documented biographical or periodical source"
+    "authority_label": "Documented biographical or periodical source",
+    "portrait_url": "https://serbian-literature.github.io/theoria/art/authors/momcilo-nincic.jpg",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Mom%C4%8Dilo_Nin%C4%8Di%C4%87_Portrait.jpg",
+    "portrait_credit_sr": "Народна радикална странка, објављено 1925; Универзитетска библиотека.",
+    "portrait_credit_en": "People’s Radical Party, published 1925; University Library.",
+    "portrait_license": "",
+    "portrait_license_url": "",
+    "portrait_changes_sr": "Без измена.",
+    "portrait_changes_en": "Unaltered.",
+    "portrait_rights_verified": "Original 1925 publication (Serbian historical photograph, US pre-1931)"
   },
   {
     "id": "18625c133d95",
@@ -574,7 +601,16 @@
     "birth": "1874",
     "death": "1934",
     "authority_url": "https://www.sanu.ac.rs/clan/kosanin-nedeljko/",
-    "authority_label": "САНУ"
+    "authority_label": "САНУ",
+    "portrait_url": "https://serbian-literature.github.io/theoria/art/authors/nedeljko-kosanin.jpg",
+    "portrait_source": "https://archive.org/details/acta-botanica-croatica_1934_9/page/n6/mode/1up",
+    "portrait_credit_sr": "Недељко Кошанин, фотографија уз некролог Валеа Воука, Acta Botanica Instituti Botanici Regalis Universitatis Zagrebensis, 1934, том IX, портретна табла.",
+    "portrait_credit_en": "Nedeljko Košanin, photograph accompanying Vale Vouk’s obituary, Acta Botanica Instituti Botanici Regalis Universitatis Zagrebensis, 1934, vol. IX, portrait plate.",
+    "portrait_license": "CC BY 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "portrait_changes_sr": "Кадрирано и умањено.",
+    "portrait_changes_en": "Cropped and resized.",
+    "portrait_rights_verified": "Publisher's archive reuse policy (CC BY 4.0); anonymous photographic plate, published 1934"
   },
   {
     "id": "caa372c4d373",
@@ -714,7 +750,16 @@
     "birth": 1863,
     "death": 1928,
     "authority_url": "https://sgd.rs/wp-content/uploads/2019/06/Iz_istorije_Srpskog_geoloskog_drustva_2.pdf#page=2",
-    "authority_label": "Documented biographical or periodical source"
+    "authority_label": "Documented biographical or periodical source",
+    "portrait_url": "https://serbian-literature.github.io/theoria/art/authors/svetolik-radovanovic.jpg",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Svetolik_Radovanovi%C4%87.jpg",
+    "portrait_credit_sr": "Завичајни музеј Алексинац, фотографија пре 1928. године.",
+    "portrait_credit_en": "Museum of Aleksinac, photograph before 1928.",
+    "portrait_license": "CC BY 3.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "portrait_changes_sr": "Без измена.",
+    "portrait_changes_en": "Unaltered.",
+    "portrait_rights_verified": "CC BY 3.0 museum permission confirmed by Wikimedia VRT ticket #2014053010008632 on exact file page"
   },
   {
     "id": "576c5c743573",
