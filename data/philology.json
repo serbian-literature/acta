@@ -3333,9 +3333,9 @@
     "section": "acta",
     "title": "Латинско-хрватски рјечник за школе",
     "author": "Василије Ђерић",
-    "status": "external",
-    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
-    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "status": "local",
+    "sourceURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
+    "facsimileURL": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
     "collection": "Српски књижевни гласник",
     "volume": "II",
@@ -3347,16 +3347,23 @@
     "publicationDate": "1901-06-01",
     "sourceData": {
       "Штампане странице у садржају": "387",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        391,
+        392,
+        393
+      ],
       "Потпис у садржају": "В. Ђерића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "В. Ђерић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-02-05-106.sr.txt",
+    "versionId": "sha256:978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2",
+    "sourceTextVersionId": "sha256:978fbc5413439700c8953aed238d26c5ea23b878c3f32e676ed1c2db24453fb2"
   },
   {
     "recordId": "acta:skg-1901-02-05-107",
@@ -5376,7 +5383,7 @@
     "section": "acta",
     "title": "Туђински бисер од Вој. Ј. Илића",
     "author": "Јеремија Живановић",
-    "status": "external",
+    "status": "local",
     "sourceURL": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
     "facsimileURL": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
     "sourceWorkTitle": "Српски књижевни гласник",
@@ -5390,16 +5397,24 @@
     "publicationDate": "1901-09-01",
     "sourceData": {
       "Штампане странице у садржају": "397",
-      "Проверене странице прилога": null,
+      "Проверене странице прилога": [
+        397,
+        398,
+        399,
+        400
+      ],
       "Потпис у садржају": "Јер. Живановића",
-      "Потпис на крају текста": null,
+      "Потпис на крају текста": "Јер. Живановић.",
       "Садржај": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n8/mode/1up",
       "Изворни аутор": null,
       "Преводилац у издању": null
     },
-    "completeness": "unknown",
-    "orthography": null,
-    "verification": null
+    "completeness": "complete",
+    "orthography": "original",
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "textURL": "/acta/texts/skg-1901-03-05-173.sr.txt",
+    "versionId": "sha256:1b7eeed2e61341a5d314f08be8ec60c69d9ebf2249fac38318f21ce7b238d7cd",
+    "sourceTextVersionId": "sha256:1b7eeed2e61341a5d314f08be8ec60c69d9ebf2249fac38318f21ce7b238d7cd"
   },
   {
     "recordId": "acta:skg-1901-03-05-174",

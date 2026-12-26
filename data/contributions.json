@@ -2935,7 +2935,7 @@
     "volume": "II",
     "fascicle": 5,
     "printed_pages": "387",
-    "start_page": 387,
+    "start_page": 391,
     "type": "criticism",
     "title": "Латинско-хрватски рјечник за школе",
     "printed_attribution": "В. Ђерића",
@@ -2943,12 +2943,31 @@
     "author_id": "4fdf256dfca7",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n402/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-05-106.sr.txt",
+    "en_path": "texts/skg-1901-02-05-106.en.txt",
+    "printed_signature": "В. Ђерић.",
+    "title_en": "Mirko Divković: Latin–Croatian Dictionary for Schools",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Алцибијад",
+        "anchor_en": "Alcibijad",
+        "sr": "У преводу су задржани транслитеровани облици које Ђерић критикује; наметање уобичајених енглеских облика имена прикрило би разлике у транскрипцији о којима расправља.",
+        "en": "The contrasting name forms criticised by Đerić have been transliterated rather than replaced by conventional English spellings, since doing so would conceal the orthographic differences under discussion."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      391,
+      392,
+      393
+    ]
   },
   {
     "id": "skg-1901-02-05-107",
@@ -4591,10 +4610,37 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n408/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n8/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-03-05-173.sr.txt",
+    "en_path": "texts/skg-1901-03-05-173.en.txt",
+    "printed_signature": "Јер. Живановић.",
+    "title_en": "Voj. J. Ilić: Foreign Pearls",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Nacht — Macht",
+        "anchor_en": "Nacht — Macht",
+        "sr": "Немачки пар речи значи „ноћ — моћ”, па се његово значење и рима случајно подударају са српским паром.",
+        "en": "The German words mean “night — might”: their meanings and rhyme happen to correspond to the Serbian noć — moć. Serbian examples are translated semantically rather than artificially rhymed, so the reviewer’s observations remain intelligible."
+      },
+      {
+        "kind": "translator",
+        "anchor": "упокојенога Војислава Ј. Илића",
+        "anchor_en": "late Vojislav J. Ilić",
+        "sr": "Критичар разликује преводиоца од ранијег песника Војислава Илића (1860–1894), с којим је по имену и потпису могао бити замењен.",
+        "en": "The reviewer distinguishes the translator from the earlier poet Vojislav Ilić (1860–1894), with whom he could be confused because of their similar names and signature."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      397,
+      398,
+      399,
+      400
+    ]
   },
   {
     "id": "skg-1901-03-05-174",
