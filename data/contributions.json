@@ -4471,10 +4471,33 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n318/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig03beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-03-04-161.sr.txt",
+    "en_path": "texts/skg-1901-03-04-161.en.txt",
+    "printed_signature": "Милан Грол.",
+    "title_en": "Shattered Ideals by Svetolik Ranković",
+    "notes": [
+      {
+        "kind": "source",
+        "anchor": "често необично наивне",
+        "anchor_en": "often unusually naïve",
+        "sr": "Као: „Никола је био необично бистар, од оних старих великошколаца, који сваку занимљиву појаву дубоко анализу...“ и т. д. (стр. 39) или: „У том осмеху исписана је бездна грешне пожуде, ширетлука“ и нечега што највише личи на љубавни занос, а није то. Сликарска четкица могла би то најбоље представити (стр. 117), и др.",
+        "en": "For example: “Nikola was unusually intelligent, one of those former Higher School students who deeply analyse every interesting phenomenon...” etc. (p. 39); or: “In that smile was written an abyss of sinful lust, roguery” and of something that most resembles amorous rapture but is not that. A painter’s brush could best portray it (p. 117), and others."
+      }
+    ],
+    "verification": "Препис упоређен са целим приказом на штампаним странама 307–313; очувани цитати, изворни правопис и једна изворна напомена. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313
+    ]
   },
   {
     "id": "skg-1901-03-04-162",
