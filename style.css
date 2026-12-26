@@ -5,3 +5,10 @@ h1,h2,h3{font-family:var(--serif);line-height:1.25;margin:0 0 16px}h1{font-size:
 @media(max-width:940px){.row{gap:9px}.mobile{display:block;background:none;border:1px solid var(--line);padding:8px;margin-left:auto}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--sheet);padding:20px;box-shadow:0 3px 10px #0002}nav.open{display:flex}.cards,.issue-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{gap:20px}}@media(max-width:600px){main{padding:27px 0}.hero{grid-template-columns:1fr}.hero figure img{max-height:250px}.stats{grid-template-columns:repeat(2,1fr)}.cards,.issue-list{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.split{gap:6px}.reading{font-size:.86rem;line-height:1.6}.reader-card{padding:9px}.brand{font-size:1.7rem}.footer-row{align-items:start;gap:18px}.tools .button{font-size:.85rem}.card{padding:15px}} 
 .person-card{display:flex;gap:13px;align-items:center}.person-portrait{width:76px;height:98px;object-fit:cover;object-position:50% 30%;border:4px solid white;box-shadow:0 0 0 1px var(--line);flex:none}.person-detail{display:flex;gap:24px;align-items:start}.person-detail .person-portrait{width:160px;height:auto;max-height:230px;object-fit:contain}.person-detail>div{min-width:0}.person-detail .head{margin:0 0 8px}.person-card h3{margin:0}.person-card .rowmeta{margin:4px 0}
 @media(max-width:500px){.person-detail .person-portrait{width:96px}.person-detail{gap:13px}}
+
+/* Both languages remain visible, with an independently scrollable panel in each column. */
+.split{align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.split .reader-card{display:flex;flex-direction:column;min-width:0}
+.split .reader-card h2{margin-bottom:10px}
+.split .reading{height:clamp(260px,60vh,760px);overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:thin;padding-right:8px;touch-action:pan-y}
+@media(max-width:600px){.split .reading{height:clamp(230px,64dvh,670px);padding-right:3px;scrollbar-gutter:auto;line-height:1.5}.split .reader-card{min-width:0;padding:7px}.split{gap:5px}}
