@@ -356,10 +356,28 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n143/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-02-016.sr.txt",
+    "en_path": "texts/skg-1901-01-02-016.en.txt",
+    "printed_signature": "Јаша М. Продановић.",
+    "title_en": "Dr Svetozar Miletić",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Милетићем",
+        "anchor_en": "Miletić",
+        "sr": "Светозар Милетић (1826–1901), политичар и вођа Срба у Хабзбуршкој монархији, оснивач Српске народне слободоумне странке.",
+        "en": "Svetozar Miletić (1826–1901), political leader of the Serbs of the Habsburg Monarchy and founder of the Serbian National Liberal Party."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      136,
+      137
+    ]
   },
   {
     "id": "skg-1901-01-02-017",
@@ -456,7 +474,7 @@
     "volume": "I",
     "fascicle": 2,
     "printed_pages": "154-157",
-    "start_page": 154,
+    "start_page": 157,
     "type": "criticism",
     "title": "Геологија Србије, II, део од Ј. М. Жујовића",
     "printed_attribution": "Др. Св. Радовановића",
@@ -464,12 +482,22 @@
     "author_id": "30e8d2f3cee9",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n161/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n164/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-02-021.sr.txt",
+    "en_path": "texts/skg-1901-01-02-021.en.txt",
+    "printed_signature": "Др. Свет. Радовановић.",
+    "title_en": "The Geology of Serbia, Part II, by J. M. Žujović",
+    "notes": [],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      157,
+      158
+    ]
   },
   {
     "id": "skg-1901-01-02-022",
@@ -681,10 +709,36 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n233/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-03-030.sr.txt",
+    "en_path": "texts/skg-1901-01-03-030.en.txt",
+    "printed_signature": "Ст. Станојевић.",
+    "title_en": "Review of Jovan Đorđević’s History of the Serbian People",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "longus est ordo",
+        "anchor_en": "longus est ordo",
+        "sr": "Латински: дуг је низ.",
+        "en": "Latin: the list is long."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Крумбахер",
+        "anchor_en": "Krumbacher",
+        "sr": "Карл Крумбахер (1856–1909), немачки византолог, аутор Geschichte der byzantinischen Litteratur (1891; друго издање 1897).",
+        "en": "Karl Krumbacher (1856–1909), German Byzantinist and author of Geschichte der byzantinischen Litteratur (1891; second edition 1897)."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      226,
+      227,
+      228
+    ]
   },
   {
     "id": "skg-1901-01-03-031",
@@ -693,7 +747,7 @@
     "volume": "I",
     "fascicle": 3,
     "printed_pages": "226-228",
-    "start_page": 226,
+    "start_page": 228,
     "type": "criticism",
     "title": "Брига од Херм. Судермана",
     "printed_attribution": "Љуб. Јовановића",
@@ -701,12 +755,30 @@
     "author_id": "8e817fc2e99e",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n233/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n235/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-01-03-031.sr.txt",
+    "en_path": "texts/skg-1901-01-03-031.en.txt",
+    "printed_signature": "Љ. Ј.",
+    "title_en": "Review of Hermann Sudermann’s Care",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Српске Књижевне Задруге",
+        "anchor_en": "Serbian Literary Cooperative",
+        "sr": "Српска књижевна задруга, основана 1892. у Београду, објављивала је домаћу и преводну књижевност; Забавник је једна њена серија.",
+        "en": "The Serbian Literary Cooperative, founded in Belgrade in 1892, published Serbian and translated literature; Zabavnik was one of its series."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      228,
+      229
+    ]
   },
   {
     "id": "skg-1901-01-03-032",
@@ -1333,7 +1405,7 @@
     "volume": "II",
     "fascicle": 1,
     "printed_pages": "69",
-    "start_page": 69,
+    "start_page": 71,
     "type": "criticism",
     "title": "Последње две године живота и рада харамбаше Баје Николића Пивљанина од Јована Томића",
     "printed_attribution": "Др. Ст. Станојевића",
@@ -1341,12 +1413,30 @@
     "author_id": "2708923d9e33",
     "group": null,
     "serial_part": null,
-    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n80/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n82/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n6/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "sr_path": "texts/skg-1901-02-01-057.sr.txt",
+    "en_path": "texts/skg-1901-02-01-057.en.txt",
+    "printed_signature": "Ст. Станојевић.",
+    "title_en": "Review of Jovan N. Tomić’s The Last Two Years of Bajo Pivljanin",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "харамбаше",
+        "anchor_en": "Harambaša",
+        "sr": "Харамбаша је старешина хајдучке чете.",
+        "en": "Harambaša: the leader of a hajduk company, a band of irregular armed men in the Ottoman and Habsburg/Venetian borderlands."
+      }
+    ],
+    "verification": "OCR препис упоређен с почетком, завршетком и целим текстом на скенираним страницама; исправљене уочене грешке и очуван изворни правопис. Превод ChatGPT; није независно проверен.",
+    "actual_pages": [
+      71,
+      72
+    ]
   },
   {
     "id": "skg-1901-02-01-058",
