@@ -513,5 +513,71 @@
     "toc_contribution_count": 13,
     "identified_pages_scope": "catalogued contribution only, not volume boundaries",
     "publisher": "Задужбина Николе Чупића"
+  },
+  {
+    "id": "godisnjica-1907-26",
+    "journal": "godisnjica",
+    "volume": "XXVI",
+    "number": null,
+    "date": null,
+    "year": 1907,
+    "unit_kind": "bound_volume",
+    "cadence": "annual",
+    "coverage": "partial",
+    "date_basis": "year verified on printed title page; yearbook has no separate issue date asserted",
+    "masthead_verified": false,
+    "pages": [
+      191,
+      228
+    ],
+    "page_ranges": [
+      [
+        191,
+        195
+      ],
+      [
+        222,
+        228
+      ]
+    ],
+    "source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+    "last_page_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/228/mode/1up",
+    "archive_volume": "https://archive.org/details/godisnjicanikola26cupiuoft",
+    "title_page_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/n4/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+    "toc_contribution_count": 9,
+    "identified_pages_scope": "catalogued contributions only, not volume boundaries",
+    "publisher": "Задужбина Николе Чупића"
+  },
+  {
+    "id": "godisnjica-1893-13",
+    "journal": "godisnjica",
+    "volume": "XIII",
+    "number": null,
+    "date": null,
+    "year": 1893,
+    "unit_kind": "bound_volume",
+    "cadence": "annual",
+    "coverage": "partial",
+    "date_basis": "year verified on printed title page; yearbook has no separate issue date asserted",
+    "masthead_verified": false,
+    "pages": [
+      309,
+      315
+    ],
+    "page_ranges": [
+      [
+        309,
+        315
+      ]
+    ],
+    "source_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/309/mode/1up",
+    "last_page_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/315/mode/1up",
+    "archive_volume": "https://archive.org/details/godisnjicanikola13cupiuoft",
+    "title_page_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/n4/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/n8/mode/1up",
+    "toc_contribution_count": 8,
+    "identified_pages_scope": "catalogued contributions only, not volume boundaries",
+    "publisher": "Задужбина Николе Чупића"
   }
 ]

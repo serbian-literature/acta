@@ -6856,5 +6856,248 @@
       }
     ],
     "printed_byline": "НАПИСАО АНД. ГАВРИЛОВИЋ"
+  },
+  {
+    "id": "godisnjica-1907-26-191-novakovic",
+    "journal": "godisnjica",
+    "issue_id": "godisnjica-1907-26",
+    "volume": "XXVI",
+    "fascicle": null,
+    "year": 1907,
+    "printed_pages": "191–195",
+    "actual_pages": [
+      191,
+      192,
+      193,
+      194,
+      195
+    ],
+    "start_page": 191,
+    "type": "essay",
+    "title": "Параспор — прилог к познавању старих аграрних обичаја Балканскога полуострва",
+    "title_en": "Paraspor — A Contribution to the Knowledge of the Old Agrarian Customs of the Balkan Peninsula",
+    "printed_attribution": "Стојан Новаковић",
+    "printed_signature": "",
+    "printed_byline": "СТОЈАНА НОВАКОВИЋА",
+    "author": "Стојан Новаковић",
+    "author_id": "4c7cbbd11462",
+    "canonical_theoria_id": "T525",
+    "canonical_work": "/theoria/#delo/T525",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/191/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "/theoria/corpus/sr/T525.txt",
+    "en_path": "/theoria/corpus/en/T525.txt",
+    "source_sha256": "0ad8ea44b9b141e9b6cd5749a851b1f8b2d6689fa54f2563265a054aa79805b4",
+    "translation_sha256": "0b6743f97dc309922787ab0ee91f66ec4ecd29e386e87644a72c8a72ada219a4",
+    "verification": "Цела засебно насловљена ауторска расправа, стр. 191–195; сви пасуси, грчки, латински и немачки стручни цитати и пет изворних фуснота нумерисаних узастопно. Суседни прилози искључени; грчки облици према штампи 1907. Превод ChatGPT, није независно људски ревидиран.",
+    "rights": "Самосталан препис ауторовог српског штампаног рада из 1907. (аутор умро 1915). Сам рад напомиње француско издање. Без преношења снимака.",
+    "notes": [
+      {
+        "anchor": "[1]",
+        "anchor_en": "[1]",
+        "kind": "source",
+        "sr": "Француски штампано у Archiv für slavische Philologie.",
+        "en": "Published in French in Archiv für slavische Philologie."
+      },
+      {
+        "anchor": "[2]",
+        "anchor_en": "[2]",
+        "kind": "source",
+        "sr": "М. Ђ. Милићевић. Краљевина Србија. Нови Крајеви. Београд 1884 г. страна 45.",
+        "en": "M. Đ. Milićević, Kraljevina Srbija. Novi Krajevi (Kingdom of Serbia. The New Districts). Belgrade 1884, p. 45."
+      },
+      {
+        "anchor": "[3]",
+        "anchor_en": "[3]",
+        "kind": "source",
+        "sr": "Cesty po Bulharsku. Prag 1888. 130. — Das Fürstenthum Bulgarien. Wien 1891, 192.",
+        "en": "Cesty po Bulharsku. Prag 1888. 130. — Das Fürstenthum Bulgarien. Wien 1891, 192."
+      },
+      {
+        "anchor": "[4]",
+        "anchor_en": "[4]",
+        "kind": "source",
+        "sr": "Др. Ј. Цвијић, Насеља српских земаља, II, 116 у чланку г. Ристе Т. Николића.",
+        "en": "Dr J. Cvijić, Naselja srpskih zemalja (Settlements of the Serbian Lands), II, 116, in the article by Mr Riste T. Nikolić."
+      },
+      {
+        "anchor": "[5]",
+        "anchor_en": "[5]",
+        "kind": "source",
+        "sr": "Miklosich F et I. Müller Acta et diplomata graeca IV 182.",
+        "en": "Miklosich F et I. Müller Acta et diplomata graeca IV 182."
+      },
+      {
+        "anchor": "",
+        "anchor_en": "paraspor",
+        "kind": "translator",
+        "sr": "",
+        "en": "The historical agrarian terms paraspor/paraspur denote subsidiary sowing, which could be obligatory labour or a supplementary plot assigned as remuneration, as Novaković distinguishes in three regional cases."
+      }
+    ]
+  },
+  {
+    "id": "godisnjica-1907-26-222-novakovic",
+    "journal": "godisnjica",
+    "issue_id": "godisnjica-1907-26",
+    "volume": "XXVI",
+    "fascicle": null,
+    "year": 1907,
+    "printed_pages": "222–228",
+    "actual_pages": [
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228
+    ],
+    "start_page": 222,
+    "type": "essay",
+    "title": "К испитивању речи српскога језика: сугаре — поша јањичарска",
+    "title_en": "Towards the Study of Words of the Serbian Language: Sugare — the Janissary Poša",
+    "printed_attribution": "Стојан Новаковић",
+    "printed_signature": "",
+    "printed_byline": "од СТОЈАНА НОВАКОВИЋА",
+    "author": "Стојан Новаковић",
+    "author_id": "4c7cbbd11462",
+    "canonical_theoria_id": "T526",
+    "canonical_work": "/theoria/#delo/T526",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/222/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "/theoria/corpus/sr/T526.txt",
+    "en_path": "/theoria/corpus/en/T526.txt",
+    "source_sha256": "92ee1c9872ec5d1704670553fd6360030bddd22e7f4899bdbc936438532824f8",
+    "translation_sha256": "340b13633bd9e0a075f27ee5f2353a4bf0cb0a5431b9be6138816dbb3312f621",
+    "verification": "Цела засебно насловљена ауторска дводелна лексиколошка расправа, стр. 222–228; одељци I и II (не броје се као посебна дела), примери из прозе и стихова и четири изворне напомене узастопно нумерисане. Сачувани историјски изрази и акцентске ознаке из извора. Цео енглески превод са примерима језичке употребе. Превод ChatGPT, није независно људски ревидиран.",
+    "rights": "Самостални препис оригиналног српског штампаног чланка из 1907. године (аутор умро 1915); цела дводелна расправа са јавнодоменским историјским језичким наводима.",
+    "notes": [
+      {
+        "anchor": "[1]",
+        "anchor_en": "[1]",
+        "kind": "source",
+        "sr": "Ништа не слаби овај одговор што се горе међу људима које помиње г. А. Гавриловић налазе два Ужичанина. Живљење међу другим људима мења данас и језик и обичаје и уједначава све. С тога је и тешко правити овака истраживања, и потребна је за њих прилична опрезност.",
+        "en": "This answer is in no way weakened by the fact that two people from Užice appear among those mentioned above by Mr A. Gavrilović. Living among other people nowadays changes both language and customs and levels everything. Hence it is also difficult to carry out such investigations, and considerable caution is required in them."
+      },
+      {
+        "anchor": "[2]",
+        "anchor_en": "[2]",
+        "kind": "source",
+        "sr": "Штампано француски у В. Јагића Archiv für slavische Philologie.",
+        "en": "Published in French in V. Jagić's Archiv für slavische Philologie."
+      },
+      {
+        "anchor": "[3]",
+        "anchor_en": "[3]",
+        "kind": "source",
+        "sr": "С. К. Академија. IV. Милићевић Ђ. М. Причање Петра Јокића, 10 и 20 стр.",
+        "en": "Serbian Royal Academy. IV. Milićević Đ. M., Pričanje Petra Jokića (The Reminiscences of Petar Jokić), pp. 10 and 20."
+      },
+      {
+        "anchor": "[4]",
+        "anchor_en": "[4]",
+        "kind": "source",
+        "sr": "Помање српске народне свечаности. Панчево, 1888. За саопштење ових бележака захвалност припада г. проф. Момчилу Иванићу.",
+        "en": "Pomanje srpske narodne svečanosti. Pančevo, 1888. Thanks are due to Prof. Momčilo Ivanić for communicating these notes."
+      },
+      {
+        "anchor": "",
+        "anchor_en": "sugare",
+        "kind": "translator",
+        "sr": "",
+        "en": "The Serbian dialect word denotes a late-born suckling lamb or kid according to the author’s inquiry. The lexical examples are translated literally for contextual meaning, not separately counted poems."
+      },
+      {
+        "anchor": "Цигани",
+        "anchor_en": "Roma",
+        "kind": "translator",
+        "sr": "Историјски етноним у изворном тексту из 1907. године; у савременом контексту Роми.",
+        "en": "The original Serbian text uses the historical exonym; the complete English translation uses Roma."
+      }
+    ]
+  },
+  {
+    "id": "godisnjica-1893-13-309-stankovic",
+    "journal": "godisnjica",
+    "issue_id": "godisnjica-1893-13",
+    "volume": "XIII",
+    "fascicle": null,
+    "year": 1893,
+    "printed_pages": "309–315",
+    "actual_pages": [
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315
+    ],
+    "start_page": 309,
+    "type": "essay",
+    "title": "Како се године 1871 у Призрену основао турско-српски лист „Призрен“",
+    "title_en": "How the Turkish-Serbian Newspaper “Prizren” Was Founded in Prizren in 1871",
+    "printed_attribution": "Из бележака Т. П. Станковића",
+    "printed_byline": "Из бележака Т. П. Станковића",
+    "printed_signature": "",
+    "author": "Тодор П. Станковић",
+    "author_id": "d389a96092d2",
+    "author_role": "attributed source of notes; editor not named",
+    "canonical_acta_id": "godisnjica-1893-13-309-stankovic",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/309/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/n8/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "texts/godisnjica-1893-13-309-stankovic.sr.txt",
+    "en_path": "texts/godisnjica-1893-13-309-stankovic.en.txt",
+    "source_sha256": "89d023b4c314632f091a8fb416f54dd6c866d0b1a73768a131e2fa0c06ce885e",
+    "translation_sha256": "8823ec08f09b5693323ed9037b5ed57d1353a05556562730bad02a7dd7624be1",
+    "verification": "Целовит засебно насловљен мемоарски прилог у наведеном издању, свих седам страна визуелно проверено; следећи рад на стр. 316 изостављен. Набор на стр. 313 не омета читање садржаја. Историјска реторика аутора сачувана; није савремена демографска тврдња. Превод ChatGPT без независне људске ревизије.",
+    "rights": "Самостални препис изворног издања 1893; Тодор П. Станковић (1852–1925) наведен као аутор бележака, идентификован у штампи и Библиографији Србије НБС. Приређивач није наведен; не преносимо скенове ни касније редакције.",
+    "notes": [
+      {
+        "kind": "translator",
+        "anchor": "Валије Призренског Вилајета",
+        "anchor_en": "vali of the Prizren Vilayet",
+        "sr": "Валија је управник османске провинције (вилајета), а мутесариф управник мање управне јединице.",
+        "en": "A vali governed an Ottoman province (vilayet); a mutasarrif governed a smaller administrative district."
+      },
+      {
+        "kind": "translator",
+        "anchor": "Рушчука",
+        "anchor_en": "Ruschuk",
+        "sr": "Русе, град на Дунаву у данашњој Бугарској.",
+        "en": "Ruse, a city on the Danube in present-day Bulgaria."
+      },
+      {
+        "kind": "translator",
+        "anchor": "бугарским језиком у целом пространом Призренском Вилајету",
+        "anchor_en": "the whole extensive Vilayet of Prizren",
+        "sr": "Ово су тврдње и национално-политичка гледишта аутора бележака из XIX века. Пренети су као историјски извор, не као независно проверена савремена демографска или лингвистичка чињеница.",
+        "en": "This is the nineteenth-century writer’s account and national-political viewpoint, reproduced as a historical source, not an independently established modern demographic or linguistic fact."
+      }
+    ],
+    "context_note_sr": "Историјски мемоарски извор из 1893, са становишта аутора бележака; национално-политичке и језичке тврдње су део његовог сведочења, а не независно проверени савремени демографски закључци.",
+    "context_note_en": "Historical memoir published in 1893, reflecting the viewpoint of the contributor of the notes; national-political and linguistic assertions are part of this testimony, not independently established modern demographic findings."
   }
 ]

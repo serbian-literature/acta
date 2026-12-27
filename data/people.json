@@ -956,5 +956,32 @@
     "death": "1929",
     "authority_url": "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-andra",
     "authority_label": "Institutional authority linked by Theoria"
+  },
+  {
+    "id": "4c7cbbd11462",
+    "name": "Стојан Новаковић",
+    "source_url": "https://archive.org/details/godisnjicanikola26cupiuoft/page/n8/mode/1up",
+    "identity_evidence": "Изворни штампани садржај и потпис; одредница САНУ.",
+    "contributions": [
+      "godisnjica-1907-26-191-novakovic",
+      "godisnjica-1907-26-222-novakovic"
+    ],
+    "birth": "1842",
+    "death": "1915",
+    "authority_url": "https://www.sanu.ac.rs/clan/novakovic-stojan/",
+    "authority_label": "Institutional authority"
+  },
+  {
+    "id": "d389a96092d2",
+    "name": "Тодор П. Станковић",
+    "source_url": "https://archive.org/details/godisnjicanikola13cupiuoft/page/n8/mode/1up",
+    "identity_evidence": "Изворни штампани садржај, заглавље из бележака; НБС библиографија (аутор бележака).",
+    "contributions": [
+      "godisnjica-1893-13-309-stankovic"
+    ],
+    "birth": "1852",
+    "death": "1925",
+    "authority_url": "https://nb.rs/wp-content/uploads/2023/01/Bibliog_mono_2022_sv2.pdf#page=588",
+    "authority_label": "Institutional authority"
   }
 ]
