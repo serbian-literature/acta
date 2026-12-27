@@ -984,5 +984,18 @@
     "death": "1925",
     "authority_url": "https://nb.rs/wp-content/uploads/2023/01/Bibliog_mono_2022_sv2.pdf#page=588",
     "authority_label": "Institutional authority"
+  },
+  {
+    "id": "0ff9767f156b",
+    "name": "Душан Л. Ђокић",
+    "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
+    "identity_evidence": "Штампани садржај: Д. Л. Ђокића; потпис на стр. 389: Ђ. Подударање иницијала и делатности са одредницом Душан Ђокић, Енциклопедија СНП (преводи и критика у СКГ 1901–1914; потпис Душан Л. Ђокић у библиографији): https://snp.org.rs/enciklopedija/?p=1913 .",
+    "contributions": [
+      "skg-1901-02-05-104"
+    ],
+    "birth": "1869",
+    "death": "1939",
+    "authority_url": "https://snp.org.rs/enciklopedija/?p=1913",
+    "authority_label": "Енциклопедија Српског народног позоришта"
   }
 ]

@@ -2978,16 +2978,48 @@
     "type": "criticism",
     "title": "Песме Цветка Јаковљевића",
     "printed_attribution": "Д. Л. Ђокића",
-    "author": "",
-    "author_id": null,
+    "author": "Душан Л. Ђокић",
+    "author_id": "0ff9767f156b",
     "group": null,
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n398/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "actual_pages": [
+      387,
+      388,
+      389
+    ],
+    "sr_path": "texts/skg-1901-02-05-104.sr.txt",
+    "en_path": "texts/skg-1901-02-05-104.en.txt",
+    "printed_signature": "Ђ.",
+    "title_en": "Poems by Cvetko Jakovljević",
+    "notes": [
+      {
+        "kind": "editorial",
+        "anchor": "слик,",
+        "anchor_en": "rhyme,",
+        "sr": "„Слик“ и „сликовање“ овде су старији термини за риму и римовање. Цитирани стихови су примери из критике, а не целе песме.",
+        "en": "Slik and slikovanje are older terms for rhyme and rhyming. The lines quoted are examples within the review, not complete poems."
+      },
+      {
+        "kind": "editorial",
+        "anchor": "Милоша и Ђорђа Његоша и Сарајлије,",
+        "anchor_en": "Miloš and Đorđe, Njegoš and Sarajlija,",
+        "sr": "На крају реда на стр. 387 после Ђорђа нема зареза; у преводу је ради смисла раздвојено набрајање имена.",
+        "en": "No comma is printed after Đorđe at the line break on p. 387; the translation clarifies the list of names."
+      }
+    ],
+    "verification": "Ручно сравњен цео ауторски приказ са штампаним стр. 387–389, укључујући све цитиране стихове и потпис. Наредни прилог на стр. 390 искључен. Изворни цитати су у оквиру критике, не засебне песме. Целовит значењски превод ChatGPT-а, без независне стручне редактуре.",
+    "source_sha256": "787b637f2f22aa3749b58878b9e2211345a098bcd8ffb12eff2a451e105d3ac8",
+    "translation_sha256": "811ce58c1087fdb8f64be57e05a7e3cf7b404b01e81db141465dae54a84eabd5",
+    "translation_method": "direct-chatgpt",
+    "human_review": false,
+    "rights_evidence": "Јавни домен: изворни приказ штампан 1901; рецензент Душан Л. Ђокић (1869–1939), Енциклопедија СНП https://snp.org.rs/enciklopedija/?p=1913 . Цитирани стихови пренети само као кратки примери критичког прилога из 1901, не као засебна дела.",
+    "attribution_evidence": "Штампани садржај: Д. Л. Ђокића; потпис на стр. 389: Ђ. Подударање иницијала и делатности са одредницом Душан Ђокић, Енциклопедија СНП (преводи и критика у СКГ 1901–1914; потпис Душан Л. Ђокић у библиографији): https://snp.org.rs/enciklopedija/?p=1913 ."
   },
   {
     "id": "skg-1901-02-05-105",
