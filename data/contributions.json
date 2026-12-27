@@ -823,10 +823,28 @@
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n229/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n7/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "actual_pages": [
+      222,
+      223,
+      224,
+      225,
+      226
+    ],
+    "sr_path": "texts/skg-1901-01-03-029.sr.txt",
+    "en_path": "texts/skg-1901-01-03-029.en.txt",
+    "printed_signature": "Драгомир М. Јанковић.",
+    "title_en": "Theatre review: repertoire, revenue, the Theatre Gazette",
+    "notes": [],
+    "verification": "Цео прилог, од наслова на стр. 222 до потписа на стр. 226, сравњен са пет факсимилских страна, без наредног прилога. Сачувани изворни правопис, наслови и ауторске грешке/примедбе; преломи речи на крају реда спојени. Целовит превод ChatGPT-а; без независне стручне редактуре.",
+    "source_sha256": "3c271097c2215708fada53602b6ffca7c13a1da42103e1a19eb56fd03b13f705",
+    "translation_sha256": "552393e535fd182dcdd92772ac964cd7fec022819347ca81e7b5a765139c6980",
+    "translation_method": "direct-chatgpt",
+    "human_review": false,
+    "rights_evidence": "Јавни домен: оригинални чланак штампан 1901. Аутор Драгомир М. Јанковић (1867–1942, понегде 1944); Народно позориште: https://www.narodnopozoriste.rs/media/documents/dnevneliste/2582/lista/laza_i_paralaza_28._decembar_2017.pdf#page=2 ; Театрон, https://mpus.org.rs/wp-content/uploads/2016/10/Teatron-174-175.pdf#page=42 . Објављује се текстуални препис, не репродукција скена."
   },
   {
     "id": "skg-1901-01-03-030",
