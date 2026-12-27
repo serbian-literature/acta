@@ -3,13 +3,13 @@
   "volumes": 5,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 239,
-  "editorial_contributions": 218,
-  "identified_author_contributions": 204,
+  "toc_records": 242,
+  "editorial_contributions": 221,
+  "identified_author_contributions": 205,
   "identified_people": 58,
   "authority_profiles": 35,
-  "complete_sr": 49,
-  "complete_en": 49,
+  "complete_sr": 52,
+  "complete_en": 52,
   "complete_en_authors": 23,
   "related_source_records": 12,
   "annual_issue_census_complete": true,
@@ -18,5 +18,5 @@
   "partial_journals": [
     "delo"
   ],
-  "canonical_theoria_links": 2
+  "canonical_theoria_links": 5
 }

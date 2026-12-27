@@ -155,11 +155,12 @@
     "id": "1f4597416349",
     "name": "Љубомир Стојановић",
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "identity_evidence": "Штампани садржај овог годишта",
+    "identity_evidence": "Штампани садржај овог годишта; Дело II (1894), садржај и потпис Љ. Ст.",
     "contributions": [
       "skg-1901-01-01-009",
       "skg-1901-02-01-056",
-      "skg-1901-02-01-058"
+      "skg-1901-02-01-058",
+      "delo-1894-02-574-stojanovic"
     ],
     "birth": "1860",
     "death": "1930",

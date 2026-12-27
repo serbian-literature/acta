@@ -6554,5 +6554,199 @@
     "translation_sha256": "5e77441f98f36bc69f90465aefc3aa92726ea4b424c1ef7ccac77f1c24b3d037",
     "verification": "Целовити засебно насловљени и потписани приказ, са библиографским заглављем из штампе и потписом; све штампане странице визуелно проверене и OCR исправљен, суседни прикази искључени. Сачувано заглавље из текста; варијанта у садржају наведена засебно. Превод ChatGPT, није независно људски ревидиран.",
     "rights": "Самостално начињен препис јавнодоменског изворног рада из 1894. (аутор умро 1948; идентификован у садржају књиге и одредници САНУ). Без преношења снимака."
+  },
+  {
+    "id": "delo-1894-02-574-stojanovic",
+    "journal": "delo",
+    "issue_id": "delo-1894-02",
+    "volume": "II",
+    "fascicle": null,
+    "year": 1894,
+    "printed_pages": "574–576",
+    "actual_pages": [
+      574,
+      575,
+      576
+    ],
+    "start_page": 574,
+    "type": "criticism",
+    "title": "Руска хрестоматија са руско-чешко-српским речником (приказ)",
+    "title_en": "Russian Reader with a Russian-Czech-Serbian Vocabulary (Review)",
+    "printed_attribution": "Љ. Стојановић",
+    "printed_signature": "Љ. Ст.",
+    "author": "Љубомир Стојановић",
+    "author_id": "1f4597416349",
+    "canonical_theoria_id": "T519",
+    "canonical_work": "/theoria/#delo/T519",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n579/mode/1up",
+    "toc_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "/theoria/corpus/sr/T519.txt",
+    "en_path": "/theoria/corpus/en/T519.txt",
+    "source_sha256": "e75c45297f90c1c5880936b87a8670487abff1dba7313a8e8f34f9865166e9f4",
+    "translation_sha256": "8a4e1ef2a76c7e5b8c80710335dcb17becf806829b65c6a3f0f2c077c9efa994",
+    "verification": "Цео самостални потписани приказ, са библиографским заглављем, потписом и свих 8 изворних фуснота, узастопно нумерисаних уместо нумерације по страницама. Оштећена слова и цифре допуњене у угластим заградама; суседни текстови искључени. Превод ChatGPT, није независно људски ревидиран.",
+    "rights": "Самостално начињен препис јавнодоменског изворног чланка из 1894. године; аутор умро 1930, идентификован по потпису, садржају књиге и одредници САНУ.",
+    "notes": [
+      {
+        "anchor": "[1]",
+        "anchor_en": "[1]",
+        "kind": "source",
+        "sr": "Руска читанка за Велику Школу. Саставио Платон Кулаковски. У Београду. Штампа и издање државне штампарије 1879. 8°. 112.",
+        "en": "Russian Reader for the Great School. Compiled by Platon Kulakovsky. Belgrade. Printed and published by the State Printing House, 1879. Octavo. 112 pp."
+      },
+      {
+        "anchor": "[2]",
+        "anchor_en": "[2]",
+        "kind": "source",
+        "sr": "Praktična gramatika ruskoga jezika. Za samouke napisao Pero Budmani. Drugo zidanje popravljeno i potpunjeno. 1891. Tisak i naklada knjižare Lav. Hartmana. (Kugli i Deutsch) Zagreb 8°, VII, 164.",
+        "en": "Praktična gramatika ruskoga jezika (Practical Grammar of Russian). Written for self-taught learners by Pero Budmani. Second edition, corrected and supplemented. 1891. Printed and published by the Lav Hartman bookshop (Kugli and Deutsch), Zagreb. Octavo, VII, 164 pp."
+      },
+      {
+        "anchor": "[3]",
+        "anchor_en": "[3]",
+        "kind": "source",
+        "sr": "Руска читанка. За I и II разред Више Женске Школе. Саставила Н. Глушчевићка. Београд. Штампано у Државној Штампарији Краљевине Србије. 18[9]1. 8°. 70.",
+        "en": "Russian Reader. For the first and second classes of the Higher Women's School. Compiled by N. Gluščević. Belgrade. Printed at the State Printing House of the Kingdom of Serbia. 18[9]1. Octavo. 70 pp."
+      },
+      {
+        "anchor": "[4]",
+        "anchor_en": "[4]",
+        "kind": "source",
+        "sr": "Russische Chrestomathie für Anfänger von Dr. O. Asbóth. Leipzig. 1890.",
+        "en": "Russische Chrestomathie für Anfänger von Dr. O. Asbóth. Leipzig. 1890."
+      },
+      {
+        "anchor": "[5]",
+        "anchor_en": "[5]",
+        "kind": "source",
+        "sr": "H[a]ndbuch der Russischen Sprache von Sergius von Manstein. Leipzig. F. A. Brockhaus 1884.",
+        "en": "H[a]ndbuch der Russischen Sprache von Sergius von Manstein. Leipzig. F. A. Brockhaus 1884."
+      },
+      {
+        "anchor": "[6]",
+        "anchor_en": "[6]",
+        "kind": "source",
+        "sr": "Russisches Lesebuch. Verfasst von Nikolaus Dimitriewicz. Lemberg 1891.",
+        "en": "Russisches Lesebuch. Verfasst von Nikolaus Dimitriewicz. Lemberg 1891."
+      },
+      {
+        "anchor": "[7]",
+        "anchor_en": "[7]",
+        "kind": "source",
+        "sr": "Historische Chrestomathie der russis[c]hen Literatur von ihren Anfängen bis auf die neueste Zeit. von. Dr. S. Mandelkern. Hanover. 1891.",
+        "en": "Historische Chrestomathie der russis[c]hen Literatur von ihren Anfängen bis auf die neueste Zeit. von. Dr. S. Mandelkern. Hanover. 1891."
+      },
+      {
+        "anchor": "[8]",
+        "anchor_en": "[8]",
+        "kind": "source",
+        "sr": "Russisches Grammatisches Wörterbuch (Deklination, Konjugation, Komparation und Betonung) unentbehrliche Ergänzung zu allen russischen Wörterbüchern und Grammatiken. Von. Fr. Weidmann St. Petersburg 1891.",
+        "en": "Russisches Grammatisches Wörterbuch (Deklination, Konjugation, Komparation und Betonung) unentbehrliche Ergänzung zu allen russischen Wörterbüchern und Grammatiken. Von. Fr. Weidmann St. Petersburg 1891."
+      },
+      {
+        "anchor": "18[9]1",
+        "anchor_en": "18[9]1",
+        "kind": "translator",
+        "sr": "Цифра 9 оштећена у штампаном примерку; 1891. и 70 страница потврђено истраживањем Д. Дамљановић и К. Кончаревић.",
+        "en": "The digit 9 is damaged in the printed witness; the date 1891 and 70 pages are corroborated by the bibliography of D. Damljanović and K. Končarević."
+      },
+      {
+        "anchor": "H[a]ndbuch",
+        "anchor_en": "H[a]ndbuch",
+        "kind": "translator",
+        "sr": "Слово a је оштећено у снимку, допуњено према очигледној библиографској речи Handbuch.",
+        "en": "A damaged letter is restored in square brackets."
+      },
+      {
+        "anchor": "russis[c]hen",
+        "anchor_en": "russis[c]hen",
+        "kind": "translator",
+        "sr": "Оштећено слово c у немачком наслову допуњено у угластим заградама.",
+        "en": "A damaged letter is restored in square brackets."
+      }
+    ],
+    "notes_included_at_end": true
+  },
+  {
+    "id": "delo-1894-02-579-anon-520",
+    "journal": "delo",
+    "issue_id": "delo-1894-02",
+    "volume": "II",
+    "fascicle": null,
+    "year": 1894,
+    "printed_pages": "579–580",
+    "actual_pages": [
+      579,
+      580
+    ],
+    "start_page": 579,
+    "type": "criticism",
+    "title": "У радише свега бише, у штедише још и више (приказ)",
+    "title_en": "The Industrious Have Everything, the Thrifty Have Still More (Review)",
+    "printed_attribution": "",
+    "printed_signature": "",
+    "author": "",
+    "author_id": null,
+    "canonical_theoria_id": "T520",
+    "canonical_work": "/theoria/#delo/T520",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n584/mode/1up",
+    "toc_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n584/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "/theoria/corpus/sr/T520.txt",
+    "en_path": "/theoria/corpus/en/T520.txt",
+    "source_sha256": "351243aa7b5ee8195aa89f7a2bc8788b0d1c68fe7c1c9b85a8a40795da30fa44",
+    "translation_sha256": "c378773897a3814cfc546fff7470f0f4a56f24b5ee9eceea08770acfd3ee3cff",
+    "verification": "Цео засебно насловљен непотписани критички приказ (није дело о коме се пише); сачувано библиографско заглавље и оба садржинска пасуса, проверено према изворнику; суседни засебни прикази искључени. Аутор није наведен ни у свесци ни у садржају. Превод ChatGPT, није независно људски ревидиран.",
+    "rights": "Непотписани рад објављен 1894. године, аутор неидентификован; чл. 102 ст. 2 Закона о ауторским и сродним правима. Самостални препис без преношења снимка."
+  },
+  {
+    "id": "delo-1894-02-579-anon-521",
+    "journal": "delo",
+    "issue_id": "delo-1894-02",
+    "volume": "II",
+    "fascicle": null,
+    "year": 1894,
+    "printed_pages": "579",
+    "actual_pages": [
+      579
+    ],
+    "start_page": 579,
+    "type": "criticism",
+    "title": "Још нека о Сими Милутиновићу (приказ)",
+    "title_en": "Some Further Remarks on Sima Milutinović (Review)",
+    "printed_attribution": "",
+    "printed_signature": "",
+    "author": "",
+    "author_id": null,
+    "canonical_theoria_id": "T521",
+    "canonical_work": "/theoria/#delo/T521",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n584/mode/1up",
+    "toc_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n584/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "/theoria/corpus/sr/T521.txt",
+    "en_path": "/theoria/corpus/en/T521.txt",
+    "source_sha256": "81adc3b62c31a8d5f86704d66ca5984fe68074b8a975f1ca84c1f6b0ce5c2939",
+    "translation_sha256": "3fd56de7a8fee462b25d6379ce46f171736726e1993bbc3466ca79c397c01a17",
+    "verification": "Цео засебно насловљен непотписани критички приказ (није дело о коме се пише); сачувано библиографско заглавље и оба садржинска пасуса, проверено према изворнику; суседни засебни прикази искључени. Аутор није наведен ни у свесци ни у садржају. Превод ChatGPT, није независно људски ревидиран.",
+    "rights": "Непотписани рад објављен 1894. године, аутор неидентификован; чл. 102 ст. 2 Закона о ауторским и сродним правима. Самостални препис без преношења снимка."
   }
 ]

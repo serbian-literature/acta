@@ -430,12 +430,26 @@
     "masthead_verified": false,
     "pages": [
       560,
-      565
+      580
     ],
     "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
-    "last_page_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n570/mode/1up",
+    "last_page_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n585/mode/1up",
     "archive_volume": "https://archive.org/details/delolistzanaukuk02beoguoft",
     "toc_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
-    "identified_pages_scope": "catalogued contributions only, not issue or volume boundaries"
+    "identified_pages_scope": "catalogued contributions only, not issue or volume boundaries",
+    "page_ranges": [
+      [
+        560,
+        565
+      ],
+      [
+        574,
+        576
+      ],
+      [
+        579,
+        580
+      ]
+    ]
   }
 ]
