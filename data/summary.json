@@ -1,22 +1,23 @@
 {
-  "journal_count": 2,
-  "volumes": 5,
+  "journal_count": 3,
+  "volumes": 7,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 242,
-  "editorial_contributions": 221,
-  "identified_author_contributions": 205,
-  "identified_people": 58,
-  "authority_profiles": 35,
-  "complete_sr": 52,
-  "complete_en": 52,
-  "complete_en_authors": 23,
+  "toc_records": 244,
+  "editorial_contributions": 223,
+  "identified_author_contributions": 207,
+  "identified_people": 60,
+  "authority_profiles": 37,
+  "complete_sr": 54,
+  "complete_en": 54,
+  "complete_en_authors": 25,
   "related_source_records": 12,
   "annual_issue_census_complete": true,
   "annual_issue_census_scope": "SKG 1901 only",
-  "partial_bound_volumes": 1,
+  "partial_bound_volumes": 3,
   "partial_journals": [
-    "delo"
+    "delo",
+    "godisnjica"
   ],
-  "canonical_theoria_links": 5
+  "canonical_theoria_links": 7
 }

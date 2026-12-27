@@ -451,5 +451,67 @@
         580
       ]
     ]
+  },
+  {
+    "id": "godisnjica-1905-24",
+    "journal": "godisnjica",
+    "volume": "XXIV",
+    "number": null,
+    "date": null,
+    "year": 1905,
+    "unit_kind": "bound_volume",
+    "cadence": "annual",
+    "coverage": "partial",
+    "date_basis": "year verified on printed title page; yearbook has no separate issue date asserted",
+    "masthead_verified": false,
+    "pages": [
+      124,
+      126
+    ],
+    "page_ranges": [
+      [
+        124,
+        126
+      ]
+    ],
+    "source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+    "last_page_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/126/mode/1up",
+    "archive_volume": "https://archive.org/details/godisnjicanikola24cupiuoft",
+    "title_page_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/n6/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/n10/mode/1up",
+    "toc_contribution_count": 9,
+    "identified_pages_scope": "catalogued contribution only, not volume boundaries",
+    "publisher": "Задужбина Николе Чупића"
+  },
+  {
+    "id": "godisnjica-1910-29",
+    "journal": "godisnjica",
+    "volume": "XXIX",
+    "number": null,
+    "date": null,
+    "year": 1910,
+    "unit_kind": "bound_volume",
+    "cadence": "annual",
+    "coverage": "partial",
+    "date_basis": "year verified on printed title page; yearbook has no separate issue date asserted",
+    "masthead_verified": false,
+    "pages": [
+      171,
+      176
+    ],
+    "page_ranges": [
+      [
+        171,
+        176
+      ]
+    ],
+    "source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+    "last_page_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/176/mode/1up",
+    "archive_volume": "https://archive.org/details/godisnjicanikola29cupiuoft",
+    "title_page_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/n6/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/n10/mode/1up",
+    "toc_contribution_count": 13,
+    "identified_pages_scope": "catalogued contribution only, not volume boundaries",
+    "publisher": "Задужбина Николе Чупића"
   }
 ]

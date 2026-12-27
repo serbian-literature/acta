@@ -930,5 +930,31 @@
     "contributions": [
       "skg-1901-03-01-125"
     ]
+  },
+  {
+    "id": "7fdbbc31eee8",
+    "name": "Милан Ђ. Милићевић",
+    "source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/n10/mode/1up",
+    "identity_evidence": "Изворни штампани садржај, потпис у прилогу и институционална одредница.",
+    "contributions": [
+      "godisnjica-1905-24-124-milicevic"
+    ],
+    "birth": "1831",
+    "death": "1908",
+    "authority_url": "https://www.sanu.ac.rs/clan/milicevic-milan/",
+    "authority_label": "Institutional authority linked by Theoria"
+  },
+  {
+    "id": "efa9770945c5",
+    "name": "Андра Гавриловић",
+    "source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/n10/mode/1up",
+    "identity_evidence": "Изворни штампани садржај, потпис у прилогу и институционална одредница.",
+    "contributions": [
+      "godisnjica-1910-29-171-gavrilovic"
+    ],
+    "birth": "1864",
+    "death": "1929",
+    "authority_url": "https://srpskaenciklopedija.rs/books/slovo-g/page/gavrilovic-andra",
+    "authority_label": "Institutional authority linked by Theoria"
   }
 ]

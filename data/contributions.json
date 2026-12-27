@@ -6748,5 +6748,113 @@
     "translation_sha256": "3fd56de7a8fee462b25d6379ce46f171736726e1993bbc3466ca79c397c01a17",
     "verification": "Цео засебно насловљен непотписани критички приказ (није дело о коме се пише); сачувано библиографско заглавље и оба садржинска пасуса, проверено према изворнику; суседни засебни прикази искључени. Аутор није наведен ни у свесци ни у садржају. Превод ChatGPT, није независно људски ревидиран.",
     "rights": "Непотписани рад објављен 1894. године, аутор неидентификован; чл. 102 ст. 2 Закона о ауторским и сродним правима. Самостални препис без преношења снимка."
+  },
+  {
+    "id": "godisnjica-1905-24-124-milicevic",
+    "journal": "godisnjica",
+    "issue_id": "godisnjica-1905-24",
+    "volume": "XXIV",
+    "fascicle": null,
+    "year": 1905,
+    "printed_pages": "124–126",
+    "actual_pages": [
+      124,
+      125,
+      126
+    ],
+    "start_page": 124,
+    "type": "essay",
+    "title": "Шта значи реч трап",
+    "title_en": "What Does the Word Trap Mean?",
+    "printed_attribution": "М. Ђ. Милићевић",
+    "printed_signature": "М. Ђ. Милићевић",
+    "author": "Милан Ђ. Милићевић",
+    "author_id": "7fdbbc31eee8",
+    "canonical_theoria_id": "T522",
+    "canonical_work": "/theoria/#delo/T522",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/124/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola24cupiuoft/page/n10/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "/theoria/corpus/sr/T522.txt",
+    "en_path": "/theoria/corpus/en/T522.txt",
+    "source_sha256": "64391b203eff156b8a35a9d3647da9c18bda1efef665a5d916f2412210d1bd2f",
+    "translation_sha256": "5a1b2de87bcee917309fc8345cd9fe130a55aa397a96807ab54c4b544045f352",
+    "verification": "Цео засебно насловљен и потписан чланак, стр. 124–126, сви пасуси, целокупан наведени текст Даничића и др Радојковића, датум и потпис. Све три странице визуелно преписане. Превод ChatGPT, није независно људски ревидиран.",
+    "rights": "Самосталан препис јавнодоменског изворног рада из 1905. године; аутор умро 1908; проверене насловна страна, садржај и потписани чланак. Без преношења снимка.",
+    "notes": [
+      {
+        "anchor": "",
+        "anchor_en": "trap",
+        "kind": "translator",
+        "sr": "",
+        "en": "In the article, a Serbian regional place-name and common noun, not the unrelated English word trap; the author distinguishes terrain, storage pit and wagon-gear senses."
+      }
+    ]
+  },
+  {
+    "id": "godisnjica-1910-29-171-gavrilovic",
+    "journal": "godisnjica",
+    "issue_id": "godisnjica-1910-29",
+    "volume": "XXIX",
+    "fascicle": null,
+    "year": 1910,
+    "printed_pages": "171–176",
+    "actual_pages": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "start_page": 171,
+    "type": "essay",
+    "title": "Година Његошева рођења",
+    "title_en": "The Year of Njegoš’s Birth",
+    "printed_attribution": "Андра Гавриловић",
+    "printed_signature": "",
+    "author": "Андра Гавриловић",
+    "author_id": "efa9770945c5",
+    "canonical_theoria_id": "T523",
+    "canonical_work": "/theoria/#delo/T523",
+    "group": null,
+    "serial_part": null,
+    "source_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/171/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola29cupiuoft/page/n10/mode/1up",
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "related_editions": [],
+    "sr_path": "/theoria/corpus/sr/T523.txt",
+    "en_path": "/theoria/corpus/en/T523.txt",
+    "source_sha256": "51b941f558c27e51c8472cb36eac2ccafb268887589f4a333aed38c2999e22f5",
+    "translation_sha256": "d90dab1f9c9c910699d07137f16bbf3d0030c6a80121100faec907af621adcd7",
+    "verification": "Цео засебно насловљен ауторски прилог, стр. 171–176, сви пасуси и изворни наводи, једна изворна фуснота. Историјско становиште (1811) изричито одвојено од савремене музејске одреднице (1813). Превод ChatGPT, није независно људски ревидиран.",
+    "rights": "Самостални препис јавнодоменског изворног рада из 1910. године; аутор умро 1929, свих шест штампаних страна проверено. Без преношења снимака.",
+    "notes": [
+      {
+        "anchor": "[1]",
+        "anchor_en": "[1]",
+        "kind": "source",
+        "sr": "Вуловић је и стварне погрешке Суботићеве усвојио. Знајући да се Његош родио на Св. Враче, а заборављајући да су Св. Врачи и 1. новембра као и 1. јула, Суботић је назначио дан Његошева рођења „о Врачеву дну 1. јулија“. Тај је датум, без даљега разбора, узео од њега и Вуловић.",
+        "en": "Vulović also adopted Subotić's factual errors. Knowing that Njegoš was born on the Feast of the Holy Healers, but forgetting that their feast falls on 1 November as well as on 1 July, Subotić designated Njegoš's birth date “on the Healers' day, 1 July.” Without further consideration, Vulović accepted the date from him."
+      },
+      {
+        "anchor": "1811",
+        "anchor_en": "1811",
+        "kind": "translator",
+        "sr": "Аутор овде 1910. године износи историографску тезу о 1811. години. Народни музеј Црне Горе у савременој одредници Његошеве родне куће наводи 1813. годину; изворни аргумент је сачуван, не представља текући биографски податак.",
+        "en": "This is Gavrilović’s historical thesis of 1910. The National Museum of Montenegro currently places Njegoš’s birth in 1813; the author’s argument has been preserved, not presented as a current biographical datum.",
+        "source": "https://narodnimuzej.me/njegoseva-rodna-kuca/"
+      }
+    ],
+    "printed_byline": "НАПИСАО АНД. ГАВРИЛОВИЋ"
   }
 ]
