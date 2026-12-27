@@ -2923,16 +2923,49 @@
     "type": "art",
     "title": "Изложба аматерских фотографских снимака",
     "printed_attribution": "Rhasusinus-а",
-    "author": "",
-    "author_id": null,
+    "author": "Павле Поповић",
+    "author_id": "c44f4da1cdc8",
     "group": null,
     "serial_part": null,
     "source_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n395/mode/1up",
     "toc_url": "https://archive.org/details/srpskiknjizevnig02beoguoft/page/n8/mode/1up",
-    "source_url_precision": "printed contents page/range; exact contribution start not collated",
-    "text_status": "source-only",
-    "translation_status": "unavailable",
-    "page_note": null
+    "source_url_precision": "exact contribution start/end collated",
+    "text_status": "complete",
+    "translation_status": "complete",
+    "page_note": null,
+    "actual_pages": [
+      384,
+      385,
+      386,
+      387
+    ],
+    "sr_path": "texts/skg-1901-02-05-103.sr.txt",
+    "en_path": "texts/skg-1901-02-05-103.en.txt",
+    "printed_signature": "Rhacusinus.",
+    "title_en": "Exhibition of amateur photographs",
+    "notes": [
+      {
+        "kind": "editorial",
+        "anchor": "acqe forti.",
+        "anchor_en": "etchings.",
+        "sr": "Тако је штампано на стр. 385; италијански acqueforti означава бакрописе. Gummidruck је поступак гуменог отиска.",
+        "en": "Printed as acqe forti on p. 385; Italian acqueforti means etchings. Gummidruck is gum printing."
+      },
+      {
+        "kind": "editorial",
+        "anchor": "Офелију бр. 770.",
+        "anchor_en": "Ophelia, no. 770.",
+        "sr": "Број 770 у изворнику наведен је и за Главу старца и за Офелију; задржано је како је штампано, без нагађања исправног броја.",
+        "en": "The printed text assigns number 770 both to Head of an Old Man and to Ophelia. Both occurrences are retained; no conjectural catalogue number is supplied."
+      }
+    ],
+    "verification": "Цео прилог ручно сравњен са четири штампане стране 384–387, од засебног наслова до потписа. Сачуван изворни правопис, изворне штампарске грешке, каталогизациони бројеви и потпис; није додат соседни прилог. Целовит превод ChatGPT-а, без независне стручне редактуре.",
+    "source_sha256": "b8dd2d9dca15dc26359200fdcbfde07f1a4d65bcc579084f9e78dc7560726799",
+    "translation_sha256": "49c3e3180f754943461f32f9b2e4e6ecf325c592eb3dfb8976065e31b2168c3b",
+    "translation_method": "direct-chatgpt",
+    "human_review": false,
+    "rights_evidence": "Јавни домен: изворни чланак из 1901. године; аутор Павле Поповић (1868–1939), САНУ: https://www.sanu.ac.rs/izlozba-bsanu-pavle-popovic/ . Псеудоним Rhacusinus за овај приказ посебно потврђује чланак о Марку Стојановићу у еАBH билтену с ауторима из Народне банке Србије (https://bankinghistory.org/wp-content/uploads/EABH37-Bulletin4-Web.pdf#page=121). Не преноси се фотографија ни факсимил, само историјски текст.",
+    "attribution_evidence": "Потпис Rhacusinus на штампаној стр. 387. Идентификација са Павлом Поповићем у истом тексту о изложби: https://bankinghistory.org/wp-content/uploads/EABH37-Bulletin4-Web.pdf#page=121 . Садржај изворника наведен као Rhasusinus-а; стварни потпис чита се Rhacusinus."
   },
   {
     "id": "skg-1901-02-05-104",
