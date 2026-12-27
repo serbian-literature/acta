@@ -416,5 +416,26 @@
     "publisher": "Светислав С. Симић",
     "editor": "Богдан Поповић",
     "printer": "Штампарија Петра Јоцковића"
+  },
+  {
+    "id": "delo-1894-02",
+    "journal": "delo",
+    "volume": "II",
+    "number": null,
+    "date": null,
+    "year": 1894,
+    "unit_kind": "bound_volume",
+    "coverage": "partial",
+    "date_basis": "year verified in bound printed source; issue number and date unresolved",
+    "masthead_verified": false,
+    "pages": [
+      560,
+      565
+    ],
+    "source_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n565/mode/1up",
+    "last_page_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n570/mode/1up",
+    "archive_volume": "https://archive.org/details/delolistzanaukuk02beoguoft",
+    "toc_url": "https://archive.org/details/delolistzanaukuk02beoguoft/page/n595/mode/1up",
+    "identified_pages_scope": "catalogued contributions only, not issue or volume boundaries"
   }
 ]

@@ -1,16 +1,22 @@
 {
-  "journal_count": 1,
-  "volumes": 4,
+  "journal_count": 2,
+  "volumes": 5,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 237,
-  "editorial_contributions": 216,
-  "identified_author_contributions": 202,
+  "toc_records": 239,
+  "editorial_contributions": 218,
+  "identified_author_contributions": 204,
   "identified_people": 58,
   "authority_profiles": 35,
-  "complete_sr": 47,
-  "complete_en": 47,
+  "complete_sr": 49,
+  "complete_en": 49,
   "complete_en_authors": 23,
   "related_source_records": 12,
-  "annual_issue_census_complete": true
+  "annual_issue_census_complete": true,
+  "annual_issue_census_scope": "SKG 1901 only",
+  "partial_bound_volumes": 1,
+  "partial_journals": [
+    "delo"
+  ],
+  "canonical_theoria_links": 2
 }

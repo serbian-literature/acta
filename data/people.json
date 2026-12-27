@@ -3,10 +3,12 @@
     "id": "e30cf3d80282",
     "name": "Јаша М. Продановић",
     "source_url": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n6/mode/1up",
-    "identity_evidence": "Штампани садржај овог годишта",
+    "identity_evidence": "Штампани садржај овог годишта; Дело II (1894), садржај и потпис Ј. Прод.",
     "contributions": [
       "skg-1901-01-02-016",
-      "skg-1901-02-02-066"
+      "skg-1901-02-02-066",
+      "delo-1894-02-560-prodanovic",
+      "delo-1894-02-562-prodanovic"
     ],
     "birth": "1867",
     "death": "1948",
