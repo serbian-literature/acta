@@ -187,3 +187,43 @@ button.inline-note{font:inherit;color:#865b27;background:transparent;border:0;bo
 .portrait-credit a{position:relative;z-index:2;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:640px){.record{padding-top:37px!important}.about-card{padding-top:36px!important}.card:before,.record:before{height:24px}}
 .translator-attribution{display:block;font-size:.76rem;font-weight:400;color:#72695a;margin-top:3px}
+
+/* Same concrete Theoria card/stat dimensions with ACTA’s own periodical illustration. */
+:root{--sl-section-art:linear-gradient(0deg,rgba(24,24,24,.42),rgba(24,24,24,.42)),url('art/paintings/zmaj-caricature-p25-strip.webp');--acta-art-credit:url('art/paintings/zmaj-caricature-p25-strip.webp')}
+.wrap{width:min(87%,1320px);max-width:1320px;margin-inline:auto}
+.card,.record,.issue-card,.publication-card,.entity-card{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;border:1px solid #d9d2c5!important;background:#fffdf8!important;border-radius:3px!important;box-shadow:0 2px 6px #3046370a!important}
+.cards,.records-grid,.issue-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.55vw,26px);align-items:stretch}
+.card:not(.about-card),.record{padding:27px 19px 23px!important}
+.card::before,.record::before,.issue-card::before,.publication-card::before,.entity-card::before{height:14px!important;background:var(--sl-section-art) center 56%/cover!important;border:0!important}
+.card h3,.record-heading,.publication-card h3,.entity-card h3{font:normal 1.45rem/1.22 Lora,Georgia,serif;color:#33312d;overflow-wrap:anywhere}
+.acta-corpus-summary{padding:32px 0 7px;margin:0}
+.acta-stat-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);overflow:visible}
+.corpus-stat-card{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;min-height:116px;padding:24px 19px 17px;border:1px solid #d9d2c5;border-radius:4px;background:#fffdf8;color:#292723;box-shadow:0 3px 9px #30463710;min-width:0}
+.corpus-stat-card::before{content:"";display:block;position:absolute;top:0;left:0;right:0;height:14px;background:var(--sl-section-art) center 56%/cover;border-bottom:1px solid #626a5e66}
+.corpus-stat-card strong{font:600 clamp(1.35rem,2.25vw,2.05rem)/1.15 Lora,Georgia,serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.corpus-stat-card span{font-size:.85rem;line-height:1.4;letter-spacing:.04em;color:#62605a;margin-top:8px}
+.acta-hero{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);align-items:center;gap:clamp(24px,4.8vw,74px);padding:clamp(33px,4.2vw,64px) 0;position:relative;border-bottom:1px solid var(--line);isolation:isolate}
+.acta-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 85% 52%,#d6d1c34d,transparent 68%);z-index:-1;pointer-events:none}
+.acta-hero h1{font:normal clamp(3.15rem,5.85vw,6.45rem)/1.03 Lora,Georgia,serif;letter-spacing:.095em;margin:0;color:#252421}
+.acta-hero .tools{margin:24px 0 0}
+.acta-hero figure{margin:0;min-width:0;display:flex;flex-direction:column;align-items:center}
+.acta-hero figure img{display:block;width:auto;max-width:100%;max-height:clamp(330px,34vw,470px);height:auto;object-fit:contain;border:4px solid #fffdf8;outline:1px solid #c5b9a7;box-shadow:0 10px 23px #30463724}
+.acta-hero figcaption{max-width:100%;font:normal .73rem/1.4 Arial,sans-serif;padding-top:11px;color:#5d6255;text-align:left}
+.acta-home-cards{margin:24px 0 42px}
+.publication-controls,.people-controls{display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.people-controls #people-search{margin-right:auto;flex:1;min-width:min(100%,250px);padding:12px;border:1px solid var(--line);background:#fffdf8}
+.publication-grid{margin-top:20px}
+.publication-card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 12px;margin:16px 0}
+.publication-card dt{font-size:.84rem;color:#625e54}
+.publication-card dd{margin:0;overflow-wrap:anywhere;line-height:1.5;font-size:.93rem}
+.publication-volumes{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.publication-source{padding-top:16px;border-top:1px solid var(--line)}
+.publication-source a{position:relative;z-index:2}
+.entity-card ul{padding-left:1.2em;line-height:1.65;margin:14px 0 0}
+.reader-translation-label{display:inline-block;font:.82rem/1.5 Arial,sans-serif;color:#645e51;margin:8px 0 12px}
+.search-hero figure img{border:4px solid #fffdf8}
+.design-artwork img{max-height:320px;width:auto;max-width:100%;object-fit:contain}
+.design-artwork figcaption{font-size:.82rem;line-height:1.55}
+@media(max-width:1050px){.wrap{width:94%}.acta-stat-grid{grid-template-columns:repeat(5,minmax(140px,1fr));overflow:auto;scroll-snap-type:x proximity;padding-bottom:4px}.corpus-stat-card{scroll-snap-align:start}.cards,.records-grid,.issue-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.wrap{width:92%}.acta-stat-grid{grid-template-columns:repeat(5,minmax(136px,1fr));gap:10px}.corpus-stat-card{min-height:94px;padding:23px 13px 15px}.cards,.records-grid,.issue-list{grid-template-columns:1fr;gap:16px}.acta-hero{grid-template-columns:1fr;gap:25px;padding:30px 0 36px}.acta-hero h1{font-size:3.1rem}.acta-hero figure img{max-height:280px}.publication-controls{justify-content:flex-end}.publication-volumes .button{min-height:42px}.people-controls #people-search{flex:1 1 100%}.publication-card dt,.publication-card dd{line-height:1.6}.reader-translation-label{max-width:100%;overflow-wrap:anywhere}}
+.record-footer .dossier-source{position:relative;z-index:2;margin-left:0;font-size:.77rem;white-space:normal}
