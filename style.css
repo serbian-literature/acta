@@ -189,7 +189,7 @@ button.inline-note{font:inherit;color:#865b27;background:transparent;border:0;bo
 .translator-attribution{display:block;font-size:.76rem;font-weight:400;color:#72695a;margin-top:3px}
 
 /* Same concrete Theoria card/stat dimensions with ACTA’s own periodical illustration. */
-:root{--sl-section-art:linear-gradient(0deg,rgba(24,24,24,.42),rgba(24,24,24,.42)),url('art/paintings/zmaj-caricature-p25-strip.webp');--acta-art-credit:url('art/paintings/zmaj-caricature-p25-strip.webp')}
+:root{--sl-section-art:linear-gradient(0deg,rgba(24,24,24,.42),rgba(24,24,24,.42)),url('/acta/art/paintings/zmaj-caricature-p25-strip.webp');--acta-art-credit:url('/acta/art/paintings/zmaj-caricature-p25-strip.webp')}
 .wrap{width:min(87%,1320px);max-width:1320px;margin-inline:auto}
 .card,.record,.issue-card,.publication-card,.entity-card{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;border:1px solid #d9d2c5!important;background:#fffdf8!important;border-radius:3px!important;box-shadow:0 2px 6px #3046370a!important}
 .cards,.records-grid,.issue-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.55vw,26px);align-items:stretch}
