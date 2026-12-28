@@ -29,7 +29,17 @@
     "birth": 1862,
     "death": 1945,
     "authority_url": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_E4347708DEAA2A8DFA8B3720EDFF739D?virtuelne=NBS%2FSlike%2Fportreti",
-    "authority_label": "Documented biographical or periodical source"
+    "authority_label": "Documented biographical or periodical source",
+    "aliases": [
+      "Јелена Ј. Димитријевић",
+      "Jelena J. Dimitrijević"
+    ],
+    "canonical_author_id": "a-f739734d60e3a128",
+    "identity_source": "https://knjizenstvo.rs/index.php/knjizenstvo/sr_Latn/article/view/135",
+    "portrait_url": "/poesia/art/portraits/jelena-dimitrijevic.webp",
+    "portrait_source": "https://www.digitalna.nb.rs/view/URN:NB:RS:ND_E4347708DEAA2A8DFA8B3720EDFF739D",
+    "portrait_credit_sr": "Народна библиотека Србије · COBISS-SR 83710476 · PDM",
+    "portrait_credit_en": "National Library of Serbia · COBISS-SR 83710476 · PDM"
   },
   {
     "id": "c5b5787ce7c6",
