@@ -593,12 +593,28 @@
     "date_basis": "bibliographic citations on Wikisource; individual issue boundaries not collated",
     "pages": [
       12,
-      636
+      905
     ],
     "page_ranges": [
       [
         12,
         23
+      ],
+      [
+        24,
+        24
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        26,
+        26
+      ],
+      [
+        38,
+        38
       ],
       [
         70,
@@ -617,12 +633,28 @@
         75
       ],
       [
+        106,
+        106
+      ],
+      [
+        107,
+        107
+      ],
+      [
         108,
         108
       ],
       [
         113,
         113
+      ],
+      [
+        114,
+        114
+      ],
+      [
+        120,
+        120
       ],
       [
         140,
@@ -643,6 +675,14 @@
       [
         149,
         149
+      ],
+      [
+        190,
+        190
+      ],
+      [
+        191,
+        191
       ],
       [
         192,
@@ -677,6 +717,18 @@
         232
       ],
       [
+        239,
+        239
+      ],
+      [
+        264,
+        264
+      ],
+      [
+        270,
+        270
+      ],
+      [
         272,
         272
       ],
@@ -687,6 +739,18 @@
       [
         290,
         298
+      ],
+      [
+        361,
+        361
+      ],
+      [
+        363,
+        363
+      ],
+      [
+        364,
+        364
       ],
       [
         382,
@@ -701,6 +765,14 @@
         390
       ],
       [
+        429,
+        429
+      ],
+      [
+        457,
+        457
+      ],
+      [
         473,
         473
       ],
@@ -711,6 +783,22 @@
       [
         475,
         475
+      ],
+      [
+        477,
+        477
+      ],
+      [
+        507,
+        507
+      ],
+      [
+        508,
+        508
+      ],
+      [
+        509,
+        509
       ],
       [
         543,
@@ -729,12 +817,32 @@
         550
       ],
       [
+        580,
+        580
+      ],
+      [
+        582,
+        582
+      ],
+      [
         633,
         633
       ],
       [
         636,
         636
+      ],
+      [
+        741,
+        741
+      ],
+      [
+        871,
+        871
+      ],
+      [
+        905,
+        905
       ]
     ],
     "archive_volume": "https://archive.org/details/srpskiknjizevnig05beoguoft",
@@ -1931,10 +2039,14 @@
     "masthead_verified": false,
     "date_basis": "bibliographic citation in Theoria; issue date not independently established",
     "pages": [
-      707,
+      664,
       1277
     ],
     "page_ranges": [
+      [
+        664,
+        664
+      ],
       [
         707,
         707
@@ -1942,6 +2054,14 @@
       [
         710,
         710
+      ],
+      [
+        711,
+        711
+      ],
+      [
+        740,
+        740
       ],
       [
         759,
@@ -1968,6 +2088,26 @@
         787
       ],
       [
+        832,
+        832
+      ],
+      [
+        834,
+        834
+      ],
+      [
+        835,
+        835
+      ],
+      [
+        907,
+        907
+      ],
+      [
+        922,
+        922
+      ],
+      [
         949,
         949
       ],
@@ -1976,12 +2116,20 @@
         952
       ],
       [
+        987,
+        987
+      ],
+      [
         1016,
         1016
       ],
       [
         1027,
         1027
+      ],
+      [
+        1066,
+        1066
       ],
       [
         1081,
@@ -1998,6 +2146,14 @@
       [
         1112,
         1112
+      ],
+      [
+        1146,
+        1146
+      ],
+      [
+        1149,
+        1149
       ],
       [
         1159,
@@ -2647,10 +2803,46 @@
     "masthead_verified": false,
     "date_basis": "bibliographic citation in Theoria; issue date not independently established",
     "pages": [
-      346,
-      602
+      38,
+      744
     ],
     "page_ranges": [
+      [
+        38,
+        38
+      ],
+      [
+        67,
+        67
+      ],
+      [
+        111,
+        111
+      ],
+      [
+        115,
+        115
+      ],
+      [
+        139,
+        139
+      ],
+      [
+        189,
+        189
+      ],
+      [
+        205,
+        205
+      ],
+      [
+        294,
+        294
+      ],
+      [
+        344,
+        344
+      ],
       [
         346,
         346
@@ -2660,12 +2852,44 @@
         354
       ],
       [
+        428,
+        428
+      ],
+      [
+        429,
+        429
+      ],
+      [
+        453,
+        453
+      ],
+      [
+        470,
+        470
+      ],
+      [
+        511,
+        511
+      ],
+      [
+        513,
+        513
+      ],
+      [
+        541,
+        541
+      ],
+      [
         592,
         592
       ],
       [
         602,
         602
+      ],
+      [
+        744,
+        744
       ]
     ],
     "archive_volume": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%87%D0%B5%D0%BB%D0%BE_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
@@ -3144,10 +3368,18 @@
     "masthead_verified": false,
     "date_basis": "bibliographic citation in Theoria; issue date not independently established",
     "pages": [
-      36,
-      128
+      24,
+      619
     ],
     "page_ranges": [
+      [
+        24,
+        24
+      ],
+      [
+        34,
+        34
+      ],
       [
         36,
         36
@@ -3157,12 +3389,68 @@
         44
       ],
       [
+        55,
+        55
+      ],
+      [
+        105,
+        105
+      ],
+      [
+        106,
+        106
+      ],
+      [
         123,
         123
       ],
       [
         128,
         128
+      ],
+      [
+        179,
+        179
+      ],
+      [
+        339,
+        339
+      ],
+      [
+        389,
+        389
+      ],
+      [
+        422,
+        422
+      ],
+      [
+        474,
+        474
+      ],
+      [
+        510,
+        510
+      ],
+      [
+        519,
+        519
+      ],
+      [
+        530,
+        530
+      ],
+      [
+        586,
+        586
+      ],
+      [
+        599,
+        599
+      ],
+      [
+        619,
+        619
       ]
     ],
     "archive_volume": "https://sr.wikisource.org/wiki/%D0%9E%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D0%B8",
@@ -4020,10 +4308,22 @@
     "masthead_verified": false,
     "date_basis": "bibliographic citation in Theoria; issue date not independently established",
     "pages": [
-      67,
+      39,
       632
     ],
     "page_ranges": [
+      [
+        39,
+        39
+      ],
+      [
+        58,
+        58
+      ],
+      [
+        62,
+        62
+      ],
       [
         67,
         67
@@ -4031,6 +4331,42 @@
       [
         73,
         73
+      ],
+      [
+        98,
+        98
+      ],
+      [
+        107,
+        107
+      ],
+      [
+        108,
+        108
+      ],
+      [
+        109,
+        109
+      ],
+      [
+        121,
+        121
+      ],
+      [
+        187,
+        187
+      ],
+      [
+        188,
+        188
+      ],
+      [
+        191,
+        191
+      ],
+      [
+        197,
+        197
       ],
       [
         233,
@@ -4041,6 +4377,26 @@
         235
       ],
       [
+        258,
+        258
+      ],
+      [
+        271,
+        271
+      ],
+      [
+        272,
+        272
+      ],
+      [
+        283,
+        283
+      ],
+      [
+        290,
+        290
+      ],
+      [
         313,
         313
       ],
@@ -4049,12 +4405,68 @@
         317
       ],
       [
+        336,
+        336
+      ],
+      [
+        341,
+        341
+      ],
+      [
+        357,
+        357
+      ],
+      [
+        372,
+        372
+      ],
+      [
         383,
         383
       ],
       [
         389,
         389
+      ],
+      [
+        419,
+        419
+      ],
+      [
+        421,
+        421
+      ],
+      [
+        422,
+        422
+      ],
+      [
+        423,
+        423
+      ],
+      [
+        435,
+        435
+      ],
+      [
+        459,
+        459
+      ],
+      [
+        506,
+        506
+      ],
+      [
+        508,
+        508
+      ],
+      [
+        519,
+        519
+      ],
+      [
+        537,
+        537
       ],
       [
         546,
@@ -4067,6 +4479,26 @@
       [
         553,
         553
+      ],
+      [
+        575,
+        575
+      ],
+      [
+        586,
+        586
+      ],
+      [
+        589,
+        589
+      ],
+      [
+        592,
+        592
+      ],
+      [
+        607,
+        607
       ],
       [
         629,
@@ -4095,10 +4527,34 @@
     "masthead_verified": false,
     "date_basis": "bibliographic citation in Theoria; issue date not independently established",
     "pages": [
-      300,
-      468
+      22,
+      690
     ],
     "page_ranges": [
+      [
+        22,
+        22
+      ],
+      [
+        36,
+        36
+      ],
+      [
+        46,
+        46
+      ],
+      [
+        119,
+        119
+      ],
+      [
+        187,
+        187
+      ],
+      [
+        263,
+        263
+      ],
       [
         300,
         300
@@ -4106,6 +4562,10 @@
       [
         304,
         304
+      ],
+      [
+        340,
+        340
       ],
       [
         392,
@@ -4116,12 +4576,32 @@
         394
       ],
       [
+        429,
+        429
+      ],
+      [
         467,
         467
       ],
       [
         468,
         468
+      ],
+      [
+        509,
+        509
+      ],
+      [
+        511,
+        511
+      ],
+      [
+        534,
+        534
+      ],
+      [
+        690,
+        690
       ]
     ],
     "archive_volume": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
@@ -4142,10 +4622,30 @@
     "masthead_verified": false,
     "date_basis": "bibliographic citation in Theoria; issue date not independently established",
     "pages": [
-      150,
-      631
+      71,
+      961
     ],
     "page_ranges": [
+      [
+        71,
+        71
+      ],
+      [
+        74,
+        74
+      ],
+      [
+        99,
+        99
+      ],
+      [
+        109,
+        109
+      ],
+      [
+        149,
+        149
+      ],
       [
         150,
         150
@@ -4153,6 +4653,14 @@
       [
         151,
         151
+      ],
+      [
+        201,
+        201
+      ],
+      [
+        268,
+        268
       ],
       [
         316,
@@ -4163,6 +4671,14 @@
         319
       ],
       [
+        348,
+        348
+      ],
+      [
+        352,
+        352
+      ],
+      [
         393,
         393
       ],
@@ -4171,12 +4687,52 @@
         397
       ],
       [
+        411,
+        411
+      ],
+      [
+        443,
+        443
+      ],
+      [
+        444,
+        444
+      ],
+      [
+        464,
+        464
+      ],
+      [
+        490,
+        490
+      ],
+      [
+        550,
+        550
+      ],
+      [
+        594,
+        594
+      ],
+      [
+        599,
+        599
+      ],
+      [
+        609,
+        609
+      ],
+      [
         629,
         629
       ],
       [
         631,
         631
+      ],
+      [
+        961,
+        961
       ]
     ],
     "archive_volume": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
@@ -5641,10 +6197,102 @@
     "masthead_verified": false,
     "date_basis": "cumulative printed index, issues 101–200; individual issue dates not collated",
     "pages": [
-      481,
+      1,
       952
     ],
     "page_ranges": [
+      [
+        1,
+        1
+      ],
+      [
+        81,
+        81
+      ],
+      [
+        95,
+        95
+      ],
+      [
+        98,
+        98
+      ],
+      [
+        150,
+        150
+      ],
+      [
+        159,
+        159
+      ],
+      [
+        161,
+        161
+      ],
+      [
+        179,
+        179
+      ],
+      [
+        188,
+        188
+      ],
+      [
+        190,
+        190
+      ],
+      [
+        220,
+        220
+      ],
+      [
+        241,
+        241
+      ],
+      [
+        258,
+        258
+      ],
+      [
+        270,
+        270
+      ],
+      [
+        321,
+        321
+      ],
+      [
+        369,
+        369
+      ],
+      [
+        397,
+        397
+      ],
+      [
+        420,
+        420
+      ],
+      [
+        425,
+        425
+      ],
+      [
+        439,
+        439
+      ],
+      [
+        467,
+        467
+      ],
+      [
+        476,
+        476
+      ],
+      [
+        477,
+        477
+      ],
       [
         481,
         481
@@ -5652,6 +6300,10 @@
       [
         490,
         490
+      ],
+      [
+        503,
+        503
       ],
       [
         512,
@@ -6024,6 +6676,240 @@
     "archive_volume": "https://pretraziva.rs/prikaz/srpski-knjizevni-glasnik/1905-01-01/166",
     "source_url": "https://pretraziva.rs/prikaz/srpski-knjizevni-glasnik/1905-01-01/166",
     "toc_url": "https://pretraziva.rs/prikaz/srpski-knjizevni-glasnik/1905-01-01/166",
+    "identified_pages_scope": "start pages of individually indexed contributions"
+  },
+  {
+    "id": "skg-1903-x-index",
+    "journal": "skg",
+    "volume": "X",
+    "year": 1903,
+    "number": null,
+    "date": null,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "cumulative printed index, issues 1–100; issue dates not independently collated",
+    "pages": [
+      40,
+      584
+    ],
+    "page_ranges": [
+      [
+        40,
+        40
+      ],
+      [
+        42,
+        42
+      ],
+      [
+        43,
+        43
+      ],
+      [
+        48,
+        48
+      ],
+      [
+        58,
+        58
+      ],
+      [
+        69,
+        69
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        148,
+        148
+      ],
+      [
+        154,
+        154
+      ],
+      [
+        194,
+        194
+      ],
+      [
+        195,
+        195
+      ],
+      [
+        214,
+        214
+      ],
+      [
+        281,
+        281
+      ],
+      [
+        306,
+        306
+      ],
+      [
+        386,
+        386
+      ],
+      [
+        466,
+        466
+      ],
+      [
+        518,
+        518
+      ],
+      [
+        519,
+        519
+      ],
+      [
+        520,
+        520
+      ],
+      [
+        539,
+        539
+      ],
+      [
+        583,
+        583
+      ],
+      [
+        584,
+        584
+      ]
+    ],
+    "archive_volume": "https://xn--80aafkgm9bibt.xn--90a3ac/%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7/%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA/1905-01-01/11",
+    "source_url": "https://xn--80aafkgm9bibt.xn--90a3ac/%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7/%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA/1905-01-01/11",
+    "toc_url": "https://xn--80aafkgm9bibt.xn--90a3ac/%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7/%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA/1905-01-01/11",
+    "identified_pages_scope": "start pages of individually indexed contributions"
+  },
+  {
+    "id": "skg-1904-xii-index",
+    "journal": "skg",
+    "volume": "XII",
+    "year": 1904,
+    "number": null,
+    "date": null,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "cumulative printed index, issues 1–100; issue dates not independently collated",
+    "pages": [
+      669,
+      1270
+    ],
+    "page_ranges": [
+      [
+        669,
+        669
+      ],
+      [
+        670,
+        670
+      ],
+      [
+        708,
+        708
+      ],
+      [
+        821,
+        821
+      ],
+      [
+        825,
+        825
+      ],
+      [
+        829,
+        829
+      ],
+      [
+        856,
+        856
+      ],
+      [
+        874,
+        874
+      ],
+      [
+        888,
+        888
+      ],
+      [
+        900,
+        900
+      ],
+      [
+        901,
+        901
+      ],
+      [
+        929,
+        929
+      ],
+      [
+        938,
+        938
+      ],
+      [
+        948,
+        948
+      ],
+      [
+        1000,
+        1000
+      ],
+      [
+        1032,
+        1032
+      ],
+      [
+        1058,
+        1058
+      ],
+      [
+        1059,
+        1059
+      ],
+      [
+        1060,
+        1060
+      ],
+      [
+        1092,
+        1092
+      ],
+      [
+        1150,
+        1150
+      ],
+      [
+        1235,
+        1235
+      ],
+      [
+        1236,
+        1236
+      ],
+      [
+        1238,
+        1238
+      ],
+      [
+        1270,
+        1270
+      ]
+    ],
+    "archive_volume": "https://xn--80aafkgm9bibt.xn--90a3ac/%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7/%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA/1905-01-01/11",
+    "source_url": "https://xn--80aafkgm9bibt.xn--90a3ac/%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7/%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA/1905-01-01/11",
+    "toc_url": "https://xn--80aafkgm9bibt.xn--90a3ac/%D0%BF%D1%80%D0%B8%D0%BA%D0%B0%D0%B7/%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%B8-%D0%B3%D0%BB%D0%B0%D1%81%D0%BD%D0%B8%D0%BA/1905-01-01/11",
     "identified_pages_scope": "start pages of individually indexed contributions"
   }
 ]
