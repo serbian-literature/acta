@@ -593,7 +593,7 @@
     "date_basis": "bibliographic citations on Wikisource; individual issue boundaries not collated",
     "pages": [
       12,
-      298
+      636
     ],
     "page_ranges": [
       [
@@ -601,12 +601,140 @@
         23
       ],
       [
+        70,
+        70
+      ],
+      [
+        73,
+        73
+      ],
+      [
+        74,
+        74
+      ],
+      [
+        75,
+        75
+      ],
+      [
+        108,
+        108
+      ],
+      [
+        113,
+        113
+      ],
+      [
+        140,
+        140
+      ],
+      [
+        143,
+        143
+      ],
+      [
+        146,
+        146
+      ],
+      [
+        148,
+        148
+      ],
+      [
+        149,
+        149
+      ],
+      [
+        192,
+        192
+      ],
+      [
+        198,
+        198
+      ],
+      [
         208,
         213
       ],
       [
+        218,
+        218
+      ],
+      [
+        221,
+        221
+      ],
+      [
+        223,
+        223
+      ],
+      [
+        229,
+        229
+      ],
+      [
+        232,
+        232
+      ],
+      [
+        272,
+        272
+      ],
+      [
+        281,
+        281
+      ],
+      [
         290,
         298
+      ],
+      [
+        382,
+        382
+      ],
+      [
+        386,
+        386
+      ],
+      [
+        390,
+        390
+      ],
+      [
+        473,
+        473
+      ],
+      [
+        474,
+        474
+      ],
+      [
+        475,
+        475
+      ],
+      [
+        543,
+        543
+      ],
+      [
+        545,
+        545
+      ],
+      [
+        548,
+        548
+      ],
+      [
+        550,
+        550
+      ],
+      [
+        633,
+        633
+      ],
+      [
+        636,
+        636
       ]
     ],
     "archive_volume": "https://archive.org/details/srpskiknjizevnig05beoguoft",
@@ -627,10 +755,22 @@
     "masthead_verified": false,
     "date_basis": "digitized annual volume catalogue; issue dates not independently established",
     "pages": [
-      15,
+      1,
       480
     ],
     "page_ranges": [
+      [
+        1,
+        1
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        12,
+        12
+      ],
       [
         15,
         15
@@ -638,6 +778,18 @@
       [
         17,
         17
+      ],
+      [
+        21,
+        21
+      ],
+      [
+        27,
+        27
+      ],
+      [
+        30,
+        30
       ],
       [
         35,
@@ -652,6 +804,14 @@
         38
       ],
       [
+        41,
+        41
+      ],
+      [
+        49,
+        49
+      ],
+      [
         54,
         54
       ],
@@ -662,6 +822,18 @@
       [
         58,
         58
+      ],
+      [
+        62,
+        62
+      ],
+      [
+        67,
+        67
+      ],
+      [
+        70,
+        70
       ],
       [
         72,
@@ -676,6 +848,10 @@
         75
       ],
       [
+        81,
+        81
+      ],
+      [
         91,
         91
       ],
@@ -688,6 +864,14 @@
         118
       ],
       [
+        125,
+        125
+      ],
+      [
+        126,
+        126
+      ],
+      [
         129,
         129
       ],
@@ -696,12 +880,32 @@
         131
       ],
       [
+        141,
+        141
+      ],
+      [
+        148,
+        148
+      ],
+      [
+        150,
+        150
+      ],
+      [
         155,
         155
       ],
       [
         158,
         158
+      ],
+      [
+        165,
+        165
+      ],
+      [
+        167,
+        167
       ],
       [
         172,
@@ -720,8 +924,40 @@
         178
       ],
       [
+        181,
+        181
+      ],
+      [
+        182,
+        182
+      ],
+      [
+        186,
+        186
+      ],
+      [
+        188,
+        188
+      ],
+      [
         189,
         189
+      ],
+      [
+        201,
+        201
+      ],
+      [
+        203,
+        203
+      ],
+      [
+        205,
+        205
+      ],
+      [
+        208,
+        208
       ],
       [
         214,
@@ -736,12 +972,56 @@
         218
       ],
       [
+        221,
+        221
+      ],
+      [
+        223,
+        223
+      ],
+      [
+        224,
+        224
+      ],
+      [
+        225,
+        225
+      ],
+      [
+        226,
+        226
+      ],
+      [
+        229,
+        229
+      ],
+      [
+        241,
+        241
+      ],
+      [
+        245,
+        245
+      ],
+      [
+        248,
+        248
+      ],
+      [
+        250,
+        250
+      ],
+      [
         255,
         255
       ],
       [
         256,
         256
+      ],
+      [
+        258,
+        258
       ],
       [
         261,
@@ -754,6 +1034,14 @@
       [
         268,
         268
+      ],
+      [
+        276,
+        276
+      ],
+      [
+        279,
+        279
       ],
       [
         288,
@@ -772,6 +1060,10 @@
         305
       ],
       [
+        318,
+        318
+      ],
+      [
         324,
         324
       ],
@@ -780,12 +1072,20 @@
         326
       ],
       [
+        349,
+        349
+      ],
+      [
         351,
         351
       ],
       [
         355,
         355
+      ],
+      [
+        369,
+        369
       ],
       [
         381,
@@ -798,6 +1098,18 @@
       [
         391,
         391
+      ],
+      [
+        401,
+        401
+      ],
+      [
+        406,
+        406
+      ],
+      [
+        418,
+        418
       ],
       [
         419,
@@ -1210,7 +1522,7 @@
     "date_basis": "digitized annual volume catalogue; issue dates not independently established",
     "pages": [
       3,
-      408
+      410
     ],
     "page_ranges": [
       [
@@ -1228,6 +1540,18 @@
       [
         8,
         8
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        14
+      ],
+      [
+        15,
+        15
       ],
       [
         20,
@@ -1254,12 +1578,24 @@
         28
       ],
       [
+        35,
+        35
+      ],
+      [
         42,
         42
       ],
       [
         44,
         44
+      ],
+      [
+        54,
+        54
+      ],
+      [
+        55,
+        55
       ],
       [
         62,
@@ -1274,8 +1610,16 @@
         66
       ],
       [
+        74,
+        74
+      ],
+      [
         81,
         81
+      ],
+      [
+        84,
+        84
       ],
       [
         86,
@@ -1284,6 +1628,18 @@
       [
         87,
         87
+      ],
+      [
+        94,
+        94
+      ],
+      [
+        95,
+        95
+      ],
+      [
+        96,
+        96
       ],
       [
         104,
@@ -1298,12 +1654,28 @@
         110
       ],
       [
+        112,
+        112
+      ],
+      [
+        116,
+        116
+      ],
+      [
+        118,
+        118
+      ],
+      [
         121,
         121
       ],
       [
         129,
         129
+      ],
+      [
+        136,
+        136
       ],
       [
         138,
@@ -1330,8 +1702,32 @@
         150
       ],
       [
+        154,
+        154
+      ],
+      [
+        158,
+        158
+      ],
+      [
         172,
         172
+      ],
+      [
+        173,
+        173
+      ],
+      [
+        174,
+        174
+      ],
+      [
+        175,
+        175
+      ],
+      [
+        180,
+        180
       ],
       [
         181,
@@ -1348,6 +1744,10 @@
       [
         195,
         195
+      ],
+      [
+        196,
+        196
       ],
       [
         201,
@@ -1370,12 +1770,32 @@
         216
       ],
       [
+        224,
+        224
+      ],
+      [
+        226,
+        226
+      ],
+      [
+        228,
+        228
+      ],
+      [
         240,
         240
       ],
       [
         245,
         245
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        257,
+        257
       ],
       [
         265,
@@ -1396,6 +1816,18 @@
       [
         281,
         281
+      ],
+      [
+        285,
+        285
+      ],
+      [
+        287,
+        287
+      ],
+      [
+        289,
+        289
       ],
       [
         302,
@@ -1444,11 +1876,1184 @@
       [
         408,
         408
+      ],
+      [
+        410,
+        410
       ]
     ],
     "archive_volume": "https://pretraziva.rs/pregled/bosanska-vila/1903-01-01",
     "source_url": "https://pretraziva.rs/pregled/bosanska-vila/1903-01-01",
     "toc_url": "https://pretraziva.rs/prikaz/bosanska-vila/1903-01-01/7",
     "identified_pages_scope": "OCR annual contents; start pages only"
+  },
+  {
+    "id": "skg-1924-xi-new-citation",
+    "journal": "skg",
+    "volume": "XI",
+    "number": null,
+    "date": null,
+    "year": 1924,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      19,
+      25
+    ],
+    "page_ranges": [
+      [
+        19,
+        19
+      ],
+      [
+        25,
+        25
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
+    "source_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
+    "toc_url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D1%81%D0%BB%D0%B8_%D0%BE_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D1%83",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1902-vi-citation",
+    "journal": "skg",
+    "volume": "VI",
+    "number": null,
+    "date": null,
+    "year": 1902,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      707,
+      1277
+    ],
+    "page_ranges": [
+      [
+        707,
+        707
+      ],
+      [
+        710,
+        710
+      ],
+      [
+        759,
+        759
+      ],
+      [
+        764,
+        764
+      ],
+      [
+        765,
+        765
+      ],
+      [
+        779,
+        779
+      ],
+      [
+        783,
+        783
+      ],
+      [
+        787,
+        787
+      ],
+      [
+        949,
+        949
+      ],
+      [
+        952,
+        952
+      ],
+      [
+        1016,
+        1016
+      ],
+      [
+        1027,
+        1027
+      ],
+      [
+        1081,
+        1081
+      ],
+      [
+        1089,
+        1089
+      ],
+      [
+        1109,
+        1109
+      ],
+      [
+        1112,
+        1112
+      ],
+      [
+        1159,
+        1159
+      ],
+      [
+        1165,
+        1165
+      ],
+      [
+        1189,
+        1189
+      ],
+      [
+        1191,
+        1191
+      ],
+      [
+        1270,
+        1270
+      ],
+      [
+        1273,
+        1273
+      ],
+      [
+        1277,
+        1277
+      ]
+    ],
+    "archive_volume": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+    "toc_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_1_-_Jovan_Skerlic.pdf",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1913-xxxi-citation",
+    "journal": "skg",
+    "volume": "XXXI",
+    "number": null,
+    "date": null,
+    "year": 1913,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      379,
+      873
+    ],
+    "page_ranges": [
+      [
+        379,
+        379
+      ],
+      [
+        391,
+        391
+      ],
+      [
+        756,
+        756
+      ],
+      [
+        770,
+        770
+      ],
+      [
+        862,
+        862
+      ],
+      [
+        873,
+        873
+      ]
+    ],
+    "archive_volume": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/402",
+    "source_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/402",
+    "toc_url": "https://pretraziva.rs/show/srpski-knjizevni-glasnik/1913-07-01/402",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1912-xxviii-citation",
+    "journal": "skg",
+    "volume": "XXVIII",
+    "number": null,
+    "date": null,
+    "year": 1912,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      188,
+      772
+    ],
+    "page_ranges": [
+      [
+        188,
+        188
+      ],
+      [
+        196,
+        196
+      ],
+      [
+        285,
+        285
+      ],
+      [
+        294,
+        294
+      ],
+      [
+        771,
+        771
+      ],
+      [
+        772,
+        772
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/%D0%88%D0%B5%D0%B4%D0%B0%D0%BD_%E2%80%9E%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%E2%80%9D_%D1%81%D0%B0_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%B3%D0%B0_%D0%BD%D0%B0_%E2%80%9E%D0%B8%D0%BB%D0%B8%D1%80%D1%81%D0%BA%D0%B8%E2%80%9D",
+    "source_url": "https://sr.wikisource.org/wiki/%D0%88%D0%B5%D0%B4%D0%B0%D0%BD_%E2%80%9E%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%E2%80%9D_%D1%81%D0%B0_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%B3%D0%B0_%D0%BD%D0%B0_%E2%80%9E%D0%B8%D0%BB%D0%B8%D1%80%D1%81%D0%BA%D0%B8%E2%80%9D",
+    "toc_url": "https://sr.wikisource.org/wiki/%D0%88%D0%B5%D0%B4%D0%B0%D0%BD_%E2%80%9E%D0%BF%D1%80%D0%B5%D0%B2%D0%BE%D0%B4%E2%80%9D_%D1%81%D0%B0_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%B3%D0%B0_%D0%BD%D0%B0_%E2%80%9E%D0%B8%D0%BB%D0%B8%D1%80%D1%81%D0%BA%D0%B8%E2%80%9D",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1909-xxii-citation",
+    "journal": "skg",
+    "volume": "XXII",
+    "number": null,
+    "date": null,
+    "year": 1909,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      474,
+      598
+    ],
+    "page_ranges": [
+      [
+        474,
+        474
+      ],
+      [
+        477,
+        477
+      ],
+      [
+        589,
+        589
+      ],
+      [
+        598,
+        598
+      ]
+    ],
+    "archive_volume": "https://pretraziva.rs/show/pisci-i-knjige-iv/101",
+    "source_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/101",
+    "toc_url": "https://pretraziva.rs/show/pisci-i-knjige-iv/101",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1910-xxiv-citation",
+    "journal": "skg",
+    "volume": "XXIV",
+    "number": null,
+    "date": null,
+    "year": 1910,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      629,
+      636
+    ],
+    "page_ranges": [
+      [
+        629,
+        629
+      ],
+      [
+        631,
+        631
+      ],
+      [
+        636,
+        636
+      ]
+    ],
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig24beoguoft",
+    "source_url": "https://archive.org/details/srpskiknjizevnig24beoguoft",
+    "toc_url": "https://archive.org/details/srpskiknjizevnig24beoguoft",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1911-xxvii-citation",
+    "journal": "skg",
+    "volume": "XXVII",
+    "number": null,
+    "date": null,
+    "year": 1911,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      348,
+      785
+    ],
+    "page_ranges": [
+      [
+        348,
+        348
+      ],
+      [
+        363,
+        363
+      ],
+      [
+        784,
+        784
+      ],
+      [
+        785,
+        785
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+    "source_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+    "toc_url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B0%D0%B6%D0%BD%D0%B8_%D0%BC%D0%BE%D0%B4%D0%B5%D1%80%D0%BD%D0%B8%D0%B7%D0%B0%D0%BC_%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D1%98_%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1914-xxxii-citation",
+    "journal": "skg",
+    "volume": "XXXII",
+    "number": null,
+    "date": null,
+    "year": 1914,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      447,
+      716
+    ],
+    "page_ranges": [
+      [
+        447,
+        447
+      ],
+      [
+        455,
+        455
+      ],
+      [
+        596,
+        596
+      ],
+      [
+        611,
+        611
+      ],
+      [
+        714,
+        714
+      ],
+      [
+        716,
+        716
+      ]
+    ],
+    "archive_volume": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+    "toc_url": "https://commons.wikimedia.org/wiki/File:Pisci_i_knjige_7_-_Jovan_Skerlic.pdf",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "delo-1899-xxii-citation",
+    "journal": "delo",
+    "volume": "XXII",
+    "number": null,
+    "date": null,
+    "year": 1899,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      481,
+      487
+    ],
+    "page_ranges": [
+      [
+        481,
+        481
+      ],
+      [
+        487,
+        487
+      ]
+    ],
+    "archive_volume": "https://pretraziva.rs/show/delo/1899-04-01/488",
+    "source_url": "https://pretraziva.rs/show/delo/1899-04-01/488",
+    "toc_url": "https://pretraziva.rs/show/delo/1899-04-01/488",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1904-xi-citation",
+    "journal": "skg",
+    "volume": "XI",
+    "number": null,
+    "date": null,
+    "year": 1904,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      346,
+      602
+    ],
+    "page_ranges": [
+      [
+        346,
+        346
+      ],
+      [
+        354,
+        354
+      ],
+      [
+        592,
+        592
+      ],
+      [
+        602,
+        602
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%87%D0%B5%D0%BB%D0%BE_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+    "source_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%87%D0%B5%D0%BB%D0%BE_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+    "toc_url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D1%87%D0%B5%D0%BB%D0%BE_%D1%81%D0%BE%D0%BB%D0%B8%D0%B4%D0%B0%D1%80%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1913-xxx-citation",
+    "journal": "skg",
+    "volume": "XXX",
+    "number": null,
+    "date": null,
+    "year": 1913,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      212,
+      784
+    ],
+    "page_ranges": [
+      [
+        212,
+        212
+      ],
+      [
+        224,
+        224
+      ],
+      [
+        777,
+        777
+      ],
+      [
+        784,
+        784
+      ]
+    ],
+    "archive_volume": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "toc_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1908-xxi-citation",
+    "journal": "skg",
+    "volume": "XXI",
+    "number": null,
+    "date": null,
+    "year": 1908,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      826,
+      838
+    ],
+    "page_ranges": [
+      [
+        826,
+        826
+      ],
+      [
+        838,
+        838
+      ]
+    ],
+    "archive_volume": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "source_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "toc_url": "https://pretraziva.rs/browse/pisci-i-knjige-iv",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1904-xiii-citation",
+    "journal": "skg",
+    "volume": "XIII",
+    "number": null,
+    "date": null,
+    "year": 1904,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      36,
+      128
+    ],
+    "page_ranges": [
+      [
+        36,
+        36
+      ],
+      [
+        44,
+        44
+      ],
+      [
+        123,
+        123
+      ],
+      [
+        128,
+        128
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/%D0%9E%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D0%B8",
+    "source_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D0%B8",
+    "toc_url": "https://sr.wikisource.org/wiki/%D0%9E%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%BA%D0%BE%D0%BD%D0%B3%D1%80%D0%B5%D1%81%D0%B8",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1925-xvi-new-citation",
+    "journal": "skg",
+    "volume": "XVI",
+    "number": null,
+    "date": null,
+    "year": 1925,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      482,
+      488
+    ],
+    "page_ranges": [
+      [
+        482,
+        482
+      ],
+      [
+        484,
+        484
+      ],
+      [
+        488,
+        488
+      ]
+    ],
+    "archive_volume": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1925-K003",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1925-K003",
+    "toc_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_E74E1D9A175FE5728805716D3DEA6D36-1925-K003",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1907-xviii-citation",
+    "journal": "skg",
+    "volume": "XVIII",
+    "number": null,
+    "date": null,
+    "year": 1907,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      386,
+      391
+    ],
+    "page_ranges": [
+      [
+        386,
+        386
+      ],
+      [
+        391,
+        391
+      ]
+    ],
+    "archive_volume": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+    "source_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+    "toc_url": "https://sofiografskaskola.com/wp-content/uploads/2021/03/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B-%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5-1919-%D0%98%D0%B7-%D0%BA%D1%9A%D0%B8%D0%B6%D0%B5%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8-2.pdf",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "godisnjica-1921-unspecified-citation",
+    "journal": "godisnjica",
+    "volume": null,
+    "number": null,
+    "date": null,
+    "year": 1921,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      258,
+      288
+    ],
+    "page_ranges": [
+      [
+        258,
+        258
+      ],
+      [
+        288,
+        288
+      ]
+    ],
+    "archive_volume": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/279",
+    "source_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/279",
+    "toc_url": "https://pretraziva.rs/show/godisnjica-nikole-cupica/1921-01-01/279",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "bosanska-vila-1906-xxi-citation",
+    "journal": "bosanska-vila",
+    "volume": "XXI",
+    "number": null,
+    "date": null,
+    "year": 1906,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [],
+    "page_ranges": [],
+    "archive_volume": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#4",
+    "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#4",
+    "toc_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#4",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "bosanska-vila-1909-xxiv-citation",
+    "journal": "bosanska-vila",
+    "volume": "XXIV",
+    "number": null,
+    "date": null,
+    "year": 1909,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [],
+    "page_ranges": [],
+    "archive_volume": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#10",
+    "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#10",
+    "toc_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#10",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "bosanska-vila-1911-xxvi-citation",
+    "journal": "bosanska-vila",
+    "volume": "XXVI",
+    "number": null,
+    "date": null,
+    "year": 1911,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [],
+    "page_ranges": [],
+    "archive_volume": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#29",
+    "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#29",
+    "toc_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#29",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "bosanska-vila-1913-xxviii-citation",
+    "journal": "bosanska-vila",
+    "volume": "XXVIII",
+    "number": null,
+    "date": null,
+    "year": 1913,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [],
+    "page_ranges": [],
+    "archive_volume": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#35",
+    "source_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#35",
+    "toc_url": "https://www.rastko.rs/rastko-bl/kocic/pkocic-clanci.html#35",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1910-unspecified-citation",
+    "journal": "skg",
+    "volume": null,
+    "number": null,
+    "date": null,
+    "year": 1910,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [],
+    "page_ranges": [],
+    "archive_volume": "https://rastko.rs/antropologija/cvijic/govori-clanci/jcvijic-iseljavanje_c.html",
+    "source_url": "https://rastko.rs/antropologija/cvijic/govori-clanci/jcvijic-iseljavanje_c.html",
+    "toc_url": "https://rastko.rs/antropologija/cvijic/govori-clanci/jcvijic-iseljavanje_c.html",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "bosanska-vila-1896-xi-citation",
+    "journal": "bosanska-vila",
+    "volume": "XI",
+    "number": null,
+    "date": null,
+    "year": 1896,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      8,
+      10
+    ],
+    "page_ranges": [
+      [
+        8,
+        8
+      ],
+      [
+        10,
+        10
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/Special:PermanentLink/143315",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/143315",
+    "toc_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/143315",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "bosanska-vila-1894-ix-citation",
+    "journal": "bosanska-vila",
+    "volume": "IX",
+    "number": null,
+    "date": null,
+    "year": 1894,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      120,
+      120
+    ],
+    "page_ranges": [
+      [
+        120,
+        120
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/Special:PermanentLink/122160",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/122160",
+    "toc_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/122160",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1921-unspecified-new-citation",
+    "journal": "skg",
+    "volume": null,
+    "number": null,
+    "date": null,
+    "year": 1921,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      49,
+      52
+    ],
+    "page_ranges": [
+      [
+        49,
+        49
+      ],
+      [
+        52,
+        52
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+    "toc_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/144557",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "bosanska-vila-1908-xxiii-citation",
+    "journal": "bosanska-vila",
+    "volume": "XXIII",
+    "number": null,
+    "date": null,
+    "year": 1908,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      289,
+      307
+    ],
+    "page_ranges": [
+      [
+        289,
+        289
+      ],
+      [
+        290,
+        290
+      ],
+      [
+        305,
+        305
+      ],
+      [
+        307,
+        307
+      ]
+    ],
+    "archive_volume": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+    "toc_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_B23ACC13C096C0AC62D73D55CF57B785-1908-07-B019",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1911-xxvi-citation",
+    "journal": "skg",
+    "volume": "XXVI",
+    "number": null,
+    "date": null,
+    "year": 1911,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      525,
+      530
+    ],
+    "page_ranges": [
+      [
+        525,
+        525
+      ],
+      [
+        530,
+        530
+      ]
+    ],
+    "archive_volume": "https://sr.wikisource.org/wiki/Special:PermanentLink/145121",
+    "source_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145121",
+    "toc_url": "https://sr.wikisource.org/wiki/Special:PermanentLink/145121",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "godisnjica-1909-xxviii-citation",
+    "journal": "godisnjica",
+    "volume": "XXVIII",
+    "number": null,
+    "date": null,
+    "year": 1909,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      162,
+      172
+    ],
+    "page_ranges": [
+      [
+        162,
+        162
+      ],
+      [
+        172,
+        172
+      ]
+    ],
+    "archive_volume": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "source_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola28cupiuoft/page/162/mode/1up",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "godisnjica-1897-xvii-citation",
+    "journal": "godisnjica",
+    "volume": "XVII",
+    "number": null,
+    "date": null,
+    "year": 1897,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      407,
+      413
+    ],
+    "page_ranges": [
+      [
+        407,
+        407
+      ],
+      [
+        413,
+        413
+      ]
+    ],
+    "archive_volume": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "source_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "toc_url": "https://archive.org/details/godisnjicanikola17cupiuoft/page/407/mode/1up",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1902-vii-citation",
+    "journal": "skg",
+    "volume": "VII",
+    "number": null,
+    "date": null,
+    "year": 1902,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      67,
+      632
+    ],
+    "page_ranges": [
+      [
+        67,
+        67
+      ],
+      [
+        73,
+        73
+      ],
+      [
+        233,
+        233
+      ],
+      [
+        235,
+        235
+      ],
+      [
+        313,
+        313
+      ],
+      [
+        317,
+        317
+      ],
+      [
+        383,
+        383
+      ],
+      [
+        389,
+        389
+      ],
+      [
+        546,
+        546
+      ],
+      [
+        550,
+        550
+      ],
+      [
+        553,
+        553
+      ],
+      [
+        629,
+        629
+      ],
+      [
+        632,
+        632
+      ]
+    ],
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "toc_url": "https://archive.org/details/srpskiknjizevnig07beoguoft/page/233/mode/1up",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1903-viii-citation",
+    "journal": "skg",
+    "volume": "VIII",
+    "number": null,
+    "date": null,
+    "year": 1903,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      300,
+      468
+    ],
+    "page_ranges": [
+      [
+        300,
+        300
+      ],
+      [
+        304,
+        304
+      ],
+      [
+        392,
+        392
+      ],
+      [
+        394,
+        394
+      ],
+      [
+        467,
+        467
+      ],
+      [
+        468,
+        468
+      ]
+    ],
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "toc_url": "https://archive.org/details/srpskiknjizevnig08beoguoft/page/392/mode/1up",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
+  },
+  {
+    "id": "skg-1903-ix-citation",
+    "journal": "skg",
+    "volume": "IX",
+    "number": null,
+    "date": null,
+    "year": 1903,
+    "unit_kind": "bound_volume",
+    "cadence": "unknown",
+    "coverage": "partial",
+    "masthead_verified": false,
+    "date_basis": "bibliographic citation in Theoria; issue date not independently established",
+    "pages": [
+      150,
+      631
+    ],
+    "page_ranges": [
+      [
+        150,
+        150
+      ],
+      [
+        151,
+        151
+      ],
+      [
+        316,
+        316
+      ],
+      [
+        319,
+        319
+      ],
+      [
+        393,
+        393
+      ],
+      [
+        397,
+        397
+      ],
+      [
+        629,
+        629
+      ],
+      [
+        631,
+        631
+      ]
+    ],
+    "archive_volume": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "source_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "toc_url": "https://archive.org/details/srpskiknjizevnig09beoguoft/page/316/mode/1up",
+    "identified_pages_scope": "bibliographic citations, not collated scans"
   }
 ]
