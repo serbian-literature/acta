@@ -691,7 +691,33 @@
       "skg-1901-04-02-198",
       "skg-1901-04-03-206",
       "skg-1901-04-04-219"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/jean-marie-guyau.webp",
+    "portrait_source": "https://snl.no/Jean-Marie_Guyau",
+    "portrait_credit_sr": "Непознати фотограф, Жан-Мари Гијо; Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Unknown photographer, Jean-Marie Guyau; Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "98bf576e857a9d84257cfb91df0678bc822fb1f9c6a18a42569bffc7f9c25f06",
+    "portrait_source_sha256": "bfeb40f0b588ed5228ef0fccd981bb37909b9f2b55bde02da164bd7068aec8fc",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "historical lifetime photograph, date unspecified",
+      "source_asset": "https://media.snl.no/media/69052/standard_compressed_Jean-Marie_Guyau.jpg",
+      "source_attributions": [
+        "skg-1901-03-04-159",
+        "skg-1901-03-05-171",
+        "skg-1901-03-06-180",
+        "skg-1901-04-01-188",
+        "skg-1901-04-02-198",
+        "skg-1901-04-03-206",
+        "skg-1901-04-04-219"
+      ]
+    },
+    "bio_sr": "Жан-Мари Гијо (1854–1888), француски филозоф, бавио се естетиком, етиком и филозофијом религије.",
+    "bio_en": "Jean-Marie Guyau (1854–1888), French philosopher, researching aesthetics, ethics and philosophy of religion.",
+    "bio_source": "https://snl.no/Jean-Marie_Guyau",
+    "bio_identity_verified": true
   },
   {
     "id": "ec766caccc20",
@@ -2114,7 +2140,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xix-338-разговорзастолом-георгбрандес"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/georg-brandes.webp",
+    "portrait_source": "https://snl.no/Georg_Brandes",
+    "portrait_credit_sr": "Педер Северин Кројер, скица за портрет Георга Брандеса (1900); Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Peder Severin Krøyer, study for a portrait of Georg Brandes (1900); Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "36599df6eb68d0fbc1a45523eb25af2e4fb0fccf850046b649945cce0b7fd35f",
+    "portrait_source_sha256": "d51bc22272a2aba06ba597d6aab22848f567caf7a9feb647f6a5246ef04bea2c",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "1900",
+      "source_asset": "https://media.snl.no/media/28412/standard_compressed_P_S_Kr_yer_1900_-_Georg_Brandes_-_Skitse_til_maleri.jpg",
+      "source_attributions": [
+        "skg-index-xix-338-разговорзастолом-георгбрандес"
+      ]
+    },
+    "bio_sr": "Георг Брандес (1842–1927), дански књижевни критичар.",
+    "bio_en": "Georg Brandes (1842–1927), Danish literary critic.",
+    "bio_source": "https://snl.no/Georg_Brandes",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-леонбуржоа",
@@ -2376,7 +2422,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xvii-895-дошласи-отонжупанчић"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/oton-zupancic.webp",
+    "portrait_source": "https://www.dlib.si/details/URN:NBN:SI:IMG-B76O49TN?language=eng",
+    "portrait_credit_sr": "Отон Жупанчић (1920–1930), непознати аутор, Народна и универзитетска библиотека Словеније, URN:NBN:SI:IMG-B76O49TN. Јавни домен.",
+    "portrait_credit_en": "Oton Župančič (1920–1930), unknown creator, National and University Library of Slovenia, URN:NBN:SI:IMG-B76O49TN. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "9f7b1199682ceb0681a12ca7bfd5806fde1241fe765992fa78b83e5c5583c1c2",
+    "portrait_source_sha256": "a06c74e86c0c56b11fb5eb986d6b93c295a47204df248df1a6c02317c20fb24c",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "1920–1930",
+      "source_asset": "https://www.dlib.si/stream/URN:NBN:SI:IMG-B76O49TN/6661971a-af8f-40c6-9445-c23032e6c776/IMAGE",
+      "source_attributions": [
+        "skg-index-xvii-895-дошласи-отонжупанчић"
+      ]
+    },
+    "bio_sr": "Отон Жупанчић (1878–1949), словеначки песник и преводилац.",
+    "bio_en": "Oton Župančič (1878–1949), Slovenian poet and translator.",
+    "bio_source": "https://www.slovenska-biografija.si/oseba/sbi913178/",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-сигурдибзен",
@@ -2385,7 +2451,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xxi-614-непознатемоћи-сигурдибзен"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/sigurd-ibsen.webp",
+    "portrait_source": "https://snl.no/Sigurd_Ibsen",
+    "portrait_credit_sr": "Маркус Гренволд, Сигурд Ибзен (1875); Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Marcus Grønvold, Sigurd Ibsen (1875); Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "ce4f5423be54674c65c892d2a3bf9c56bd48cb3b263702f76d6e312a148c2533",
+    "portrait_source_sha256": "affdf29e9529d808eb7d3d45ab350b9b4f08f15a0524f3d1c6cf5366881ad16f",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "1875",
+      "source_asset": "https://media.snl.no/media/286607/standard_compressed_Sigurd_Ibsen__1875_1_.jpg",
+      "source_attributions": [
+        "skg-index-xxi-614-непознатемоћи-сигурдибзен"
+      ]
+    },
+    "bio_sr": "Сигурд Ибзен (1859–1930), норвешки дипломата, политичар и писац, син Хенрика Ибзена.",
+    "bio_en": "Sigurd Ibsen (1859–1930), Norwegian diplomat, politician and author, son of Henrik Ibsen.",
+    "bio_source": "https://snl.no/Sigurd_Ibsen",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-миодрагибровац",
@@ -2767,7 +2853,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xxi-659-мартинкрпасврха-фрањалевстик"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/fran-levstik.webp",
+    "portrait_source": "https://www.dlib.si/details/URN:NBN:SI:IMG-2FEYDYH2?language=eng",
+    "portrait_credit_sr": "Иван Котар, Фран Левстик (1870–1887), Народна и универзитетска библиотека Словеније, URN:NBN:SI:IMG-2FEYDYH2. Јавни домен.",
+    "portrait_credit_en": "Ivan Kotar, Fran Levstik (1870–1887), National and University Library of Slovenia, URN:NBN:SI:IMG-2FEYDYH2. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "efc719c1f15b008d291378411f9b09d3f2a1478da9ecbe8108ad1d1d673c3adf",
+    "portrait_source_sha256": "c5bbec4ec242feb4de9937b7df0950d3bb2bd03a0378792258bc67df6332e37a",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "1870–1887",
+      "source_asset": "https://www.dlib.si/stream/URN:NBN:SI:IMG-2FEYDYH2/02cee142-605b-46b7-8f45-7e8007b36e2b/IMAGE",
+      "source_attributions": [
+        "skg-index-xxi-659-мартинкрпасврха-фрањалевстик"
+      ]
+    },
+    "bio_sr": "Фран Левстик (1831–1887), словеначки писац, аутор Мартина Крпана.",
+    "bio_en": "Fran Levstik (1831–1887), Slovenian writer, author of Martin Krpan.",
+    "bio_source": "https://www.slovenska-biografija.si/oseba/sbi327676/",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-хенрилејад",
@@ -2837,7 +2943,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xxii-446-милтон-томасмаколеј"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/thomas-macaulay.webp",
+    "portrait_source": "https://snl.no/Thomas_Babington_Macaulay",
+    "portrait_credit_sr": "Непознати фотограф, Томас Бабингтон Маколеј; Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Unknown photographer, Thomas Babington Macaulay; Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "860c6db707a8dfd41eef802dd0818708c5fe7af282ce59d762bd5581bf69fff1",
+    "portrait_source_sha256": "e650c651eebd8bd994f70fc065d5ab7648299c614ab9082b58341d8022222847",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "historical lifetime photograph, date unspecified",
+      "source_asset": "https://media.snl.no/media/35072/standard_compressed_Thomas_Babington_Macaulay.jpg",
+      "source_attributions": [
+        "skg-index-xxii-446-милтон-томасмаколеј"
+      ]
+    },
+    "bio_sr": "Томас Бабингтон Маколеј (1800–1859), британски историчар и есејиста, аутор Историје Енглеске.",
+    "bio_en": "Thomas Babington Macaulay (1800–1859), British historian and essayist, author of The History of England.",
+    "bio_source": "https://snl.no/Thomas_Babington_Macaulay",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-јованмаксимовић",
@@ -3425,7 +3551,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xv-575-сени-болеславпрус"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/boleslaw-prus.webp",
+    "portrait_source": "https://snl.no/Boles%C5%82aw_Prus",
+    "portrait_credit_sr": "Вилхелм Фелдман, Болеслав Прус (око 1895); Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Wilhelm Feldman, Bolesław Prus (c. 1895); Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "7e0e6153c2897d1363de1b695da9a685c10e4d7bed9d925e76c2f1d5d25fc239",
+    "portrait_source_sha256": "b7c3cc1babef012337cc3f7ab530312a6869db04a43ab6fc5dfae7517e7b3ab1",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "circa 1895",
+      "source_asset": "https://media.snl.no/media/249238/standard_compressed_boleslaw-prus.jpg",
+      "source_attributions": [
+        "skg-index-xv-575-сени-болеславпрус"
+      ]
+    },
+    "bio_sr": "Болеслав Прус (1847–1912), пољски књижевник и аутор романа Лутка.",
+    "bio_en": "Bolesław Prus (1847–1912), Polish writer and author of The Doll.",
+    "bio_source": "https://snl.no/Boles%C5%82aw_Prus",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-јованрадонић",
@@ -3769,7 +3915,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xvi-896-великисвбернар-родолфтепфер"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/rodolphe-topffer.webp",
+    "portrait_source": "https://snl.no/Rodolphe_T%C3%B6pffer",
+    "portrait_credit_sr": "Родолф Тепфер, аутопортрет (1840); Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Rodolphe Töpffer, self-portrait (1840); Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "bdc0572d9990d30b1727175c9ddf18cb7964b65540610610b2a7b7319d751301",
+    "portrait_source_sha256": "a3ceb41b7361a38df62930773707be282aac653343c213cc69bb69b038e81939",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "1840",
+      "source_asset": "https://media.snl.no/media/23143/standard_Rodolfe_Toepffer.png",
+      "source_attributions": [
+        "skg-index-xvi-896-великисвбернар-родолфтепфер"
+      ]
+    },
+    "bio_sr": "Родолф Тепфер (1799–1846), швајцарски писац и цртач на француском језику.",
+    "bio_en": "Rodolphe Töpffer (1799–1846), French-speaking Swiss writer and artist.",
+    "bio_source": "https://snl.no/Rodolphe_T%C3%B6pffer",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-андретерје",
@@ -3991,7 +4157,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xxii-432-строфеизтуђине-георгхервег"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/georg-herwegh.webp",
+    "portrait_source": "https://snl.no/Georg_Herwegh",
+    "portrait_credit_sr": "Непознати гравер, бакрорез према портрету Конрада Хица (1798–1866); Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Unknown engraver, copper engraving after Conrad Hitz (1798–1866); Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "cf67ad6462096e02594a6c221186cc5c73e984895a319e80e487cdc86c3ed68b",
+    "portrait_source_sha256": "cc929b1aeb906c9618b2873b89c1e62ccfc86f1b7f2eb0d8a46429b1f982cdef",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "19th-century engraving after Conrad Hitz",
+      "source_asset": "https://media.snl.no/media/50130/standard_compressed_Herwegh__Georg.jpg",
+      "source_attributions": [
+        "skg-index-xxii-432-строфеизтуђине-георгхервег"
+      ]
+    },
+    "bio_sr": "Георг Хервег (1817–1875), немачки песник, преводилац и уредник.",
+    "bio_en": "Georg Herwegh (1817–1875), German poet, translator and editor.",
+    "bio_source": "https://snl.no/Georg_Herwegh",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-харалдхефдинг",
@@ -4067,7 +4253,27 @@
     "identity_evidence": "Име из кумулативног садржаја; OCR, није независно утврђен идентитет потписа.",
     "contributions": [
       "skg-index1-xiv-179-старамајка-елизаожешкова"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/eliza-orzeszkowa.webp",
+    "portrait_source": "https://snl.no/Eliza_Orzeszkowa",
+    "portrait_credit_sr": "Непознати фотограф; Narodowe Archiwum Cyfrowe, преко Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Unknown photographer; Narodowe Archiwum Cyfrowe, via Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "28c6235d2389feabee8fe8f3387de94b9a93ba9066cefacb1d084b46ea184345",
+    "portrait_source_sha256": "3906f4a56dbb8b183b5cbc1c1abfe493747af69f0dc03ad61daa27637623b8c9",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "historical lifetime photograph; date unspecified by donor",
+      "source_asset": "https://media.snl.no/media/235206/standard_compressed_3_1_0_11_1717a_76454.jpg",
+      "source_attributions": [
+        "skg-index1-xiv-179-старамајка-елизаожешкова"
+      ]
+    },
+    "bio_sr": "Елиза Ожешкова (1841–1910), пољска списатељица, ауторка романа Над Њеменом.",
+    "bio_en": "Eliza Orzeszkowa (1841–1910), Polish novelist, author of On the Niemen.",
+    "bio_source": "https://snl.no/Eliza_Orzeszkowa",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-леонидандрејев",
@@ -4076,7 +4282,27 @@
     "identity_evidence": "Име из кумулативног садржаја; OCR, није независно утврђен идентитет потписа.",
     "contributions": [
       "skg-index1-xii-888-уподруму-леонидандрејев"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/leonid-andreev.webp",
+    "portrait_source": "https://snl.no/Leonid_Andrejev",
+    "portrait_credit_sr": "Иља Рјепин, Леонид Андрејев (1904), Третјаковска галерија; Store norske leksikon. Јавни домен.",
+    "portrait_credit_en": "Ilya Repin, Leonid Andreev (1904), Tretyakov Gallery; Store norske leksikon. Public domain.",
+    "portrait_license": "Public domain",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "portrait_sha256": "6fa548446651f2dc06109ece68e916bb3bcc4b7b8b5eb50ca148f4e4786af688",
+    "portrait_source_sha256": "60b8e8dc52551d2c49f65310ec58623b245c252ec1cbe301ce699aebdfcdade2",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "1904",
+      "source_asset": "https://media.snl.no/media/242385/standard_compressed_leonid-andrejev.jpg",
+      "source_attributions": [
+        "skg-index1-xii-888-уподруму-леонидандрејев"
+      ]
+    },
+    "bio_sr": "Леонид Андрејев (1871–1919), руски драмски и прозни писац.",
+    "bio_en": "Leonid Andreev (1871–1919), Russian playwright and prose writer.",
+    "bio_source": "https://snl.no/Leonid_Andrejev",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-анримирже",
@@ -4085,7 +4311,27 @@
     "identity_evidence": "Име из кумулативног садржаја; OCR, није независно утврђен идентитет потписа.",
     "contributions": [
       "skg-index1-vii-258-франсининмуф-анримирже"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/henri-murger.webp",
+    "portrait_source": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-d-henri-murger-1822-1861-ecrivain-1",
+    "portrait_credit_sr": "Pierre Petit & Trinquart, Анри Мирже, пре 1861, албуминска фотографија; Musée Carnavalet, PH54420, Paris Musées, CC0.",
+    "portrait_credit_en": "Pierre Petit & Trinquart, Henri Murger, before 1861, albumen photograph; Musée Carnavalet, PH54420, Paris Musées, CC0.",
+    "portrait_license": "CC0",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "portrait_sha256": "dda8ef54ef2d1dfed477a15659e4ef88944abbe2fe1e8c480aee0a5d8b468b1d",
+    "portrait_source_sha256": "4ee17547c51216332a529d9268e01f21f7ebdd95f282c50ce727b9057dc53444",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "before 1861",
+      "source_asset": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/lpdp_85764-12.jpg?itok=xpoTf3bN",
+      "source_attributions": [
+        "skg-index1-vii-258-франсининмуф-анримирже"
+      ]
+    },
+    "bio_sr": "Анри Мирже (1822–1861), француски књижевник.",
+    "bio_en": "Henri Murger (1822–1861), French writer.",
+    "bio_source": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/portrait-d-henri-murger-1822-1861-ecrivain-1",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-хегезипморо",
