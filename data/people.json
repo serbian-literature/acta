@@ -2123,7 +2123,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xv-360-демократија-леонбуржоа"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/leon-bourgeois.webp",
+    "portrait_source": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/m-leon-bourgeois-dans-son-cabinet-de-travail-a-l-hotel-de-la-presidence",
+    "portrait_credit_sr": "Леон Буржоа у кабинету, Revue universelle, 15. октобар 1902; Musée Carnavalet, Paris Musées, CC0. Одсечак.",
+    "portrait_credit_en": "Léon Bourgeois in his office, Revue universelle, 15 October 1902; Musée Carnavalet, Paris Musées, CC0. Detail.",
+    "portrait_license": "CC0",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "portrait_sha256": "2dcf6edcbdb748f38214fa3a84d1bfe034d8062069a049feae1d774994a767b0",
+    "portrait_source_sha256": "3526f5043b6f03a120077fad602154d100f8174e697cb89e909b3b0a833db823",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "1902",
+      "source_asset": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/aze_carggre0301_001.jpg?itok=km7bO__t",
+      "source_attributions": [
+        "skg-index-xv-360-демократија-леонбуржоа"
+      ]
+    },
+    "bio_sr": "Леон Буржоа (1851–1925), француски политичар, председник Представничког дома 1902.",
+    "bio_en": "Léon Bourgeois (1851–1925), French politician, president of the Chamber of Deputies in 1902.",
+    "bio_source": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/m-leon-bourgeois-dans-son-cabinet-de-travail-a-l-hotel-de-la-presidence",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-иванвазов",
@@ -2765,7 +2785,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xix-90-другиживотседморицезаспалих-жиллеметр"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/jules-lemaitre.webp",
+    "portrait_source": "https://www.parismuseescollections.paris.fr/en/node/173159",
+    "portrait_credit_sr": "Пол Кардон (Дорнак), Жил Леметр за писаћим столом; Musée Carnavalet, Paris Musées, CC0. Одсечак.",
+    "portrait_credit_en": "Paul Cardon (Dornac), Jules Lemaître at his desk; Musée Carnavalet, Paris Musées, CC0. Detail.",
+    "portrait_license": "CC0",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "portrait_sha256": "e310bdf0c3115c8ee08105bfa4615d79626aca5f9a9ee95d1ad662a65536e82e",
+    "portrait_source_sha256": "c59bb1f3a091ec30d5a435b3137bed8ab164bf00285408c0b0f8af2e6b9c6f88",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "historical lifetime portrait; date as museum record",
+      "source_asset": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/lpdp_41386-19.jpg?itok=tpFLQs2m",
+      "source_attributions": [
+        "skg-index-xix-90-другиживотседморицезаспалих-жиллеметр"
+      ]
+    },
+    "bio_sr": "Жил Леметр (1853–1914), француски писац и књижевни критичар.",
+    "bio_en": "Jules Lemaître (1853–1914), French writer and literary critic.",
+    "bio_source": "https://www.parismuseescollections.paris.fr/en/node/173159",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-давидхелибертонло",
@@ -3738,7 +3778,27 @@
     "identity_evidence": "Име у кумулативном штампаном садржају, OCR; није независно установљен идентитет потписа.",
     "contributions": [
       "skg-index-xiv-577-мечкари-андретерје"
-    ]
+    ],
+    "portrait_url": "/acta/art/portraits/andre-theuriet.webp",
+    "portrait_source": "https://www.parismuseescollections.paris.fr/en/node/173045",
+    "portrait_credit_sr": "Пол Кардон (Дорнак), Андре Терје у свом дому; Musée Carnavalet, Paris Musées, CC0. Одсечак.",
+    "portrait_credit_en": "Paul Cardon (Dornac), André Theuriet at home; Musée Carnavalet, Paris Musées, CC0. Detail.",
+    "portrait_license": "CC0",
+    "portrait_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "portrait_sha256": "600efb72375a647e970788655e9a12cead06448465731a9befb80430ef0ada69",
+    "portrait_source_sha256": "4c988b268b420b71520f9340d35736787bee0999e30e6736183b7f78127c045e",
+    "portrait_identity_verified": true,
+    "portrait_source_evidence": {
+      "date": "historical lifetime portrait; date as museum record",
+      "source_asset": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/lpdp_88749-18.jpg?itok=vmRQOon-",
+      "source_attributions": [
+        "skg-index-xiv-577-мечкари-андретерје"
+      ]
+    },
+    "bio_sr": "Андре Терје (1833–1907), француски писац.",
+    "bio_en": "André Theuriet (1833–1907), French writer.",
+    "bio_source": "https://www.parismuseescollections.paris.fr/en/node/173045",
+    "bio_identity_verified": true
   },
   {
     "id": "skg-index-петкотодоров",
