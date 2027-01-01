@@ -60,7 +60,7 @@
     {
       "path": "data/polja-index.json",
       "kind": "publisher",
-      "count": 602,
+      "count": 3036,
       "fields": [
         "id",
         "issue_id",
@@ -78,5 +78,5 @@
       ]
     }
   ],
-  "total": 7938
+  "total": 10372
 }
