@@ -1,11 +1,11 @@
 {
   "journal_count": 27,
-  "volumes": 688,
+  "volumes": 784,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 10372,
-  "editorial_contributions": 10351,
-  "identified_author_contributions": 7149,
+  "toc_records": 13267,
+  "editorial_contributions": 13246,
+  "identified_author_contributions": 10044,
   "identified_people": 292,
   "authority_profiles": 40,
   "complete_sr": 60,
@@ -48,5 +48,11 @@
   "ocr_bibliographic_candidates": 2987,
   "crossref_bibliographic_records": 3016,
   "crossref_critical_identity_links": 526,
-  "publisher_bibliographic_records": 3036
+  "publisher_bibliographic_records": 5931,
+  "issue_units": 867,
+  "bound_volume_units": 273,
+  "issue_units_excluding_bound_volumes": 594,
+  "conservative_unique_non_ocr_individual": 10157,
+  "ocr_index_candidates_excluded_from_conservative_count": 2987,
+  "repeat_title_byline_extra_excluded_from_conservative_count": 102
 }
