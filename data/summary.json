@@ -1,11 +1,11 @@
 {
-  "journal_count": 13,
-  "volumes": 330,
+  "journal_count": 19,
+  "volumes": 408,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 5845,
-  "editorial_contributions": 5824,
-  "identified_author_contributions": 2622,
+  "toc_records": 6303,
+  "editorial_contributions": 6282,
+  "identified_author_contributions": 3080,
   "identified_people": 292,
   "authority_profiles": 40,
   "complete_sr": 60,
@@ -28,10 +28,16 @@
     "nasledje",
     "srpski-jezik",
     "reci",
-    "philologia"
+    "philologia",
+    "knjizenstvo",
+    "detinjstvo",
+    "zbornik-filologija",
+    "slavistika",
+    "zbornik-slavistika",
+    "folkloristika"
   ],
   "canonical_theoria_links": 9,
   "ocr_bibliographic_candidates": 2987,
-  "crossref_bibliographic_records": 1525,
-  "crossref_critical_identity_links": 489
+  "crossref_bibliographic_records": 1983,
+  "crossref_critical_identity_links": 520
 }
