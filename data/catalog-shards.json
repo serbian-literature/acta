@@ -40,7 +40,7 @@
     {
       "path": "data/crossref-index.json",
       "kind": "crossref",
-      "count": 1983,
+      "count": 3016,
       "fields": [
         "id",
         "issue_id",
@@ -56,7 +56,27 @@
         "critical_url",
         "date_parts"
       ]
+    },
+    {
+      "path": "data/polja-index.json",
+      "kind": "publisher",
+      "count": 602,
+      "fields": [
+        "id",
+        "issue_id",
+        "journal",
+        "volume",
+        "issue",
+        "year",
+        "printed_pages",
+        "start_page",
+        "title",
+        "author",
+        "source_url",
+        "toc_url",
+        "section"
+      ]
     }
   ],
-  "total": 6303
+  "total": 7938
 }

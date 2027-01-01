@@ -1,11 +1,11 @@
 {
-  "journal_count": 19,
-  "volumes": 408,
+  "journal_count": 27,
+  "volumes": 619,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 6303,
-  "editorial_contributions": 6282,
-  "identified_author_contributions": 3080,
+  "toc_records": 7938,
+  "editorial_contributions": 7917,
+  "identified_author_contributions": 4715,
   "identified_people": 292,
   "authority_profiles": 40,
   "complete_sr": 60,
@@ -34,10 +34,19 @@
     "zbornik-filologija",
     "slavistika",
     "zbornik-slavistika",
-    "folkloristika"
+    "folkloristika",
+    "bastina",
+    "godisnjak-filozofski",
+    "knjizevnost-jezik",
+    "kultura",
+    "philologia-mediana",
+    "polja",
+    "zbornik-jezici",
+    "zbornik-pristina-2"
   ],
   "canonical_theoria_links": 9,
   "ocr_bibliographic_candidates": 2987,
-  "crossref_bibliographic_records": 1983,
-  "crossref_critical_identity_links": 520
+  "crossref_bibliographic_records": 3016,
+  "crossref_critical_identity_links": 526,
+  "publisher_bibliographic_records": 602
 }
