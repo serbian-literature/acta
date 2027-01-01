@@ -1,11 +1,11 @@
 {
-  "journal_count": 5,
-  "volumes": 239,
+  "journal_count": 13,
+  "volumes": 330,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 4320,
-  "editorial_contributions": 4299,
-  "identified_author_contributions": 1097,
+  "toc_records": 5845,
+  "editorial_contributions": 5824,
+  "identified_author_contributions": 2622,
   "identified_people": 292,
   "authority_profiles": 40,
   "complete_sr": 60,
@@ -14,14 +14,24 @@
   "related_source_records": 94,
   "annual_issue_census_complete": true,
   "annual_issue_census_scope": "SKG 1901 only",
-  "partial_bound_volumes": 261,
+  "partial_bound_volumes": 273,
   "partial_journals": [
     "delo",
     "godisnjica",
     "skg",
     "bosanska-vila",
-    "letopis"
+    "letopis",
+    "knjizevna-istorija",
+    "zbornik-matice-knjizevnost",
+    "prilozi-knjizevnost",
+    "godisnjak-katedre",
+    "nasledje",
+    "srpski-jezik",
+    "reci",
+    "philologia"
   ],
   "canonical_theoria_links": 9,
-  "ocr_bibliographic_candidates": 2987
+  "ocr_bibliographic_candidates": 2987,
+  "crossref_bibliographic_records": 1525,
+  "crossref_critical_identity_links": 489
 }
