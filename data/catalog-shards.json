@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "base": {
+    "path": "data/contributions.json",
+    "kind": "base",
+    "count": 1333
+  },
+  "shards": [
+    {
+      "path": "data/expanded-index.json",
+      "kind": "historical-skg",
+      "count": 839,
+      "journal": "skg",
+      "fields": [
+        "id",
+        "issue_id",
+        "volume",
+        "start_page",
+        "title",
+        "author",
+        "source_leaf"
+      ]
+    },
+    {
+      "path": "data/letopis-index.json",
+      "kind": "historical-letopis",
+      "count": 2148,
+      "journal": "letopis",
+      "fields": [
+        "id",
+        "issue_id",
+        "volume",
+        "start_page",
+        "title",
+        "author",
+        "source_leaf",
+        "volume_explicit"
+      ]
+    },
+    {
+      "path": "data/crossref-index.json",
+      "kind": "crossref",
+      "count": 1983,
+      "fields": [
+        "id",
+        "issue_id",
+        "journal",
+        "volume",
+        "issue",
+        "year",
+        "printed_pages",
+        "start_page",
+        "title",
+        "author",
+        "doi",
+        "critical_url",
+        "date_parts"
+      ]
+    }
+  ],
+  "total": 6303
+}
