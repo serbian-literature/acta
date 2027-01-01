@@ -1,10 +1,10 @@
 {
-  "journal_count": 4,
-  "volumes": 52,
+  "journal_count": 5,
+  "volumes": 239,
   "expected_issues": 22,
   "documented_issues": 22,
-  "toc_records": 1333,
-  "editorial_contributions": 1312,
+  "toc_records": 4320,
+  "editorial_contributions": 4299,
   "identified_author_contributions": 1097,
   "identified_people": 292,
   "authority_profiles": 40,
@@ -14,12 +14,14 @@
   "related_source_records": 94,
   "annual_issue_census_complete": true,
   "annual_issue_census_scope": "SKG 1901 only",
-  "partial_bound_volumes": 48,
+  "partial_bound_volumes": 261,
   "partial_journals": [
     "delo",
     "godisnjica",
     "skg",
-    "bosanska-vila"
+    "bosanska-vila",
+    "letopis"
   ],
-  "canonical_theoria_links": 9
+  "canonical_theoria_links": 9,
+  "ocr_bibliographic_candidates": 2987
 }
