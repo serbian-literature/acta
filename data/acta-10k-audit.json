@@ -1,20 +1,88 @@
 {
-  "scope": "Historical only",
-  "date": "2027-01-02",
-  "priorHistorical": 4320,
-  "source": "https://www.ikum.org.rs/files/biblioteka/vojinovic_srpski.pdf",
-  "citation": "Staniša Vojinović, Srpski književni glasnik (1920–1941): Bibliografija nove serije, IKUM, Beograd, 2005.",
-  "newBibliographicUnits": 11182,
-  "distinctNormalizedTitleAttribution": 10811,
-  "issueCount": 481,
-  "excludedNoExactPage": 1301,
-  "excludedNoDelimiter": 3,
-  "excludedExistingBaseMatches": 3,
-  "excludedDuplicateIssuePageTitleAttribution": 3,
-  "strictOriginalTextCountUnchanged": 60,
-  "translationPairsUnchanged": 60,
-  "method": "Factual entries with numbered bibliography record, dated issue, author attribution if listed and printed page/range; legacy PDF font normalized automatically. No commentary, abstracts or modern published work text is republished. Source-linked bibliographic metadata, not independently collated; title/attribution spellings may need correction.",
-  "catalogRecords": 15502,
-  "conservativeNonOCRBase": 1231,
-  "priorOCRLeadsExcluded": 2987
+  "journal_count": 5,
+  "volumes": 298,
+  "expected_issues": 22,
+  "documented_issues": 22,
+  "toc_records": 15502,
+  "editorial_contributions": 15481,
+  "identified_author_contributions": 14560,
+  "identified_people": 292,
+  "authority_profiles": 40,
+  "complete_sr": 60,
+  "complete_en": 60,
+  "complete_en_authors": 28,
+  "related_source_records": 94,
+  "annual_issue_census_complete": true,
+  "annual_issue_census_scope": "SKG 1901 only",
+  "partial_bound_volumes": 261,
+  "partial_journals": [
+    "delo",
+    "godisnjica",
+    "skg",
+    "bosanska-vila",
+    "letopis"
+  ],
+  "canonical_theoria_links": 9,
+  "ocr_bibliographic_candidates": 2987,
+  "crossref_bibliographic_records": 0,
+  "crossref_critical_identity_links": 0,
+  "publisher_bibliographic_records": 0,
+  "issue_units": 764,
+  "bound_volume_units": 261,
+  "issue_units_excluding_bound_volumes": 503,
+  "conservative_unique_non_ocr_individual": 1231,
+  "ocr_index_candidates_excluded_from_conservative_count": 2987,
+  "repeat_title_byline_extra_excluded_from_conservative_count": 81,
+  "scope": "Historical Serbian literary, cultural and social periodicals only (pre-1945).",
+  "known_year_range": [
+    1825,
+    1941
+  ],
+  "undated_historical_units": 3,
+  "excluded_modern_bibliographic_records": 8947,
+  "excluded_modern_sources": [
+    "crossref-index.json",
+    "polja-index.json"
+  ],
+  "conservative_count_basis": "1,231 base distinct non-OCR individual records; additionally 11,182 machine-transcribed factual bibliography records from the SKG new series, 10,811 distinct normalized title/attribution pairs; SKG metadata not independently collated; OCR index leads excluded.",
+  "new_series_bibliographic_records": 11182,
+  "new_series_bibliographic_issues": 481,
+  "new_series_unique_normalized_title_attribution": 10811,
+  "catalogRecords": 16250,
+  "historical_only": true,
+  "source_additions": [
+    {
+      "path": "data/historical-zena-danas-cobiss.json",
+      "records": 651,
+      "issues": 27,
+      "journals": [
+        "zena-danas"
+      ]
+    },
+    {
+      "path": "data/historical-kolo.json",
+      "records": 48,
+      "issues": 11,
+      "journals": [
+        "kolo"
+      ]
+    },
+    {
+      "path": "data/historical-socialist.json",
+      "records": 49,
+      "issues": 45,
+      "journals": [
+        "radnicke-novine",
+        "borba-1910",
+        "radnicki-list"
+      ]
+    }
+  ],
+  "new_series_metadata": 11182,
+  "distinct_new_series_title_attribution": 10811,
+  "source_cobiss": "Žena danas, 651 unique individual COBISS IDs; de visu indexed by IKUM; catalogue entries republish permitted with IDs retained",
+  "publication_scope": "No modern periodicals. Sources may be modern bibliographies of historical issues; records never represent modern publications.",
+  "complete_translations": 60,
+  "base_non_ocr_unique": 1231,
+  "prior_ocr_leads_excluded": 2987
 }
