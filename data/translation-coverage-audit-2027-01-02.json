@@ -1,0 +1,51 @@
+{
+  "date": "2027-01-02",
+  "scope": "Complete Serbian original contributions with English translations; historical bibliographic-only and other-edition routes excluded",
+  "catalog_records": 18825,
+  "complete_original_contributions": 60,
+  "complete_english_translations": 60,
+  "coverage_percent": 100,
+  "english_originals": 0,
+  "section_local_pairs": 51,
+  "exact_same_source_canonical_theoria_pairs": 9,
+  "other_edition_fabula_routes_excluded": 3,
+  "source_hash_and_translation_hash_verified_pairs_before_dossier_repair": 56,
+  "repaired_dossier_provenance_count": 4,
+  "post_repair_expected_verified_pairs": 60,
+  "source_hash_repairs": [
+    {
+      "id": "skg-1901-01-03-029",
+      "source": "sha256:3c271097c2215708fada53602b6ffca7c13a1da42103e1a19eb56fd03b13f705",
+      "translation": "sha256:552393e535fd182dcdd92772ac964cd7fec022819347ca81e7b5a765139c6980",
+      "source_words": 1352,
+      "translation_words": 1619,
+      "paragraphs": 11
+    },
+    {
+      "id": "skg-1901-02-05-103",
+      "source": "sha256:b8dd2d9dca15dc26359200fdcbfde07f1a4d65bcc579084f9e78dc7560726799",
+      "translation": "sha256:49c3e3180f754943461f32f9b2e4e6ecf325c592eb3dfb8976065e31b2168c3b",
+      "source_words": 715,
+      "translation_words": 858,
+      "paragraphs": 18
+    },
+    {
+      "id": "skg-1901-02-05-104",
+      "source": "sha256:787b637f2f22aa3749b58878b9e2211345a098bcd8ffb12eff2a451e105d3ac8",
+      "translation": "sha256:811ce58c1087fdb8f64be57e05a7e3cf7b404b01e81db141465dae54a84eabd5",
+      "source_words": 848,
+      "translation_words": 994,
+      "paragraphs": 20
+    },
+    {
+      "id": "skg-1901-02-06-116",
+      "source": "sha256:7922983faf864ed720fd73e80c798404d8763cea0f48d8042f75851363ae5d51",
+      "translation": "sha256:3dedd9f1e08e5d341cb7e03f596189571bc093f1da3aab7436128a1339ca489e",
+      "source_words": 1664,
+      "translation_words": 1936,
+      "paragraphs": 13
+    }
+  ],
+  "translation_origin": "ChatGPT machine, independent human review not documented",
+  "note": "This repair records the already published whole translation files and aligns four outdated dossiers to their exact source versions; no new translations were necessary."
+}
