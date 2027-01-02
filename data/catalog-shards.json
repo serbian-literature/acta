@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "base": {
     "path": "data/contributions.json",
     "kind": "base",
@@ -36,47 +36,8 @@
         "source_leaf",
         "volume_explicit"
       ]
-    },
-    {
-      "path": "data/crossref-index.json",
-      "kind": "crossref",
-      "count": 3016,
-      "fields": [
-        "id",
-        "issue_id",
-        "journal",
-        "volume",
-        "issue",
-        "year",
-        "printed_pages",
-        "start_page",
-        "title",
-        "author",
-        "doi",
-        "critical_url",
-        "date_parts"
-      ]
-    },
-    {
-      "path": "data/polja-index.json",
-      "kind": "publisher",
-      "count": 5931,
-      "fields": [
-        "id",
-        "issue_id",
-        "journal",
-        "volume",
-        "issue",
-        "year",
-        "printed_pages",
-        "start_page",
-        "title",
-        "author",
-        "source_url",
-        "toc_url",
-        "section"
-      ]
     }
   ],
-  "total": 13267
+  "total": 4320,
+  "scope": "historical Serbian literary and cultural periodicals only"
 }
