@@ -23,5 +23,20 @@
   ],
   "historical_scope": "All recorded periodical issues from 1825–1941, undated historical source records retained; no modern periodicals.",
   "prior_audit": "16,250 public records had zero duplicate identifiers or dated post-1945 entries; 12,703 normalized title/attribution pairs excluding prior historical OCR leads.",
-  "pending": "Full-text hosting and translation coverage unchanged; additional source bibliographic fields require validation."
+  "pending": "Full-text hosting and translation coverage unchanged; additional source bibliographic fields require validation.",
+  "verified_public": {
+    "catalog_records": 18825,
+    "unique_record_ids": 18825,
+    "duplicate_record_ids": 0,
+    "known_post_1945_records": 0,
+    "conservative_distinct_normalized_title_attribution_excluding_prior_ocr_leads_and_collective_notes": 15199,
+    "strict_lower_bound_excluding_nine_indexed_borba_scan_candidates": 15190,
+    "record_level_source_note": "Source-specific bibliographic metadata including automatically normalized historical PDF typography; distinct title/attribution is a record-key analysis, not proof of distinct underlying literary works. Whole texts are not claimed.",
+    "issue_volume_units": 1016,
+    "issue_units_excluding_bound_volumes": 751,
+    "translation_pairs": 60,
+    "live_ui_main_count": 18825,
+    "live_global_search_example": "https://serbian-literature.github.io/pretraga/?lang=sr-Cyrl&q=Нашим%20читаоцима",
+    "audited_commit": "9ce227e58d9e2f9b03f2f0e8d44734ee331b8a34"
+  }
 }
